@@ -1,0 +1,194 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ADRIFT • AURORA-7 / Схема ковчега R01</title>
+<style>
+*{box-sizing:border-box}body{background:#050a0e;color:#efeada;margin:0;font:16px 'Segoe UI',sans-serif;padding:0 12px 22px}main{max-width:1680px;margin:auto}nav{display:flex;align-items:center;gap:6px;max-width:1680px;padding:12px 0;flex-wrap:wrap;margin:auto}button{cursor:pointer;color:#cbd6d6;font:600 15px 'Segoe UI',sans-serif;background:#14222c;padding:9px 16px;border:1px solid #354854}button[aria-current=true],button:hover{background:#ffaf59;color:#11171b}svg{display:block;width:100%;height:auto}svg text{user-select:none;pointer-events:none}g[data-room],g[data-link]{cursor:pointer}g[data-room]:hover .tile,g[data-room]:focus .tile,g[data-room].on .tile{stroke:#fff4c2;stroke-width:3;fill:#635132}
+g[data-link]:hover .open{fill:#fff}#pop{max-width:1680px;margin:12px auto;color:#dee8e7;line-height:1.55;border-left:3px solid #fcb264;padding-left:14px}
+@page{size:1680px 1050px;margin:0}@media print{body{padding:0}section,section[hidden]{display:block!important;break-after:page}section:last-child{break-after:auto}nav,#pop{display:none}svg{height:1050px}*{print-color-adjust:exact}}
+</style>
+<nav><button onclick="show(0)">Обзор</button><button onclick="show(1)">01 · Мостик</button><button onclick="show(2)">02 · Жилое кольцо</button><button onclick="show(3)">03 · Инженерия</button><button onclick="toggleRoute()" id="rt">Скрыть маршрут</button><button onclick="window.print()">Печать</button></nav>
+<main></main><div id="pop" aria-live="polite"></div><script>
+const ink='#0b131b',iv='#f3efdf',mut='#a4b7c1',grid='#293e4b',gold='#ffb15e',mint='#84dfc0',blue='#89cdfe',red='#ff8868',mono='Consolas,monospace',ui='Segoe UI,Arial,sans-serif',title='Bahnschrift,Segoe UI,sans-serif'
+const roomNames=['','Мостик','Навигация','Радиорубка','Кухня','Столовая','Каюта А','Каюта Б','Зона отдыха','Душевые','Обсерватория','Криоблок','Медблок','Регенерация','Биолаборатория','Изолятор','Гидропоника','Провизия','Серверная','Архив','Карантин','Реактор','Гипердвигатель','Электрощитовая','Воздух','Вода','Мастерская','Грузовой отсек','Запчасти','Раздевалка EVA','Шлюз']
+const details=['','Подтвердить прыжок после общей проверки корабля.','Найти координаты дома, свести отклонения и совместить волны.','Перехватить сигнал, проверить запись и связь с маяками.','Приготовить блюдо из запасов экипажа.','Общий стол на шесть мест рядом с кухней.','Три спальных места и личные шкафчики.','Ещё три койки. Здесь можно укрыться от Ползуна.','Диваны и тёплый свет вдоль панорамных окон.','Бытовой сектор жилого кольца.','Проверить путь до дома и осмотреть пространство вокруг ковчега.','Десять секторов по сто мест. Экипаж просыпается в К01.','Помощь раненым, расход аптечек.','Капсула воскрешения. Требует питания и картриджей.','Исследование образцов и пополнение семян.','Здесь можно очистить очаг Нароста.','Вырастить урожай, полить и собрать растения.','Хранение пайков и собранного урожая.','Вычислительный узел и диагностика систем.','Здесь можно восстановить часть истории рейса.','Приостановить распространение Нароста.','Перезапустить реактор и вернуть гравитацию.','Проверить заряд и готовность к прыжку.','Перераспределить питание между системами.','Восстановить подачу воздуха.','Пополнить запас воды для фермы.','Отремонтировать корпус или изготовить аптечки.','Забрать груз для переработки.','Взять детали для ремонта.','Подготовить скафандр перед выходом в шлюз.','Только через 29. Снаружи одновременно работают один или два человека.']
+const decks=[null,[[1,2,3,18,19,10]],[[101,102,103,104,105,106,107,108,109,110],[12,13,20,15,14],[4,5,6,7,9,8,17,16]],[[23,21,22,27,28,25,26,24]]]
+const accent=[iv,blue,gold,mint],head=['Схема ковчега','Командная палуба','Жилое кольцо','Инженерная палуба']
+let s='',current=0,routes=true
+const id=n=>n>100?'К'+String(n-100).padStart(2,'0'):String(n).padStart(2,'0')
+const txt=(x,y,v,z=20,c=iv,w=400,a='start',f=ui,ls=0)=>s+='<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" fill="'+c+'" font-family="'+f+'" font-size="'+z+'" font-weight="'+w+'" letter-spacing="'+ls+'">'+v+'</text>'
+function path(d,fill='none',stroke='none',w=1,attr=''){s+='<path d="'+d+'" stroke="'+stroke+'" stroke-width="'+w+'" fill="'+fill+'" '+attr+'/>'}
+const line=(x,y,u,v,c=grid,w=1,attr='')=>path('M'+x+' '+y+' L'+u+' '+v,'none',c,w,attr)
+const rect=(x,y,w,h,fill,stroke='none',bw=1,attr='')=>s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+bw+'" '+attr+'/>'
+const circle=(x,y,r,f,st='none',w=1,attr='')=>s+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'" stroke="'+st+'" stroke-width="'+w+'" '+attr+'/>'
+const g=(x=0,y=0,k=1,attr='')=>s+='<g transform="translate('+x+' '+y+') scale('+k+')" '+attr+'>'
+const end=()=>s+='</g>'
+const pol=(r,a)=>[+(Math.sin(a*Math.PI/180)*r).toFixed(2),+(-Math.cos(a*Math.PI/180)*r).toFixed(2)]
+const arc=(r,a,b)=>'M'+pol(r,a)+' A'+r+' '+r+' 0 '+(Math.abs(b-a)>180?1:0)+' '+(b>a?1:0)+' '+pol(r,b)
+const band=(r,R,a,b)=>arc(R,a,b)+' L'+pol(r,b)+' A'+r+' '+r+' 0 0 0 '+pol(r,a)+'Z'
+const active=n=>'data-room="'+n+'" tabindex="0" role="button" aria-label="'+id(n)+' '+roomNames[n>100?11:n]+'"'
+function start(i){
+ s='<svg viewBox="0 0 1680 1050" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid'+i+'" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" stroke="#1b2a34" stroke-width="1" fill="none"/></pattern></defs>'
+ rect(0,0,1680,1050,ink);rect(0,0,1680,1050,'url(#grid'+i+')','none',1,'opacity=".51"')
+ g(54,39,.235);path('M0 224L128 0H184L56 224Z M172 77L200 28L312 224H256Z M88 224L156 105L184 154L144 224Z',gold);end()
+ txt(154,58,'ADRIFT     /     AURORA-7',21,mut,700,'start',mono,2)
+ txt(152,106,head[i],45,iv,700,'start',title)
+ txt(1626,59,'R01    /    НА СОГЛАСОВАНИЕ',21,gold,600,'end',mono,1)
+ txt(1626,102,i?'ПАЛУБА   0'+i+'    •    ВИД СВЕРХУ':'1 000 МЕСТ    /    1–6 ПРОСНУЛИСЬ',23,iv,600,'end',mono,1)
+ line(54,133,1626,133,grid,2)
+}
+function finish(i){
+ line(54,983,1626,983,grid,2)
+ txt(54,1023,'L   Лифт',20,iv,600);txt(209,1023,'A  /  B   Аварийные лестницы',20,iv,600)
+ line(560,1016,608,1016,'#7898ab',9);txt(626,1023,'Проход',20,mut)
+ line(775,1016,823,1016,gold,5,'stroke-dasharray="9 5"');txt(841,1023,'Маршрут',20,mut)
+ txt(1626,1023,'СХЕМА СВЯЗЕЙ    /    БЕЗ МАСШТАБА      '+id(i+1)+'  /  04',18,mut,500,'end',mono)
+ document.querySelector('main').insertAdjacentHTML('beforeend','<section hidden>'+s+'</svg></section>')
+}
+function tag(x,y,label,c=gold){
+ circle(x,y,18,ink,c,2);txt(x,y+6,label,18,c,700,'middle',mono)
+}
+function route(d){
+ path(d,'none',ink,9,'stroke-linecap="round"')
+ path(d,'none',gold,5,'stroke-dasharray="9 6" stroke-linecap="round"')
+}
+function map(i,small=false){
+ const c=accent[i],rad=i===2?[[100,160],[186,244],[270,326]]:i===1?[[131,323]]:[[128,323]]
+ const color=i===1?'#19374c':i===2?'#453526':'#1c3738'
+ const corridors=i===2?[85,173,257,341]:[110,341]
+ circle(0,0,360,'#0e1e28','#547080',2)
+ for(let j=0;j<120;j++)line(...pol(364,j*3),...pol(j%5===0?375:369,j*3),'#56717e',j%5===0?2:1)
+ for(let r of corridors)circle(0,0,r,'none','#66859a',10)
+ for(let a of [0,90,180,270])line(...pol(0,a),...pol(corridors[0],a),'#66859a',10)
+ if(i==2){circle(0,0,356,'none',gold,5);circle(0,0,353,'none',gold,2,'stroke-dasharray="3 11"')}
+ for(let [k,items] of decks[i].entries()){
+  const [r,R]=rad[k],step=360/items.length
+  items.forEach((n,j)=>{
+   const a=j*step,delta=(i===2?480:590)/r,lo=a-step/2+delta,hi=a+step/2-delta
+   const focused=n===101||n===2||n===26,col=focused?gold:n>100?'#8bb2cc':i===2&&k===1?'#8bd3b9':c
+   line(...pol(corridors[k],a-step/2),...pol(corridors[k+1],a-step/2),'#66859a',9)
+   g(0,0,1,small?'':active(n))
+   path(band(r,R,lo,hi),focused?'#634021':n>100?'#203746':i===2&&k===1?'#193939':color,col,1.8,'class="tile"')
+   if(i!==2){
+    for(let b=lo+4;b<hi-3;b+=6)path(band(R-30,R-8,b,b+4),'#0c202a','#527385',1)
+    path(arc(r+28,lo+1,hi-1),'none',col,1.5)
+    for(let b of [lo+2,hi-2])line(...pol(r+33,b),...pol(R-38,b),'#5f7c89',2)
+   }
+   for(let rr of [r,R])line(...pol(rr-4,a),...pol(rr+4,a),iv,10)
+   const [x,y]=pol((r+R)/2,a)
+   txt(x,y+(i===2?7:small?11:1),id(n),i===2?(small?26:21):small?35:29,focused?gold:iv,700,'middle',mono)
+   if(!small&&i!==2){
+    const words=n===23?['Щитовая']:roomNames[n].length>12?roomNames[n].split(' '):[roomNames[n]]
+    words.forEach((word,m)=>txt(x,y+24+19*m,word,word.length>11?16:18,c,600,'middle'))
+   }
+   end()
+  })
+ }
+ if(i===3){
+  line(-320,0,-521,0,'#66859a',12)
+  for(const [x,n] of [[-386,29],[-461,30]]){
+   g(x,0,1,small?'':active(n));rect(-30,-28,60,56,'#243c40',mint,2,'class="tile"');txt(0,small?9:17,n,small?30:24,iv,700,'middle',mono);end()
+  }
+  path('M-534 0L-514 -12V12Z',gold);txt(-456,59,'EVA',24,gold,700,'middle',mono)
+ }
+ if(!small){
+  g(0,0,1,'class="route" pointer-events="none"')
+  if(i===1){route('M0 -175 L0 -110 A110 110 0 0 1 '+pol(110,60)+' L'+pol(149,60));route('M0 0V-110');circle(...pol(149,60),6,gold);circle(0,-175,6,gold)}
+  if(i===2){route('M0 -102 V0');circle(0,-102,6,gold)}
+  if(i===3){route('M-276 0 H-349 V-13 H-501 V0 H-520');circle(-276,0,6,gold)}
+  end()
+ }
+ for(let x of [-61,61]){
+  rect(x-17,-18,34,36,ink,mut,2)
+  txt(x,8,x<0?'A':'B',23,iv,700,'middle',mono)
+ }
+ circle(0,0,29,ink,iv,2);txt(0,9,'L',28,iv,700,'middle',mono)
+}
+function profile(){
+ g(463,317,1.02)
+ for(let sign of [-1,1]){
+  s+='<g transform="scale('+sign+',1)">'
+  rect(166,18,186,10,'#203541','#6c8088')
+  for(let x=184;x<346;x+=14)path('M'+x+' 27l7 -8l7 8','none','#74909e',1)
+  for(let x of [299,338,350]){line(x,-18,x,60,'#a9b5b5',1);rect(x-2,9,4,27,'#91a7af');circle(x,-18,2,gold)}
+  path('M0 -126H42L55 -104L73 -99L86 -77L107 -73L124 -51L144 -46L163 -22L187 -16L212 14V35L187 42L163 79L127 87L106 101L62 107L26 135H0Z','#122836','#648390',2)
+  const bands=[[-123,40,52],[-94,69,85],[-68,103,124],[-42,143,161],[-15,184,207]]
+  for(let [y,r,R] of bands){
+   path('M9 '+y+'H'+r+'L'+R+' '+(y+22)+'H9Z','#233c4d','#577687',1)
+   for(let x=15;x<r-10;x+=12)line(x,y+3,x+4,y+19,'#405969')
+  }
+  for(let x of [13,26,34])line(x,-125,x,-(x===13?149:137),mut,1.5)
+  for(let x of [48,78,101,135])path('M'+x+' 47v23l-9 10V46Z','#4a6573')
+  for(let x of [14,23,34,48,53,61,73,83,97])line(x,90,x,139-.39*x,'#63808e',3)
+  path('M0 94H50L12 135L5 163H0Z','#314858','#7796a1')
+  for(let [y,r,c] of [[-89,74,blue],[16,210,gold],[78,159,mint]]){
+   rect(8,y-6,r-8,12,c)
+   for(let x=11;x<r-4;x+=8)line(x,y-5,x,y+5,ink,1)
+  }
+  end()
+ }
+ rect(-6,-94,12,178,ink,iv,1.5)
+ for(let y of [-89,16,78])circle(0,y,5,iv)
+ end()
+}
+function overview(){
+ start(0);profile()
+ for(let [i,y,h,a,b] of [[1,226,194,'Мостик и связь','Сигнал Земли, прокладка курса, прыжок'],[2,333,308,'Жилое кольцо 360°','Криоблок, медицина, ферма и общий стол'],[3,397,427,'Инженерия и выход в космос','Питание, реактор, мастерская и шлюз']]){
+  let x=[0,544,683,632][i],c=accent[i]
+  circle(x,y,5,c);path('M'+x+' '+y+'H828L867 '+h+'H922','none',c,1.8)
+  txt(940,h+8,id(i),26,c,700,'start',mono)
+  txt(1006,h+9,a,30,iv,700,'start',title)
+  txt(1006,h+43,b,22,mut)
+ }
+ line(54,502,1626,502,grid,2)
+ for(let i=1;i<=3;i++){
+  const x=[0,286,840,1392][i]
+  g(x,0,1,'data-link="'+i+'"');txt(0,549,id(i)+'   /   '+head[i].toUpperCase(),22,accent[i],700,'middle',mono,1.5)
+  g(i===3?37:0,749,.49);map(i,true);end()
+  txt(0,960,['','L   →   02    Навигация','К01    →    L    Пробуждение','26   →   29   →   30    EVA'][i],19,iv,600,'middle',mono)
+  end()
+ }
+ finish(0)
+}
+const lists=[[],[1,2,3,10,18,19],[11,12,13,14,15,20,4,5,6,7,8,9,16,17],[21,22,23,24,25,26,27,28,29,30]]
+const routesName=['','L   →   02   →   01','К01   →   L   →   Навигация','26   →   29   →   30   →   EVA']
+const notes=[[],['На верхней палубе экипаж ловит сигнал Земли.','После настройки координат на пульте 02','перейдите на мостик 01 для прыжка.'],['К01–К10 вмещают по 100 человек. В К01','очнулись 1–6 игроков. Все остальные капсулы','пусты. Лифт ведёт к пульту 02 наверху.'],['Снаряжение находится в раздевалке 29.','Из неё 1–2 игрока выходят через шлюз 30','на наружную ферму и возвращаются тем же путём.']]
+function sheet(i){
+ start(i);let c=accent[i]
+ line(969,170,969,948,grid,2)
+ g(i===3?578:492,559,i===3?.99:1.04);map(i);end()
+ txt(1014,199,['','УПРАВЛЕНИЕ  /  06 ОТСЕКОВ','ОБИТАНИЕ  /  14 ОТСЕКОВ','ОБСЛУЖИВАНИЕ  /  10 ОТСЕКОВ'][i],22,c,700,'start',mono,1)
+ let list=lists[i],cols=i==2?2:1,rows=list.length/cols
+ list.forEach((n,j)=>{
+  let x=1014+Math.floor(j/rows)*303,y=249+(j%rows)*(i==1?58:i==2?55:41)
+  g(x,y,1,active(n));rect(-3,-26,cols===2?289:585,34,'transparent')
+  txt(0,0,id(n),23,c,700,'start',mono);txt(52,0,roomNames[n],23,iv,550)
+  line(0,12,cols===2?270:592,12,grid)
+  end()
+ })
+ txt(1014,690,['','ПЕРВЫЙ ПЕРЕХОД','МЕСТО ПРОБУЖДЕНИЯ','РЕМОНТ ЗА БОРТОМ'][i],19,mut,700,'start',mono,1.4)
+ txt(1014,741,routesName[i],31,gold,700,'start',mono)
+ notes[i].forEach((v,j)=>txt(1014,790+j*32,v,21,iv))
+ line(1014,884,1606,884,grid)
+ txt(1014,925,['','Запасной путь к жилому кольцу по A или B.','Золотая линия по краю обозначает окна.','Лестницы A и B доступны при сбое питания.'][i],20,mut)
+ finish(i)
+}
+function show(i){
+ current=i;document.querySelectorAll('section').forEach((e,j)=>e.hidden=j!==i)
+ document.querySelectorAll('nav button').forEach((e,j)=>e.setAttribute('aria-current',String(j===i)))
+ document.querySelector('#pop').textContent=i?'Выберите номер или название отсека, чтобы узнать его назначение.':'Откройте нужную палубу на схеме. Оболочка между уровнями отведена под оборудование, размеры условные.'
+}
+function toggleRoute(){
+ routes=!routes;document.querySelectorAll('.route').forEach(e=>e.style.display=routes?'':'none')
+ document.querySelector('#rt').textContent=routes?'Скрыть маршрут':'Показать маршрут'
+}
+overview();for(let i=1;i<=3;i++)sheet(i);show(0)
+document.querySelectorAll('[data-link]').forEach(e=>e.onclick=()=>show(+e.dataset.link))
+document.querySelectorAll('[data-room]').forEach(e=>{
+ e.onclick=()=>{
+  const n=+e.dataset.room,k=n>100?11:n
+  document.querySelectorAll('[data-room]').forEach(t=>{let m=+t.dataset.room;t.classList.toggle('on',m===n||n===11&&m>100||m===11&&n>100)})
+  document.querySelector('#pop').textContent=id(n)+'  /  '+roomNames[k]+' — '+(n>100?(n===101?'Здесь начинается рейс. ':'Пустой сектор. ')+'Места '+((n-101)*100+1)+'–'+(n-100)*100+' из 1 000.':details[k])
+ }
+ e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();e.onclick()}}
+})
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show((current+1)%4);if(e.key==='ArrowLeft')show((current+3)%4);if(e.key==='Escape')show(0)})
+</script></html>

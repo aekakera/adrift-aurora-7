@@ -1,0 +1,160 @@
+{
+  "revision": 1,
+  "notes": "Спецификация для проверки. Условия и ограничения описаны в docs/crafting.md. Время в секундах.",
+  "recipes": [
+    {
+      "id": "meal",
+      "name": "Блюдо",
+      "station": "04",
+      "input": {
+        "ration": 1
+      },
+      "output": {
+        "meal": 1
+      },
+      "to": "shared",
+      "seconds": 0,
+      "clock": "none",
+      "status": "v04"
+    },
+    {
+      "id": "salvage",
+      "name": "Разбор груза",
+      "station": "26",
+      "input": {
+        "cargo": 1
+      },
+      "output": {
+        "spare": 1
+      },
+      "to": "shared",
+      "seconds": 0,
+      "clock": "none",
+      "status": "v04"
+    },
+    {
+      "id": "hull",
+      "name": "Обшивка",
+      "station": "26",
+      "input": {
+        "spare": 1
+      },
+      "output": {
+        "hullPoints": 35
+      },
+      "to": "ship",
+      "seconds": 0,
+      "clock": "none",
+      "status": "v04"
+    },
+    {
+      "id": "aid",
+      "name": "Аптечки",
+      "station": "26",
+      "input": {
+        "spare": 1,
+        "ration": 1
+      },
+      "output": {
+        "medkit": 2
+      },
+      "to": "12",
+      "seconds": 0,
+      "clock": "none",
+      "status": "v04"
+    },
+    {
+      "id": "biomass",
+      "name": "Биоматериал",
+      "station": "13",
+      "input": {
+        "ration": 2
+      },
+      "output": {
+        "bio": 30
+      },
+      "to": "shared",
+      "seconds": 0,
+      "clock": "none",
+      "status": "v04"
+    },
+    {
+      "id": "cartridge",
+      "name": "Картридж",
+      "station": "13",
+      "input": {
+        "bio": 30
+      },
+      "output": {
+        "cartridge": 1
+      },
+      "to": "shared",
+      "seconds": 90,
+      "clock": "ship",
+      "status": "v04"
+    },
+    {
+      "id": "sign",
+      "name": "Метки пути",
+      "station": "hand",
+      "input": {
+        "cloth": 1
+      },
+      "output": {
+        "marker": 2
+      },
+      "to": "inventory",
+      "seconds": 2,
+      "clock": "real",
+      "status": "draft"
+    },
+    {
+      "id": "box",
+      "name": "Грузовой ящик",
+      "station": "26",
+      "input": {
+        "shell": 1,
+        "cloth": 1
+      },
+      "output": {
+        "box": 1
+      },
+      "to": "tray26",
+      "seconds": 6,
+      "clock": "real",
+      "status": "draft"
+    },
+    {
+      "id": "worklight",
+      "name": "Аварийный свет",
+      "station": "26",
+      "input": {
+        "lightModule": 1,
+        "shell": 1
+      },
+      "output": {
+        "worklight": 1
+      },
+      "to": "tray26",
+      "seconds": 8,
+      "clock": "real",
+      "status": "draft"
+    },
+    {
+      "id": "watering",
+      "name": "Кассета воды",
+      "station": "16",
+      "input": {
+        "water": 2,
+        "shell": 1
+      },
+      "output": {
+        "waterCassette": 1
+      },
+      "to": "tray16",
+      "seconds": 4,
+      "clock": "real",
+      "status": "draft"
+    }
+  ]
+}

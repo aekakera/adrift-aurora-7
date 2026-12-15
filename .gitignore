@@ -1,0 +1,16 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.blend*
+*.fbx
+*.glb
+*.zip
+*.log
+*.lock
+.env*
+.DS_Store
+Thumbs.db
+node_modules/
+Build/
+private/
