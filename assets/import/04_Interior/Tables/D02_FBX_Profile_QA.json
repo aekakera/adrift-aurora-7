@@ -1,0 +1,28 @@
+{
+  "scope": "Roblox-oriented FBX profile only. Asset not imported into Roblox Studio; authoritative source .blend unchanged.",
+  "source_sha256": "02913b57c7a5f970da82c1f2d0063879af76ddd8972cd5f9bcc7e90d0f0d1e1a",
+  "sha256": "a6e2f43473d5375fa186a04e83283bd8cfaed6b8f251cc69fd93913eec98b041",
+  "file": "D02_Aurora7_Interior.fbx",
+  "pieces": {
+    "R15_Static_CONTAINMENT": {
+      "triangles": 5026,
+      "vertices": 3015,
+      "polygons": 2005
+    },
+    "R15_Static_CONTAINMENT_B": {
+      "triangles": 5042,
+      "vertices": 3021,
+      "polygons": 2005
+    }
+  },
+  "split_mesh_triangles": 10068,
+  "same_winding_UV_materials_and_world_geometry_to_1e_minus_5m": true,
+  "max_rounded_corner_normal_delta": 0.0,
+  "other_objects_unchanged_in_blender_after_reimport": 207,
+  "packed_textures_exact": 4,
+  "remaining_largest_mesh": [
+    9544,
+    "R11_Static_CRYO"
+  ],
+  "meters_basis": "Both files re-open at same world transforms as original 06, ×1 Blender scale."
+}

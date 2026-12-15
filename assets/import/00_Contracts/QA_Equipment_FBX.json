@@ -1,0 +1,274 @@
+[
+  {
+    "file": "fbx/props/Crew_Bio_Scan_TP.fbx",
+    "triangles": 1904,
+    "joints": 0,
+    "imported_actions": 35,
+    "blender_images": 1,
+    "meshes": 15
+  },
+  {
+    "file": "fbx/props/Crew_Botanist_Seed_Gesture_TP.fbx",
+    "triangles": 2104,
+    "joints": 0,
+    "imported_actions": 40,
+    "blender_images": 1,
+    "meshes": 19
+  },
+  {
+    "file": "fbx/props/Crew_Carry_Heavy_Loop_TP.fbx",
+    "triangles": 1164,
+    "joints": 0,
+    "imported_actions": 24,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/props/Crew_EVA_Clip_Check_TP.fbx",
+    "triangles": 1324,
+    "joints": 0,
+    "imported_actions": 31,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Inspect_L_TP.fbx",
+    "triangles": 1140,
+    "joints": 0,
+    "imported_actions": 22,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/props/Crew_Inspect_R_TP.fbx",
+    "triangles": 1140,
+    "joints": 0,
+    "imported_actions": 22,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/props/Crew_Medic_Case_TP.fbx",
+    "triangles": 1556,
+    "joints": 0,
+    "imported_actions": 31,
+    "blender_images": 1,
+    "meshes": 14
+  },
+  {
+    "file": "fbx/props/Crew_Pass_R_TP.fbx",
+    "triangles": 2028,
+    "joints": 0,
+    "imported_actions": 42,
+    "blender_images": 1,
+    "meshes": 19
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Floor_L_TP.fbx",
+    "triangles": 1192,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Floor_R_TP.fbx",
+    "triangles": 1192,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Shelf_L_TP.fbx",
+    "triangles": 1408,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Shelf_R_TP.fbx",
+    "triangles": 1408,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Table_L_TP.fbx",
+    "triangles": 1332,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Pickup_Table_R_TP.fbx",
+    "triangles": 1332,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Radar_Tune_TP.fbx",
+    "triangles": 1632,
+    "joints": 0,
+    "imported_actions": 39,
+    "blender_images": 1,
+    "meshes": 17
+  },
+  {
+    "file": "fbx/props/Crew_Receive_L_TP.fbx",
+    "triangles": 2028,
+    "joints": 0,
+    "imported_actions": 42,
+    "blender_images": 1,
+    "meshes": 19
+  },
+  {
+    "file": "fbx/props/Crew_Release_R_TP.fbx",
+    "triangles": 1332,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_SetDown_Table_R_TP.fbx",
+    "triangles": 1332,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Stow_Back_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Stow_Belt_C_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Stow_Belt_L_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Stow_Belt_R_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Toss_Underhand_R_TP.fbx",
+    "triangles": 1332,
+    "joints": 0,
+    "imported_actions": 25,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/props/Crew_Unslot_Back_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Unslot_Belt_C_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Unslot_Belt_L_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Unslot_Belt_R_TP.fbx",
+    "triangles": 1268,
+    "joints": 0,
+    "imported_actions": 27,
+    "blender_images": 1,
+    "meshes": 12
+  },
+  {
+    "file": "fbx/props/Crew_Wrench_Repair_TP.fbx",
+    "triangles": 1676,
+    "joints": 0,
+    "imported_actions": 36,
+    "blender_images": 1,
+    "meshes": 15
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_biologist.fbx",
+    "triangles": 6392,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_botanist.fbx",
+    "triangles": 6440,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_engineer.fbx",
+    "triangles": 5884,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_eva.fbx",
+    "triangles": 6522,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 11
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_medic.fbx",
+    "triangles": 6164,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 10
+  },
+  {
+    "file": "fbx/roles/ADRIFT_R11_navigator.fbx",
+    "triangles": 6220,
+    "joints": 16,
+    "imported_actions": 0,
+    "blender_images": 1,
+    "meshes": 10
+  }
+]

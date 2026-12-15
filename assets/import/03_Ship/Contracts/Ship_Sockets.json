@@ -1,0 +1,186 @@
+{
+  "axes": "Blender XYZ, metres, bow -X, up Z, EVA -Y",
+  "points": {
+    "Door_30_Threshold": [
+      -21.8,
+      -12.6,
+      0.0
+    ],
+    "Lock_Inner": [
+      -21.8,
+      -12.54,
+      1.52
+    ],
+    "Lock_Outer": [
+      -21.8,
+      -13.706,
+      1.52
+    ],
+    "EVA_Left": [
+      -23.11,
+      -16.31,
+      0
+    ],
+    "EVA_Right": [
+      -20.45,
+      -16.31,
+      0
+    ],
+    "Tether_Left": [
+      -23.14,
+      -18.05,
+      1.45
+    ],
+    "Tether_Right": [
+      -20.46,
+      -18.05,
+      1.45
+    ],
+    "Ladder_Low": [
+      -19.05,
+      -14.78,
+      1.4
+    ],
+    "Ladder_High": [
+      -19.05,
+      -14.78,
+      13.07
+    ],
+    "Dish_Service": [
+      -18.39,
+      -5.27,
+      14.04
+    ],
+    "Dish_Yaw": [
+      -18.39,
+      -2.36,
+      15.43
+    ],
+    "Dish_Pitch": [
+      -18.39,
+      -2.36,
+      17.29
+    ],
+    "Repair_Hull": [
+      -4.55,
+      -14.95,
+      7.44
+    ],
+    "Repair_Coolant": [
+      5.58,
+      -15.58,
+      3.54
+    ],
+    "Repair_Engine": [
+      43.07,
+      -14.103,
+      4.75
+    ],
+    "Repair_Camera": [
+      4.5,
+      -14.5,
+      12.7
+    ],
+    "Repair_Solar": [
+      -9.62,
+      -16.49,
+      5.47
+    ],
+    "Spotter_Deck": [
+      -26.18,
+      -10.7,
+      14.1
+    ]
+  },
+  "body_center_routes": {
+    "EVA_to_dish": [
+      [
+        -21.8,
+        -11.8,
+        1.0
+      ],
+      [
+        -21.8,
+        -13.11,
+        1.0
+      ],
+      [
+        -21.8,
+        -16.25,
+        1.0
+      ],
+      [
+        -19.05,
+        -16.25,
+        1.2
+      ],
+      [
+        -19.05,
+        -15.62,
+        9.3
+      ],
+      [
+        -19.05,
+        -15.62,
+        15.07
+      ],
+      [
+        -19.05,
+        -11.2,
+        15.07
+      ],
+      [
+        -18.7,
+        -8.59,
+        15.07
+      ],
+      [
+        -18.39,
+        -5.27,
+        15.07
+      ]
+    ],
+    "EVA_to_service": [
+      [
+        -21.8,
+        -16.25,
+        1.0
+      ],
+      [
+        -21.8,
+        -16.75,
+        3.64
+      ],
+      [
+        -21.8,
+        -19.46,
+        4.35
+      ],
+      [
+        -16.3,
+        -19.46,
+        9.46
+      ],
+      [
+        -14.64,
+        -16.71,
+        10.06
+      ],
+      [
+        -7.03,
+        -16.71,
+        10.06
+      ],
+      [
+        -4.54,
+        -16.56,
+        7.41
+      ]
+    ]
+  },
+  "gates": {
+    "Alert": "Both doors shut. Pause outer service during solar motion.",
+    "EVA_to_dish": "Interlocked exit required. Isolate antenna within service zone.",
+    "EVA_to_service": "Wing must be deployed and locked first. Do not stow or deploy with EVA active."
+  }
+}

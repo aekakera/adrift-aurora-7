@@ -1,0 +1,17 @@
+{
+  "clip": "Crew_Crawl",
+  "sample_cases": [
+    0,
+    0.05,
+    0.2,
+    0.4333333,
+    0.5,
+    0.55,
+    0.68,
+    1.1833333,
+    1.5333333333333334
+  ],
+  "roundtrip_joint_distance_max_BU": 0.0004963925274460568,
+  "source_fps": 30,
+  "fbx_fps": 60
+}

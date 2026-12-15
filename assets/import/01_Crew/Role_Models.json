@@ -1,0 +1,111 @@
+{
+  "navigator": {
+    "file": "Model_Alternatives_GLB/navigator.glb",
+    "sha256": "cbdde55d5d2af62906070241b03d428f471da9ea7448d31fa64718805dc78e02",
+    "triangles": 6220,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Navigator_Hip",
+      "Gear_Navigator_Hip_Portable",
+      "Crew_Badge_Back_Navigator",
+      "Crew_Badge_Shoulder_Navigator",
+      "Crew_Pack_Navigator"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_navigator.fbx"
+  },
+  "engineer": {
+    "file": "Model_Alternatives_GLB/engineer.glb",
+    "sha256": "c124ae932655c5f94b5cacb7d523c943f5fc7c879719be3788c7748e93e1ab53",
+    "triangles": 5884,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Engineer_Hip",
+      "Gear_Engineer_Hip_Portable",
+      "Crew_Badge_Back_Engineer",
+      "Crew_Badge_Shoulder_Engineer",
+      "Crew_Pack_Engineer"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_engineer.fbx"
+  },
+  "medic": {
+    "file": "Model_Alternatives_GLB/medic.glb",
+    "sha256": "6f436b09b460454ac7ff93d2341482ceab0a38a91d113f0629ff97f365bd8aaa",
+    "triangles": 6164,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Medic_Hip",
+      "Gear_Medic_Hip_Portable",
+      "Crew_Badge_Back_Medic",
+      "Crew_Badge_Shoulder_Medic",
+      "Crew_Pack_Medic"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_medic.fbx"
+  },
+  "botanist": {
+    "file": "Model_Alternatives_GLB/botanist.glb",
+    "sha256": "b04c96dd2dd28daed3f941bce1e2a82dd4b012468e56c47b3dc946be5280fb52",
+    "triangles": 6440,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Botanist_Hip",
+      "Gear_Botanist_Hip_Portable",
+      "Crew_Badge_Back_Botanist",
+      "Crew_Badge_Shoulder_Botanist",
+      "Crew_Pack_Botanist"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_botanist.fbx"
+  },
+  "eva": {
+    "file": "Model_Alternatives_GLB/eva.glb",
+    "sha256": "ce497cec91285695d9a6b0bc92ded92680f09148e8c37187377b44a791ffbd7c",
+    "triangles": 6522,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Gear_EVA_Back",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_EVA_Hip",
+      "Gear_EVA_Hip_Portable",
+      "Crew_Badge_Back_Eva",
+      "Crew_Badge_Shoulder_Eva",
+      "Crew_Pack_Eva"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_eva.fbx"
+  },
+  "biologist": {
+    "file": "Model_Alternatives_GLB/biologist.glb",
+    "sha256": "b000d0627aba4e2e4bb4afe7de516a607e68dfe931d1a3613305a9dd9865cd08",
+    "triangles": 6392,
+    "nodes": [
+      "CrewHealth",
+      "CrewNumber",
+      "CrewSuit",
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Biologist_Hip",
+      "Gear_Biologist_Hip_Portable",
+      "Crew_Badge_Back_Biologist",
+      "Crew_Badge_Shoulder_Biologist",
+      "Crew_Pack_Biologist"
+    ],
+    "fbx": "Import_Models/ADRIFT_R11_biologist.fbx"
+  }
+}

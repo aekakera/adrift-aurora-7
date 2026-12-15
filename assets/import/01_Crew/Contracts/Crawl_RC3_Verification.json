@@ -1,0 +1,194 @@
+{
+  "status": "pass_scope_local_crawl_only",
+  "sample_hz": 240,
+  "upper_and_palms_world_matrix_diff": 0,
+  "contacts": {
+    "Left": {
+      "rc2": {
+        "stance_peak_calibrated_knee_marker_drift_BU": 0.06757981356094349,
+        "stance_median_material_speed_BU_s": 0.2550555142380778,
+        "toe_hold_max_drift_BU": 1.4660440628657581e-05,
+        "toe_min_y_BU": 0.006996020674705505,
+        "palm_min_y_BU": 0.009533421136438847
+      },
+      "rc3": {
+        "stance_peak_calibrated_knee_marker_drift_BU": 2.4884604584562932e-05,
+        "stance_median_material_speed_BU_s": 0.00017184279280374603,
+        "toe_hold_max_drift_BU": 1.4660440628657581e-05,
+        "toe_min_y_BU": 0.004214325454086065,
+        "palm_min_y_BU": 0.009533421136438847
+      }
+    },
+    "Right": {
+      "rc2": {
+        "stance_peak_calibrated_knee_marker_drift_BU": 0.10679742120686678,
+        "stance_median_material_speed_BU_s": 0.22625039675673125,
+        "toe_hold_max_drift_BU": 1.3783501611982914e-05,
+        "toe_min_y_BU": 0.006996298208832741,
+        "palm_min_y_BU": 0.009526470676064491
+      },
+      "rc3": {
+        "stance_peak_calibrated_knee_marker_drift_BU": 2.480608347829838e-05,
+        "stance_median_material_speed_BU_s": 0.00015427819546958354,
+        "toe_hold_max_drift_BU": 1.3783501611982914e-05,
+        "toe_min_y_BU": 0.005674394313246012,
+        "palm_min_y_BU": 0.009526470676064491
+      }
+    }
+  },
+  "same_loop_position_and_tangent": true,
+  "loop_position_max_matrix_diff": 5.960464477539063e-08,
+  "relative_shin_foot_max_deg": {
+    "rc2": 18.3706,
+    "rc3": 18.1151
+  },
+  "max_local_step_degrees_at_240Hz": {
+    "rc2": {
+      "value": 0.9889107823974234,
+      "at_s": 1.2666666391304346,
+      "joint": "RightLowerLeg"
+    },
+    "rc3": {
+      "value": 1.309523277746326,
+      "at_s": 1.2791666388586955,
+      "joint": "RightLowerLeg"
+    }
+  },
+  "gear_bvh": {
+    "navigator": {
+      "smooth": {
+        "rc2": {
+          "Gear_Navigator_Hip \u00d7 LeftUpperLeg": [
+            154,
+            115
+          ]
+        },
+        "rc3": {
+          "Gear_Navigator_Hip \u00d7 LeftUpperLeg": [
+            68,
+            60
+          ]
+        },
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {
+          "Gear_Navigator_Hip \u00d7 LeftUpperLeg": [
+            14,
+            104
+          ]
+        },
+        "rc3": {
+          "Gear_Navigator_Hip \u00d7 LeftUpperLeg": [
+            6,
+            50
+          ]
+        },
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    },
+    "engineer": {
+      "smooth": {
+        "rc2": {
+          "Gear_Engineer_Hip \u00d7 LeftUpperLeg": [
+            193,
+            104
+          ]
+        },
+        "rc3": {
+          "Gear_Engineer_Hip \u00d7 LeftUpperLeg": [
+            169,
+            79
+          ]
+        },
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {
+          "Gear_Engineer_Hip \u00d7 LeftUpperLeg": [
+            14,
+            98
+          ]
+        },
+        "rc3": {
+          "Gear_Engineer_Hip \u00d7 LeftUpperLeg": [
+            13,
+            67
+          ]
+        },
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    },
+    "medic": {
+      "smooth": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    },
+    "botanist": {
+      "smooth": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    },
+    "eva": {
+      "smooth": {
+        "rc2": {
+          "Gear_EVA_Hip \u00d7 LeftUpperLeg": [
+            64,
+            50
+          ]
+        },
+        "rc3": {},
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {
+          "Gear_EVA_Hip \u00d7 LeftUpperLeg": [
+            4,
+            50
+          ]
+        },
+        "rc3": {},
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    },
+    "biologist": {
+      "smooth": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 374,
+        "min_body_deck_gap_BU": 0.00042682886123657227
+      },
+      "PSX": {
+        "rc2": {},
+        "rc3": {},
+        "mesh_poses": 29,
+        "min_body_deck_gap_BU": 0.0014808177947998047
+      }
+    }
+  },
+  "limitation": "Contact intervals exclude deliberate changeover to toe and raised knee; old kit intersections outside the tuned hinge regions can remain, checked separately in both smooth and PSX. Not Roblox gameplay."
+}

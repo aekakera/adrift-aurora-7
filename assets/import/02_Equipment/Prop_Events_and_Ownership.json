@@ -1,0 +1,1322 @@
+{
+  "Crew_Pickup_Floor_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Floor_R_TP.glb",
+    "animation": "Crew_Pickup_Floor_R_TP",
+    "role": null,
+    "duration_s": 1.6666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Grab": 0.7666667,
+      "Done": 1.6666667
+    },
+    "sha256": "dedb6f3069bde942b5f368ab2751543995c7d903fb6b63bc2136752b04469652",
+    "test_peaks": {
+      "support_gap": {
+        "max": 1.1102230246251565e-16,
+        "time": 0.15
+      },
+      "reach": {
+        "max": 1.9234776158712101,
+        "time": 0.25
+      },
+      "grip": {
+        "max": 2.220446049250313e-16,
+        "time": 0.9166667
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1192,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Floor_R_TP.fbx"
+  },
+  "Crew_Pickup_Table_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Table_R_TP.glb",
+    "animation": "Crew_Pickup_Table_R_TP",
+    "role": null,
+    "duration_s": 1.3666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.6666667,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.6333333,
+      "Grab": 0.6666667,
+      "Done": 1.3666667
+    },
+    "sha256": "4c4825d87310fcb32ec210b37d4bac5c56916371dfebadb31f2dda50559c3413",
+    "test_peaks": {
+      "support_gap": {
+        "max": 8.881784197001252e-16,
+        "time": 0.1166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 2.220446049250313e-16,
+        "time": 0.8
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1332,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Table_R_TP.fbx"
+  },
+  "Crew_Pickup_Shelf_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Shelf_R_TP.glb",
+    "animation": "Crew_Pickup_Shelf_R_TP",
+    "role": null,
+    "duration_s": 1.3666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.6666667,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.6333333,
+      "Grab": 0.6666667,
+      "Done": 1.3666667
+    },
+    "sha256": "a323aa1b234b264ef26101b62a0f742808d3d61be8a42e6a0c923eac5be7d175",
+    "test_peaks": {
+      "support_gap": {
+        "max": 8.881784197001252e-16,
+        "time": 0.0166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 4.577566798522237e-16,
+        "time": 1.1
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1408,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Shelf_R_TP.fbx"
+  },
+  "Crew_Inspect_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Inspect_R_TP.glb",
+    "animation": "Crew_Inspect_R_TP",
+    "role": null,
+    "duration_s": 1.5,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.5666667,
+      "Done": 1.5
+    },
+    "sha256": "535f9995f1f3221d464d10c162158531f14623e84857c0510b6876f2829c28ff",
+    "test_peaks": {
+      "grip": {
+        "max": 4.965068306494546e-16,
+        "time": 1.1833333
+      },
+      "reach": {
+        "max": 0.0,
+        "time": 0.0
+      }
+    },
+    "geometry_nodes": 10,
+    "triangles": 1140,
+    "fbx": "Animated_Props_FBX/Crew_Inspect_R_TP.fbx"
+  },
+  "Crew_Pickup_Floor_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Floor_L_TP.glb",
+    "animation": "Crew_Pickup_Floor_L_TP",
+    "role": null,
+    "duration_s": 1.6666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Grab": 0.7666667,
+      "Done": 1.6666667
+    },
+    "sha256": "405654c548d70d9e6686c5c897b458992c7be464d3e5df1f94bdb6943cad8d11",
+    "test_peaks": {
+      "support_gap": {
+        "max": 1.1102230246251565e-16,
+        "time": 0.15
+      },
+      "reach": {
+        "max": 1.9234776158712101,
+        "time": 0.25
+      },
+      "grip": {
+        "max": 2.220446049250313e-16,
+        "time": 0.9166667
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1192,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Floor_L_TP.fbx"
+  },
+  "Crew_Pickup_Table_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Table_L_TP.glb",
+    "animation": "Crew_Pickup_Table_L_TP",
+    "role": null,
+    "duration_s": 1.3666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.6666667,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.6333333,
+      "Grab": 0.6666667,
+      "Done": 1.3666667
+    },
+    "sha256": "940f669042fc0dd3e322dcb8daf85cf6d8699fd45b122fbed133578eb2a897c5",
+    "test_peaks": {
+      "support_gap": {
+        "max": 8.881784197001252e-16,
+        "time": 0.1166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 2.220446049250313e-16,
+        "time": 0.8
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1332,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Table_L_TP.fbx"
+  },
+  "Crew_Pickup_Shelf_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pickup_Shelf_L_TP.glb",
+    "animation": "Crew_Pickup_Shelf_L_TP",
+    "role": null,
+    "duration_s": 1.3666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Surface"
+      },
+      {
+        "at": 0.6666667,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.6333333,
+      "Grab": 0.6666667,
+      "Done": 1.3666667
+    },
+    "sha256": "c1cf979063935b40ce2c2ad03b9993ddbe3ea1019b833024f335d66413dccecd",
+    "test_peaks": {
+      "support_gap": {
+        "max": 8.881784197001252e-16,
+        "time": 0.0166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 4.577566798522237e-16,
+        "time": 1.1
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1408,
+    "fbx": "Animated_Props_FBX/Crew_Pickup_Shelf_L_TP.fbx"
+  },
+  "Crew_Inspect_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Inspect_L_TP.glb",
+    "animation": "Crew_Inspect_L_TP",
+    "role": null,
+    "duration_s": 1.5,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.5666667,
+      "Done": 1.5
+    },
+    "sha256": "485872243cc9c0c0afb0e29849ee593eb49e998ad53390523737365168ed6a2a",
+    "test_peaks": {
+      "grip": {
+        "max": 4.440892098500626e-16,
+        "time": 0.35
+      },
+      "reach": {
+        "max": 0.0,
+        "time": 0.0
+      }
+    },
+    "geometry_nodes": 10,
+    "triangles": 1140,
+    "fbx": "Animated_Props_FBX/Crew_Inspect_L_TP.fbx"
+  },
+  "Crew_Stow_Belt_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Stow_Belt_L_TP.glb",
+    "animation": "Crew_Stow_Belt_L_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Navigator_Hip",
+      "Gear_Navigator_Hip_Portable",
+      "Gear_Engineer_Hip",
+      "Gear_Engineer_Hip_Portable",
+      "Gear_Medic_Hip",
+      "Gear_Medic_Hip_Portable",
+      "Gear_Botanist_Hip",
+      "Gear_Botanist_Hip_Portable",
+      "Gear_EVA_Hip",
+      "Gear_EVA_Hip_Portable",
+      "Gear_Biologist_Hip",
+      "Gear_Biologist_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Release": 0.7666667,
+      "Done": 1.2333333
+    },
+    "sha256": "c88418f984c93b8681c449deaac433af01bca3674799ba3a1ea2ad1bb7bb9e12",
+    "test_peaks": {
+      "grip": {
+        "max": 4.440892098500626e-16,
+        "time": 0.0833333
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 1.2333333
+      },
+      "dock": {
+        "max": 4.710277376051325e-16,
+        "time": 0.9333333
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Stow_Belt_L_TP.fbx"
+  },
+  "Crew_Unslot_Belt_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Unslot_Belt_L_TP.glb",
+    "animation": "Crew_Unslot_Belt_L_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Navigator_Hip",
+      "Gear_Navigator_Hip_Portable",
+      "Gear_Engineer_Hip",
+      "Gear_Engineer_Hip_Portable",
+      "Gear_Medic_Hip",
+      "Gear_Medic_Hip_Portable",
+      "Gear_Botanist_Hip",
+      "Gear_Botanist_Hip_Portable",
+      "Gear_EVA_Hip",
+      "Gear_EVA_Hip_Portable",
+      "Gear_Biologist_Hip",
+      "Gear_Biologist_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.4333333,
+      "Grab": 0.5,
+      "Done": 1.2333333
+    },
+    "sha256": "db210c01f9e495b338444ca65c3665a45896a204186816d9d88213f81e79f3bd",
+    "test_peaks": {
+      "dock": {
+        "max": 4.710277376051325e-16,
+        "time": 0.15
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 1.1102230246251565e-16,
+        "time": 0.4333333
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Unslot_Belt_L_TP.fbx"
+  },
+  "Crew_Stow_Belt_C_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Stow_Belt_C_TP.glb",
+    "animation": "Crew_Stow_Belt_C_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Release": 0.7666667,
+      "Done": 1.2333333
+    },
+    "sha256": "350a47105d36462042d4792de234ea95c5ccfb3f8628b7b35bcdb3be5acb6c22",
+    "test_peaks": {
+      "grip": {
+        "max": 2.220446049250313e-16,
+        "time": 0.1166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 1.2333333
+      },
+      "dock": {
+        "max": 4.972820174300706e-16,
+        "time": 0.9333333
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Stow_Belt_C_TP.fbx"
+  },
+  "Crew_Unslot_Belt_C_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Unslot_Belt_C_TP.glb",
+    "animation": "Crew_Unslot_Belt_C_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.4333333,
+      "Grab": 0.5,
+      "Done": 1.2333333
+    },
+    "sha256": "f9e2382c5bd9a49dedf29be0acd232d62e674680e068b6b8bfae979f59e28182",
+    "test_peaks": {
+      "dock": {
+        "max": 4.440892098500626e-16,
+        "time": 0.1166667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 2.237726045655905e-16,
+        "time": 0.5666667
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Unslot_Belt_C_TP.fbx"
+  },
+  "Crew_Stow_Belt_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Stow_Belt_R_TP.glb",
+    "animation": "Crew_Stow_Belt_R_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Release": 0.7666667,
+      "Done": 1.2333333
+    },
+    "sha256": "21798aca2920d46d0f4d181331e9d0f4e15cc5ae24ec2d1ba81d9024db3e12e6",
+    "test_peaks": {
+      "grip": {
+        "max": 4.440892098500626e-16,
+        "time": 0.2
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 1.2333333
+      },
+      "dock": {
+        "max": 4.577566798522237e-16,
+        "time": 0.7666667
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Stow_Belt_R_TP.fbx"
+  },
+  "Crew_Unslot_Belt_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Unslot_Belt_R_TP.glb",
+    "animation": "Crew_Unslot_Belt_R_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5,
+        "owner": "RightHand"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.4333333,
+      "Grab": 0.5,
+      "Done": 1.2333333
+    },
+    "sha256": "35cb90c23755b060e786cfdb6e4b77dd89738c91272f5efa7fc9a0481c686f7c",
+    "test_peaks": {
+      "dock": {
+        "max": 4.577566798522237e-16,
+        "time": 0.0833333
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 4.440892098500626e-16,
+        "time": 0.8333333
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Unslot_Belt_R_TP.fbx"
+  },
+  "Crew_Stow_Back_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Stow_Back_TP.glb",
+    "animation": "Crew_Stow_Back_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 0.7666667,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.7333333,
+      "Release": 0.7666667,
+      "Done": 1.2333333
+    },
+    "sha256": "bcbaacfac2995517ad0c57ea87bcb4bad35168c5949f11b5eaf01b692b7696f8",
+    "test_peaks": {
+      "grip": {
+        "max": 8.881784197001252e-16,
+        "time": 0.4666667
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 1.2333333
+      },
+      "dock": {
+        "max": 4.440892098500626e-16,
+        "time": 0.85
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Stow_Back_TP.fbx"
+  },
+  "Crew_Unslot_Back_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Unslot_Back_TP.glb",
+    "animation": "Crew_Unslot_Back_TP",
+    "role": null,
+    "duration_s": 1.2333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.4333333,
+      "Grab": 0.5,
+      "Done": 1.2333333
+    },
+    "sha256": "9391073aa2ea88051e650227bab80a85e64c4e1d935eba1c19c476c5f03db726",
+    "test_peaks": {
+      "dock": {
+        "max": 5.087681048627601e-16,
+        "time": 0.0333333
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 9.155133597044475e-16,
+        "time": 0.6833333
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1268,
+    "fbx": "Animated_Props_FBX/Crew_Unslot_Back_TP.fbx"
+  },
+  "Crew_Pass_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Pass_R_TP.glb",
+    "animation": "Crew_Pass_R_TP",
+    "role": null,
+    "duration_s": 1.2,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Giver"
+      },
+      {
+        "at": 0.6,
+        "owner": "Receiver"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Grab": 0.0,
+      "Present": 0.3666667,
+      "Contact": 0.6,
+      "Release": 0.7333333,
+      "Done": 1.2
+    },
+    "sha256": "59e8c7f1c4ce88138f78354b2df555167dced2d6b503e951d174db36bd076c44",
+    "test_peaks": {
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip_giver": {
+        "max": 0.0,
+        "time": 0.0
+      },
+      "grip_receiver": {
+        "max": 1.1102230246251565e-16,
+        "time": 1.0333333
+      }
+    },
+    "geometry_nodes": 19,
+    "triangles": 2028,
+    "hideOther": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "pairWorldAlreadyCentered": true,
+    "pairedWith": "Crew_Receive_L_TP",
+    "cancelBefore": {
+      "at": 0.6,
+      "owner": "Giver"
+    },
+    "fbx": "Animated_Props_FBX/Crew_Pass_R_TP.fbx"
+  },
+  "Crew_Receive_L_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Receive_L_TP.glb",
+    "animation": "Crew_Receive_L_TP",
+    "role": null,
+    "duration_s": 1.2,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Giver"
+      },
+      {
+        "at": 0.6,
+        "owner": "Receiver"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Present": 0.3666667,
+      "Contact": 0.6,
+      "Grab": 0.6,
+      "Release": 0.7333333,
+      "Done": 1.2
+    },
+    "sha256": "8d819703ac45f17bc28c57172a063b6ecdfad1747831d3c8051523b38774e268",
+    "test_peaks": {
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.0
+      },
+      "grip_giver": {
+        "max": 0.0,
+        "time": 0.0
+      },
+      "grip_receiver": {
+        "max": 1.1102230246251565e-16,
+        "time": 1.0333333
+      }
+    },
+    "geometry_nodes": 19,
+    "triangles": 2028,
+    "hideOther": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "pairWorldAlreadyCentered": true,
+    "pairedWith": "Crew_Pass_R_TP",
+    "cancelBefore": {
+      "at": 0.6,
+      "owner": "Giver"
+    },
+    "fbx": "Animated_Props_FBX/Crew_Receive_L_TP.fbx"
+  },
+  "Crew_SetDown_Table_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_SetDown_Table_R_TP.glb",
+    "animation": "Crew_SetDown_Table_R_TP",
+    "role": null,
+    "duration_s": 1.1666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      },
+      {
+        "at": 0.6333333,
+        "owner": "Surface"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.5666667,
+      "Release": 0.6333333,
+      "Done": 1.1666667
+    },
+    "sha256": "3c028eb8b39b1f6a3ae93f7485ab91227585c6afd8d9b16edb2c799af60d51d2",
+    "test_peaks": {
+      "support_gap": {
+        "max": 0.0,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 4.440892098500626e-16,
+        "time": 0.0
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 1.1666667
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1332,
+    "title": "Положить предмет на стол",
+    "fbx": "Animated_Props_FBX/Crew_SetDown_Table_R_TP.fbx"
+  },
+  "Crew_Release_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Release_R_TP.glb",
+    "animation": "Crew_Release_R_TP",
+    "role": null,
+    "duration_s": 0.4333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      },
+      {
+        "at": 0.1833333,
+        "owner": "Flight"
+      },
+      {
+        "at": 0.4166667,
+        "owner": "Tray"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Release": 0.1666667,
+      "Done": 0.4333333
+    },
+    "sha256": "23189bc0e3d2b7a73362b2737e8fe270a3af420d10e20695846fca02891988c2",
+    "test_peaks": {
+      "grip": {
+        "max": 1.1102230246251565e-16,
+        "time": 0.1333333
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.4333333
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1332,
+    "fbx": "Animated_Props_FBX/Crew_Release_R_TP.fbx"
+  },
+  "Crew_Toss_Underhand_R_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Toss_Underhand_R_TP.glb",
+    "animation": "Crew_Toss_Underhand_R_TP",
+    "role": null,
+    "duration_s": 0.7666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "RightHand"
+      },
+      {
+        "at": 0.3833333,
+        "owner": "Flight"
+      },
+      {
+        "at": 0.7333333,
+        "owner": "Tray"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Release": 0.3666667,
+      "Done": 0.7666667
+    },
+    "sha256": "4749993a8b1632b37664bb67cce97e1dd3d5c1ac3d4fee006c7fc78fa413114e",
+    "test_peaks": {
+      "grip": {
+        "max": 1.1102230246251565e-16,
+        "time": 0.0833333
+      },
+      "reach": {
+        "max": 0.006879214393511912,
+        "time": 0.7666667
+      }
+    },
+    "geometry_nodes": 11,
+    "triangles": 1332,
+    "fbx": "Animated_Props_FBX/Crew_Toss_Underhand_R_TP.fbx"
+  },
+  "Crew_Carry_Heavy_Loop_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Carry_Heavy_Loop_TP.glb",
+    "animation": "Crew_Carry_Heavy_Loop_TP",
+    "role": null,
+    "duration_s": 0.8,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "TwoHands"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {},
+    "sha256": "afe35559d5eb3973171e602b64b8d462d62574b5cc6d33259d947fedeb7e12ae",
+    "test_peaks": {
+      "grip_Left": {
+        "max": 2.220446049250313e-16,
+        "time": 0.0
+      },
+      "grip_Right": {
+        "max": 2.220446049250313e-16,
+        "time": 0.0
+      },
+      "reach": {
+        "max": 0.0,
+        "time": 0.0
+      }
+    },
+    "geometry_nodes": 10,
+    "triangles": 1164,
+    "fbx": "Animated_Props_FBX/Crew_Carry_Heavy_Loop_TP.fbx"
+  },
+  "Crew_Radar_Tune_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Radar_Tune_TP.glb",
+    "animation": "Crew_Radar_Tune_TP",
+    "role": "navigator",
+    "duration_s": 1.6333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Navigator_Hip",
+      "Gear_Navigator_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Right",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.6,
+      "DialLeft": 0.8,
+      "DialRight": 1.0333333,
+      "Release": 1.1666667,
+      "Done": 1.6333333
+    },
+    "sha256": "9ac5a61a5e6621a80711203a321079ad6bdb3987a3df7240aae4651796a2879d",
+    "test_peaks": {
+      "reach": {
+        "max": 0.1162051370025603,
+        "time": 1.3333333
+      },
+      "pinch": {
+        "max": 1.5700924586837752e-16,
+        "time": 0.8
+      }
+    },
+    "geometry_nodes": 17,
+    "triangles": 1632,
+    "title": "Настройка радара",
+    "stableAssetNode": "Gear_Navigator_Hip_Portable",
+    "fbx": "Animated_Props_FBX/Crew_Radar_Tune_TP.fbx"
+  },
+  "Crew_Wrench_Repair_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Wrench_Repair_TP.glb",
+    "animation": "Crew_Wrench_Repair_TP",
+    "role": "engineer",
+    "duration_s": 2.2666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Engineer_Hip",
+      "Gear_Engineer_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5666667,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 1.9333333,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Grab": 0.5666667,
+      "Contact": 1.0666667,
+      "SecondTurn": 1.4333333,
+      "Release": 1.9333333,
+      "Done": 2.2666667
+    },
+    "sha256": "8d5f09ca2e44a5e06bfbda62609c3e03ccc6dc8daf505722567f50e8f794673b",
+    "test_peaks": {
+      "reach": {
+        "max": 0.09461100786833554,
+        "time": 0.4166667
+      },
+      "grip": {
+        "max": 2.482534153247273e-16,
+        "time": 0.6666667
+      },
+      "tip": {
+        "max": 4.440892098500626e-16,
+        "time": 1.1
+      },
+      "brace": {
+        "max": 2.7755575615628914e-17,
+        "time": 1.0666667
+      }
+    },
+    "geometry_nodes": 15,
+    "triangles": 1676,
+    "title": "Ремонт ключом",
+    "stableAssetNode": "Gear_Engineer_Hip_Portable",
+    "fbx": "Animated_Props_FBX/Crew_Wrench_Repair_TP.fbx"
+  },
+  "Crew_Medic_Case_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Medic_Case_TP.glb",
+    "animation": "Crew_Medic_Case_TP",
+    "role": "medic",
+    "duration_s": 2.1666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Medic_Hip",
+      "Gear_Medic_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5666667,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 1.8666667,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Grab": 0.5666667,
+      "Contact": 1.1666667,
+      "InspectLid": 1.3333333,
+      "Release": 1.8666667,
+      "Done": 2.1666667
+    },
+    "sha256": "bcbf88298ed4bef6b022f2a582c7150989182fa05639d742365dae43f68c4b90",
+    "test_peaks": {
+      "reach": {
+        "max": 0.00687921221655885,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 4.577566798522237e-16,
+        "time": 0.8666667
+      },
+      "brace": {
+        "max": 5.551115123125783e-17,
+        "time": 1.2333333
+      }
+    },
+    "geometry_nodes": 14,
+    "triangles": 1556,
+    "title": "Осмотр аптечки",
+    "stableAssetNode": "Gear_Medic_Hip_Portable",
+    "fbx": "Animated_Props_FBX/Crew_Medic_Case_TP.fbx"
+  },
+  "Crew_Botanist_Seed_Gesture_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Botanist_Seed_Gesture_TP.glb",
+    "animation": "Crew_Botanist_Seed_Gesture_TP",
+    "role": "botanist",
+    "duration_s": 1.8333333,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Botanist_Hip",
+      "Gear_Botanist_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.7333333,
+        "owner": "LeftHand"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.5666667,
+      "SelectVial": 0.7333333,
+      "PlantGesture": 1.3666667,
+      "Done": 1.8333333
+    },
+    "sha256": "581b1f79b1850ea510d1880c752eef7f4d241dd3de1044a73214a489c02d70a1",
+    "test_peaks": {
+      "reach": {
+        "max": 0.00687921221655885,
+        "time": 0.0
+      },
+      "grip": {
+        "max": 2.2887833992611187e-16,
+        "time": 1.1833333
+      }
+    },
+    "geometry_nodes": 19,
+    "triangles": 2104,
+    "title": "Внесение образца",
+    "stableAssetNode": "Gear_Botanist_Hip_Portable",
+    "fbx": "Animated_Props_FBX/Crew_Botanist_Seed_Gesture_TP.fbx"
+  },
+  "Crew_EVA_Clip_Check_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_EVA_Clip_Check_TP.glb",
+    "animation": "Crew_EVA_Clip_Check_TP",
+    "role": "eva",
+    "duration_s": 1.3666667,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_EVA_Hip",
+      "Gear_EVA_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.5666667,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 1.099,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Contact": 0.5666667,
+      "CheckGate": 0.7666667,
+      "Release": 0.8666667,
+      "Done": 1.3666667
+    },
+    "sha256": "6d16e878796ef0bfa5a6700d5b27415bef291992391a49c6731734489bd77ff8",
+    "test_peaks": {
+      "reach": {
+        "max": 0.006879212216559072,
+        "time": 0.0333333
+      },
+      "gate": {
+        "max": 4.577566798522237e-16,
+        "time": 0.7666667
+      }
+    },
+    "geometry_nodes": 12,
+    "triangles": 1324,
+    "title": "Проверка муфты страховки",
+    "stableAssetNode": "Gear_EVA_Hip_Portable",
+    "fbx": "Animated_Props_FBX/Crew_EVA_Clip_Check_TP.fbx"
+  },
+  "Crew_Bio_Scan_TP": {
+    "asset": "Prop_Alternatives_GLB/Crew_Bio_Scan_TP.glb",
+    "animation": "Crew_Bio_Scan_TP",
+    "role": "biologist",
+    "duration_s": 2.5,
+    "hide": [
+      "Crew_New_Glove_Left",
+      "Crew_New_Glove_Right",
+      "Gear_Biologist_Hip",
+      "Gear_Biologist_Hip_Portable"
+    ],
+    "owners": [
+      {
+        "at": 0.0,
+        "owner": "Dock"
+      },
+      {
+        "at": 0.6333333,
+        "owner": "LeftHand"
+      },
+      {
+        "at": 2.2,
+        "owner": "Dock"
+      }
+    ],
+    "hand": "Left",
+    "debugEmpty": true,
+    "markers": {
+      "Grab": 0.6333333,
+      "Contact": 1.1666667,
+      "ScanEnd": 1.7333333,
+      "Release": 2.2,
+      "Done": 2.5
+    },
+    "sha256": "ab7b67665134d76bd75c9e78057888d88c51c92e425d1188ce1ce9b7738c85b2",
+    "test_peaks": {
+      "reach": {
+        "max": 0.06853371432857291,
+        "time": 2.35
+      },
+      "grip": {
+        "max": 2.482534153247273e-16,
+        "time": 2.0
+      },
+      "tipHeight": {
+        "max": 0.12399999999999967,
+        "time": 1.1666667
+      }
+    },
+    "geometry_nodes": 15,
+    "triangles": 1904,
+    "title": "Сканирование образца",
+    "stableAssetNode": "Gear_Biologist_Hip_Portable",
+    "coincident_triangles_removed": 36,
+    "fbx": "Animated_Props_FBX/Crew_Bio_Scan_TP.fbx"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "fps": 60,
+  "clips": {
+    "Bloom_Overview": {
+      "start_f": 1,
+      "end_f": 1681,
+      "loop": true
+    },
+    "Bloom_Seed": {
+      "start_f": 1693,
+      "end_f": 1801,
+      "loop": false
+    },
+    "Bloom_Stage_01": {
+      "start_f": 1813,
+      "end_f": 2029,
+      "loop": true
+    },
+    "Bloom_Grow_01_02": {
+      "start_f": 2041,
+      "end_f": 2209,
+      "loop": false
+    },
+    "Bloom_Stage_02": {
+      "start_f": 2221,
+      "end_f": 2437,
+      "loop": true
+    },
+    "Bloom_Grow_02_03": {
+      "start_f": 2449,
+      "end_f": 2629,
+      "loop": false
+    },
+    "Bloom_Stage_03": {
+      "start_f": 2641,
+      "end_f": 2857,
+      "loop": true
+    },
+    "Bloom_Grow_03_04": {
+      "start_f": 2869,
+      "end_f": 3067,
+      "loop": false
+    },
+    "Bloom_Stage_04": {
+      "start_f": 3079,
+      "end_f": 3295,
+      "loop": true
+    },
+    "Bloom_Grow_04_05": {
+      "start_f": 3307,
+      "end_f": 3592,
+      "loop": false
+    },
+    "Bloom_Stage_05": {
+      "start_f": 3604,
+      "end_f": 3820,
+      "loop": true
+    },
+    "Bloom_Telegraph": {
+      "start_f": 3832,
+      "end_f": 3904,
+      "loop": false
+    },
+    "Bloom_Reach": {
+      "start_f": 3916,
+      "end_f": 3964,
+      "loop": false
+    },
+    "Bloom_Hold": {
+      "start_f": 3976,
+      "end_f": 4120,
+      "loop": true
+    },
+    "Bloom_Release": {
+      "start_f": 4132,
+      "end_f": 4213,
+      "loop": false
+    },
+    "Bloom_Growth_Stop": {
+      "start_f": 4225,
+      "end_f": 4369,
+      "loop": false
+    },
+    "Bloom_Cleanse": {
+      "start_f": 4381,
+      "end_f": 4957,
+      "loop": false
+    },
+    "Bloom_Cleanse_05_04": {
+      "start_f": 4969,
+      "end_f": 5128,
+      "loop": false
+    },
+    "Bloom_Cleanse_04_03": {
+      "start_f": 5140,
+      "end_f": 5257,
+      "loop": false
+    },
+    "Bloom_Cleanse_03_02": {
+      "start_f": 5269,
+      "end_f": 5386,
+      "loop": false
+    },
+    "Bloom_Cleanse_02_01": {
+      "start_f": 5398,
+      "end_f": 5515,
+      "loop": false
+    },
+    "Bloom_Cleanse_01_00": {
+      "start_f": 5527,
+      "end_f": 5644,
+      "loop": false
+    }
+  }
+}

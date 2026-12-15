@@ -1,0 +1,1575 @@
+{
+  "Ship_Systems_Demo": {
+    "name": "Системы корабля",
+    "time": 12,
+    "in": "Ready",
+    "out": "Ready",
+    "loop": true,
+    "markers": [
+      [
+        4.3,
+        "Folded"
+      ],
+      [
+        5.3,
+        "Cooling"
+      ],
+      [
+        10.02,
+        "Deployed"
+      ]
+    ],
+    "cue": "Сводный осмотр • механика",
+    "nodes": [
+      "Beacon_Port0",
+      "Beacon_Port1",
+      "Beacon_Port2",
+      "Beacon_Starboard0",
+      "Beacon_Starboard1",
+      "CCTV_Port",
+      "CCTV_Starboard",
+      "Dish_Pitch",
+      "Dish_Yaw",
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard",
+      "Fan_Rotor_Port",
+      "Fan_Rotor_Starboard",
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard",
+      "Solar_Pin_Port",
+      "Solar_Pin_Starboard",
+      "Solar_Wing_Port",
+      "Solar_Wing_Starboard"
+    ],
+    "start": 1,
+    "end": 361
+  },
+  "Ship_Dish_Track": {
+    "name": "Антенна • поиск сигнала",
+    "time": 8,
+    "in": "Ready",
+    "out": "Ready",
+    "loop": true,
+    "markers": [
+      [
+        2,
+        "BearingA"
+      ],
+      [
+        6,
+        "BearingB"
+      ]
+    ],
+    "cue": "Азимут и угол места",
+    "nodes": [
+      "Dish_Pitch",
+      "Dish_Yaw"
+    ],
+    "start": 365,
+    "end": 605
+  },
+  "Ship_Solar_Deploy": {
+    "name": "Панели • развернуть",
+    "time": 4,
+    "in": "Stowed",
+    "out": "Ready",
+    "loop": false,
+    "markers": [
+      [
+        0.28,
+        "Release"
+      ],
+      [
+        3.85,
+        "Latch"
+      ]
+    ],
+    "cue": "Приводы, щелчок",
+    "nodes": [
+      "Solar_Pin_Port",
+      "Solar_Pin_Starboard",
+      "Solar_Wing_Port",
+      "Solar_Wing_Starboard"
+    ],
+    "start": 609,
+    "end": 729
+  },
+  "Ship_Solar_Retract": {
+    "name": "Панели • сложить",
+    "time": 4,
+    "in": "Ready",
+    "out": "Stowed",
+    "loop": false,
+    "markers": [
+      [
+        0.26,
+        "Release"
+      ],
+      [
+        3.87,
+        "Latch"
+      ]
+    ],
+    "cue": "Приводы, щелчок",
+    "nodes": [
+      "Solar_Pin_Port",
+      "Solar_Pin_Starboard",
+      "Solar_Wing_Port",
+      "Solar_Wing_Starboard"
+    ],
+    "start": 733,
+    "end": 853
+  },
+  "Ship_Radiator_Open": {
+    "name": "Радиаторы • раскрыть",
+    "time": 3,
+    "in": "Ready",
+    "out": "Cooling",
+    "loop": false,
+    "markers": [
+      [
+        0.34,
+        "Servo"
+      ],
+      [
+        2.72,
+        "Settle"
+      ]
+    ],
+    "cue": "96 створок, две секции на борт",
+    "nodes": [
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard"
+    ],
+    "start": 857,
+    "end": 947
+  },
+  "Ship_Radiator_Cool": {
+    "name": "Радиаторы • терморегуляция",
+    "time": 4,
+    "in": "Cooling",
+    "out": "Cooling",
+    "loop": true,
+    "markers": [
+      [
+        0.34,
+        "Servo"
+      ],
+      [
+        2.72,
+        "Settle"
+      ]
+    ],
+    "cue": "96 створок, две секции на борт",
+    "nodes": [
+      "Fan_Rotor_Port",
+      "Fan_Rotor_Starboard",
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard"
+    ],
+    "start": 951,
+    "end": 1071
+  },
+  "Ship_Radiator_Close": {
+    "name": "Радиаторы • закрыть",
+    "time": 3,
+    "in": "Cooling",
+    "out": "Ready",
+    "loop": false,
+    "markers": [
+      [
+        0.34,
+        "Servo"
+      ],
+      [
+        2.72,
+        "Settle"
+      ]
+    ],
+    "cue": "96 створок, две секции на борт",
+    "nodes": [
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard"
+    ],
+    "start": 1075,
+    "end": 1165
+  },
+  "Ship_Airlock_Exit": {
+    "name": "Шлюз • выход",
+    "time": 8,
+    "in": "Cabin",
+    "out": "Vacuum",
+    "loop": false,
+    "markers": [
+      [
+        0.92,
+        "InnerOpen"
+      ],
+      [
+        2.88,
+        "InnerClosed"
+      ],
+      [
+        3.11,
+        "Vent"
+      ],
+      [
+        4.64,
+        "PressureLow"
+      ],
+      [
+        5.83,
+        "OuterOpen"
+      ],
+      [
+        7.9,
+        "Seal"
+      ]
+    ],
+    "cue": "Два замка и пять ступеней давления",
+    "nodes": [
+      "Hatch_Inner",
+      "Hatch_Outer",
+      "Lock_Bolt_Inner",
+      "Lock_Bolt_Outer",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 1169,
+    "end": 1409
+  },
+  "Ship_Airlock_Entry": {
+    "name": "Шлюз • возвращение",
+    "time": 8,
+    "in": "Vacuum",
+    "out": "Cabin",
+    "loop": false,
+    "markers": [
+      [
+        0.92,
+        "OuterOpen"
+      ],
+      [
+        2.88,
+        "OuterClosed"
+      ],
+      [
+        3.11,
+        "Pressurize"
+      ],
+      [
+        4.64,
+        "PressureHigh"
+      ],
+      [
+        5.83,
+        "InnerOpen"
+      ],
+      [
+        7.9,
+        "Seal"
+      ]
+    ],
+    "cue": "Возврат снаружи, закрытие до выравнивания",
+    "nodes": [
+      "Hatch_Inner",
+      "Hatch_Outer",
+      "Lock_Bolt_Inner",
+      "Lock_Bolt_Outer",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 1413,
+    "end": 1653
+  },
+  "Ship_Hatch_Inner": {
+    "name": "Шлюз • внутренняя дверь",
+    "time": 3.4,
+    "in": "Cabin",
+    "out": "Cabin",
+    "loop": false,
+    "markers": [
+      [
+        0.96,
+        "Open"
+      ],
+      [
+        2.26,
+        "Closing"
+      ],
+      [
+        3.3,
+        "Seal"
+      ]
+    ],
+    "cue": "Только при равном давлении",
+    "nodes": [
+      "Hatch_Inner",
+      "Lock_Bolt_Inner"
+    ],
+    "start": 1657,
+    "end": 1759
+  },
+  "Ship_Hatch_Outer": {
+    "name": "Шлюз • наружная дверь",
+    "time": 3.4,
+    "in": "Vacuum",
+    "out": "Vacuum",
+    "loop": false,
+    "markers": [
+      [
+        0.96,
+        "Open"
+      ],
+      [
+        2.26,
+        "Closing"
+      ],
+      [
+        3.3,
+        "Seal"
+      ]
+    ],
+    "cue": "Только при равном давлении",
+    "nodes": [
+      "Hatch_Outer",
+      "Lock_Bolt_Outer",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 1763,
+    "end": 1865
+  },
+  "Ship_Pressure_Equalize": {
+    "name": "Шлюз • набор давления",
+    "time": 3,
+    "in": "Vacuum",
+    "out": "Cabin",
+    "loop": false,
+    "markers": [
+      [
+        0.18,
+        "Pump"
+      ],
+      [
+        2.82,
+        "Equal"
+      ]
+    ],
+    "cue": "Пять ступеней",
+    "nodes": [
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 1869,
+    "end": 1959
+  },
+  "Ship_Lockdown": {
+    "name": "Шлюз • аварийная блокировка",
+    "time": 2,
+    "in": "OuterOpen",
+    "out": "Sealed",
+    "loop": false,
+    "markers": [
+      [
+        0.15,
+        "Alarm"
+      ],
+      [
+        0.93,
+        "Lock"
+      ]
+    ],
+    "cue": "Красная планка, изоляция отсека",
+    "nodes": [
+      "Hatch_Outer",
+      "Lock_Alarm",
+      "Lock_Bolt_Outer",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 1963,
+    "end": 2023
+  },
+  "Ship_Camera_Sweep": {
+    "name": "Внешние камеры • обзор",
+    "time": 7,
+    "in": "Ready",
+    "out": "Ready",
+    "loop": true,
+    "markers": [
+      [
+        3.5,
+        "Reverse"
+      ]
+    ],
+    "cue": "Поворот объективов",
+    "nodes": [
+      "CCTV_Port",
+      "CCTV_Starboard"
+    ],
+    "start": 2027,
+    "end": 2237
+  },
+  "Ship_Beacons": {
+    "name": "Мачты • маячки",
+    "time": 3,
+    "in": "Ready",
+    "out": "Ready",
+    "loop": true,
+    "markers": [
+      [
+        0.7,
+        "PhaseB"
+      ]
+    ],
+    "cue": "Мягкая индикация без вспышек",
+    "nodes": [
+      "Beacon_Port0",
+      "Beacon_Port1",
+      "Beacon_Port2",
+      "Beacon_Starboard0",
+      "Beacon_Starboard1"
+    ],
+    "start": 2241,
+    "end": 2331
+  },
+  "Ship_Drive_Charge": {
+    "name": "Двигатели • заряд",
+    "time": 3,
+    "in": "Off",
+    "out": "Charged",
+    "loop": false,
+    "markers": [
+      [
+        0.38,
+        "Preheat"
+      ],
+      [
+        2.88,
+        "ChargeReady"
+      ]
+    ],
+    "cue": "Тёплый контур сопла",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard"
+    ],
+    "start": 2335,
+    "end": 2425
+  },
+  "Ship_Drive_Ignition": {
+    "name": "Двигатели • запуск",
+    "time": 2.4,
+    "in": "Charged",
+    "out": "Cruise",
+    "loop": false,
+    "markers": [
+      [
+        0.32,
+        "Port"
+      ],
+      [
+        0.59,
+        "Starboard"
+      ],
+      [
+        2.24,
+        "Idle"
+      ]
+    ],
+    "cue": "Последовательное зажигание",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 2429,
+    "end": 2501
+  },
+  "Ship_Drive_Idle": {
+    "name": "Двигатели • тяга",
+    "time": 4,
+    "in": "Cruise",
+    "out": "Cruise",
+    "loop": true,
+    "markers": [
+      [
+        2,
+        "Mid"
+      ]
+    ],
+    "cue": "Небольшое независимое колебание",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 2505,
+    "end": 2625
+  },
+  "Ship_Drive_Stop": {
+    "name": "Двигатели • остановка",
+    "time": 3,
+    "in": "Cruise",
+    "out": "Off",
+    "loop": false,
+    "markers": [
+      [
+        1.27,
+        "Extinguish"
+      ],
+      [
+        2.89,
+        "Cold"
+      ]
+    ],
+    "cue": "Выбег, затем остывание",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 2629,
+    "end": 2719
+  },
+  "Ship_Drive_Fault": {
+    "name": "Двигатели • отказ левого",
+    "time": 2.6,
+    "in": "Cruise",
+    "out": "Limp",
+    "loop": false,
+    "markers": [
+      [
+        0.36,
+        "Dip"
+      ],
+      [
+        1.37,
+        "Trip"
+      ]
+    ],
+    "cue": "Двойной провал тяги и отключение",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 2723,
+    "end": 2801
+  },
+  "Ship_Drive_Restart": {
+    "name": "Двигатели • перезапуск",
+    "time": 3.4,
+    "in": "Limp",
+    "out": "Cruise",
+    "loop": false,
+    "markers": [
+      [
+        0.3,
+        "Prime"
+      ],
+      [
+        1.98,
+        "Ignite"
+      ],
+      [
+        3.21,
+        "Stable"
+      ]
+    ],
+    "cue": "Восстановление левого двигателя",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 2805,
+    "end": 2907
+  },
+  "Ship_Power_Loss": {
+    "name": "Питание • отказ",
+    "time": 3,
+    "in": "Ready",
+    "out": "Blackout",
+    "loop": false,
+    "markers": [
+      [
+        0.31,
+        "Switch"
+      ],
+      [
+        2.69,
+        "Feedback"
+      ]
+    ],
+    "cue": "Окна, двигатели и световой сигнал",
+    "nodes": [
+      "Cabin_Bridge_Port",
+      "Cabin_Bridge_Starboard",
+      "Cabin_Lights_Port",
+      "Cabin_Lights_Starboard",
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Lock_Alarm",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 2911,
+    "end": 3001
+  },
+  "Ship_Power_Restore": {
+    "name": "Питание • возврат",
+    "time": 3,
+    "in": "Blackout",
+    "out": "Ready",
+    "loop": false,
+    "markers": [
+      [
+        0.31,
+        "Switch"
+      ],
+      [
+        2.69,
+        "Feedback"
+      ]
+    ],
+    "cue": "Окна, двигатели и световой сигнал",
+    "nodes": [
+      "Cabin_Bridge_Port",
+      "Cabin_Bridge_Starboard",
+      "Cabin_Lights_Port",
+      "Cabin_Lights_Starboard",
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Lock_Alarm",
+      "Pressure_0",
+      "Pressure_1",
+      "Pressure_2",
+      "Pressure_3",
+      "Pressure_4"
+    ],
+    "start": 3005,
+    "end": 3095
+  },
+  "Ship_Hull_Breach": {
+    "name": "Обшивка • разгерметизация",
+    "time": 3,
+    "in": "Ready",
+    "out": "Breach",
+    "loop": false,
+    "markers": [
+      [
+        0.43,
+        "Impact"
+      ],
+      [
+        0.86,
+        "Leak"
+      ],
+      [
+        1.2,
+        "Alarm"
+      ]
+    ],
+    "cue": "Локальный дефект и струя частиц",
+    "nodes": [
+      "Damage_Breach",
+      "Lock_Alarm",
+      "Service_Face_Port",
+      "Vapor_0",
+      "Vapor_1",
+      "Vapor_2",
+      "Vapor_Stream"
+    ],
+    "start": 3099,
+    "end": 3189
+  },
+  "Ship_EVA_Repair": {
+    "name": "Наружный ремонт • герметизация",
+    "time": 4,
+    "in": "Breach",
+    "out": "Patched",
+    "loop": false,
+    "markers": [
+      [
+        0.5,
+        "Locate"
+      ],
+      [
+        2.1,
+        "Seal"
+      ],
+      [
+        3.62,
+        "Confirmed"
+      ]
+    ],
+    "cue": "Ремонтная накладка и проверка",
+    "nodes": [
+      "Damage_Breach",
+      "Lock_Alarm",
+      "Repair_Actor",
+      "Repair_Actor_Arm_L",
+      "Repair_Actor_Arm_R",
+      "Repair_Bolt_0",
+      "Repair_Bolt_1",
+      "Repair_Bolt_2",
+      "Repair_Bolt_3",
+      "Repair_Cover",
+      "Repair_Tether",
+      "Service_Face_Port",
+      "Vapor_0",
+      "Vapor_1",
+      "Vapor_2",
+      "Vapor_Stream"
+    ],
+    "start": 3193,
+    "end": 3313
+  },
+  "Ship_Aux_Fault": {
+    "name": "Оборудование • заклинивание",
+    "time": 3.2,
+    "in": "Ready",
+    "out": "Jammed",
+    "loop": false,
+    "markers": [
+      [
+        0.83,
+        "Jam"
+      ],
+      [
+        1.62,
+        "Warning"
+      ]
+    ],
+    "cue": "Панель, камеры, антенна и радиатор",
+    "nodes": [
+      "Aux_Flag_Port",
+      "Aux_Status_Port",
+      "Aux_Status_Starboard",
+      "CCTV_Port",
+      "Dish_Pitch",
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Lock_Alarm",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard",
+      "Solar_Pin_Port",
+      "Solar_Wing_Port"
+    ],
+    "start": 3317,
+    "end": 3413
+  },
+  "Ship_Aux_Restore": {
+    "name": "Оборудование • восстановление",
+    "time": 3.5,
+    "in": "Jammed",
+    "out": "Cooling",
+    "loop": false,
+    "markers": [
+      [
+        0.39,
+        "Reset"
+      ],
+      [
+        2.92,
+        "Checked"
+      ]
+    ],
+    "cue": "Восстановление хода приводов",
+    "nodes": [
+      "Aux_Flag_Port",
+      "Aux_Status_Port",
+      "Aux_Status_Starboard",
+      "CCTV_Port",
+      "Dish_Pitch",
+      "Fin_Port_0_00",
+      "Fin_Port_0_01",
+      "Fin_Port_0_02",
+      "Fin_Port_0_03",
+      "Fin_Port_0_04",
+      "Fin_Port_0_05",
+      "Fin_Port_0_06",
+      "Fin_Port_0_07",
+      "Fin_Port_0_08",
+      "Fin_Port_0_09",
+      "Fin_Port_0_10",
+      "Fin_Port_0_11",
+      "Fin_Port_0_12",
+      "Fin_Port_0_13",
+      "Fin_Port_0_14",
+      "Fin_Port_0_15",
+      "Fin_Port_0_16",
+      "Fin_Port_0_17",
+      "Fin_Port_0_18",
+      "Fin_Port_0_19",
+      "Fin_Port_0_20",
+      "Fin_Port_0_21",
+      "Fin_Port_0_22",
+      "Fin_Port_0_23",
+      "Fin_Port_1_00",
+      "Fin_Port_1_01",
+      "Fin_Port_1_02",
+      "Fin_Port_1_03",
+      "Fin_Port_1_04",
+      "Fin_Port_1_05",
+      "Fin_Port_1_06",
+      "Fin_Port_1_07",
+      "Fin_Port_1_08",
+      "Fin_Port_1_09",
+      "Fin_Port_1_10",
+      "Fin_Port_1_11",
+      "Fin_Port_1_12",
+      "Fin_Port_1_13",
+      "Fin_Port_1_14",
+      "Fin_Port_1_15",
+      "Fin_Port_1_16",
+      "Fin_Port_1_17",
+      "Fin_Port_1_18",
+      "Fin_Port_1_19",
+      "Fin_Port_1_20",
+      "Fin_Port_1_21",
+      "Fin_Port_1_22",
+      "Fin_Port_1_23",
+      "Fin_Starboard_0_00",
+      "Fin_Starboard_0_01",
+      "Fin_Starboard_0_02",
+      "Fin_Starboard_0_03",
+      "Fin_Starboard_0_04",
+      "Fin_Starboard_0_05",
+      "Fin_Starboard_0_06",
+      "Fin_Starboard_0_07",
+      "Fin_Starboard_0_08",
+      "Fin_Starboard_0_09",
+      "Fin_Starboard_0_10",
+      "Fin_Starboard_0_11",
+      "Fin_Starboard_0_12",
+      "Fin_Starboard_0_13",
+      "Fin_Starboard_0_14",
+      "Fin_Starboard_0_15",
+      "Fin_Starboard_0_16",
+      "Fin_Starboard_0_17",
+      "Fin_Starboard_0_18",
+      "Fin_Starboard_0_19",
+      "Fin_Starboard_0_20",
+      "Fin_Starboard_0_21",
+      "Fin_Starboard_0_22",
+      "Fin_Starboard_0_23",
+      "Fin_Starboard_1_00",
+      "Fin_Starboard_1_01",
+      "Fin_Starboard_1_02",
+      "Fin_Starboard_1_03",
+      "Fin_Starboard_1_04",
+      "Fin_Starboard_1_05",
+      "Fin_Starboard_1_06",
+      "Fin_Starboard_1_07",
+      "Fin_Starboard_1_08",
+      "Fin_Starboard_1_09",
+      "Fin_Starboard_1_10",
+      "Fin_Starboard_1_11",
+      "Fin_Starboard_1_12",
+      "Fin_Starboard_1_13",
+      "Fin_Starboard_1_14",
+      "Fin_Starboard_1_15",
+      "Fin_Starboard_1_16",
+      "Fin_Starboard_1_17",
+      "Fin_Starboard_1_18",
+      "Fin_Starboard_1_19",
+      "Fin_Starboard_1_20",
+      "Fin_Starboard_1_21",
+      "Fin_Starboard_1_22",
+      "Fin_Starboard_1_23",
+      "Lock_Alarm",
+      "Radiator_Link_Port",
+      "Radiator_Link_Starboard",
+      "Solar_Pin_Port",
+      "Solar_Wing_Port"
+    ],
+    "start": 3417,
+    "end": 3522
+  },
+  "Ship_Maneuver": {
+    "name": "Маневровые двигатели",
+    "time": 3,
+    "in": "Ready",
+    "out": "Ready",
+    "loop": false,
+    "markers": [
+      [
+        0.31,
+        "Yaw"
+      ],
+      [
+        1.67,
+        "Counter"
+      ]
+    ],
+    "cue": "Диагональная пара и контримпульс",
+    "nodes": [
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Jet_Port-38",
+      "Jet_Port29",
+      "Jet_Starboard-38",
+      "Jet_Starboard29"
+    ],
+    "start": 3526,
+    "end": 3616
+  },
+  "Ship_Jump_Start": {
+    "name": "Прыжок • вход",
+    "time": 3,
+    "in": "Cruise",
+    "out": "Jump",
+    "loop": false,
+    "markers": [
+      [
+        1.9,
+        "JumpCue"
+      ],
+      [
+        2.83,
+        "Hold"
+      ]
+    ],
+    "cue": "Только визуальный сигнал тяги",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 3620,
+    "end": 3710
+  },
+  "Ship_Jump_End": {
+    "name": "Прыжок • выход",
+    "time": 3,
+    "in": "Jump",
+    "out": "Cruise",
+    "loop": false,
+    "markers": [
+      [
+        1.9,
+        "JumpCue"
+      ],
+      [
+        2.83,
+        "Hold"
+      ]
+    ],
+    "cue": "Только визуальный сигнал тяги",
+    "nodes": [
+      "Drive_Status_Port",
+      "Drive_Status_Starboard",
+      "Engine_Core_Port",
+      "Engine_Core_Starboard",
+      "Engine_Flame_Core_Port",
+      "Engine_Flame_Core_Starboard",
+      "Engine_Gimbal_Port",
+      "Engine_Gimbal_Starboard",
+      "Engine_Iris_Port",
+      "Engine_Iris_Starboard",
+      "Engine_Plumage_Port",
+      "Engine_Plumage_Starboard"
+    ],
+    "start": 3714,
+    "end": 3804
+  },
+  "Ship_Menu_Drift": {
+    "name": "Меню • постановочный дрейф",
+    "time": 12,
+    "in": "Menu",
+    "out": "Menu",
+    "loop": true,
+    "markers": [
+      [
+        6,
+        "Apex"
+      ]
+    ],
+    "cue": "Только заставка; не применять к игровому контроллеру",
+    "nodes": [
+      "AURORA7",
+      "Beacon_Port0",
+      "Beacon_Port1",
+      "Beacon_Port2",
+      "Beacon_Starboard0",
+      "Beacon_Starboard1"
+    ],
+    "start": 3808,
+    "end": 4168
+  }
+}

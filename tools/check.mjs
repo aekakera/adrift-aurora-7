@@ -12,12 +12,17 @@ function walk(dir) {
   })
 }
 const files=walk('.')
+// A GitHub directory link must point to a nonempty directory with the exact spelling.
+const targets=new Set(files)
+for(const file of files){
+  for(let dir=path.dirname(file);dir!=='.';dir=path.dirname(dir))targets.add(dir)
+}
 let links=0
 for(const f of files.filter(x=>x.endsWith('.md'))){
   for(const [,url] of read(f).matchAll(/\]\(([^)]+)\)/g)){
     if(/^(https?:|#)/.test(url))continue
     const target=path.normalize(path.join(path.dirname(f),decodeURIComponent(url.split('#')[0])))
-    assert(files.includes(target), f+' -> '+url)
+    assert(targets.has(target), f+' -> '+url)
     links++
   }
 }

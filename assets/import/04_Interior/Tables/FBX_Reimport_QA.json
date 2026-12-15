@@ -1,0 +1,86 @@
+{
+  "D01_Aurora7_Interior": {
+    "mesh_objects": 184,
+    "bounds_m": [
+      -40.13,
+      40.081,
+      -12.73,
+      12.681,
+      9.006,
+      12.599
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 184,
+    "FBX_has_game_simulation": false
+  },
+  "D02_Aurora7_Interior": {
+    "mesh_objects": 191,
+    "bounds_m": [
+      -40.081,
+      40.081,
+      -12.681,
+      12.55,
+      4.406,
+      8.156
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 261,
+    "FBX_has_game_simulation": false
+  },
+  "D03_Aurora7_Interior": {
+    "mesh_objects": 175,
+    "bounds_m": [
+      -40.081,
+      40.081,
+      -12.745,
+      12.681,
+      -0.305,
+      3.556
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 276,
+    "FBX_has_game_simulation": false
+  },
+  "Common_A_B_L_Shafts": {
+    "mesh_objects": 6,
+    "bounds_m": [
+      -26.65,
+      26.65,
+      2.1205,
+      6.635,
+      -0.039,
+      12.5965
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 6,
+    "FBX_has_game_simulation": false
+  },
+  "Optional_EVA_Standalone_Platform": {
+    "mesh_objects": 1,
+    "bounds_m": [
+      -25.79,
+      -17.81,
+      -18.225,
+      -12.36864,
+      -1.2633,
+      3.5
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 6,
+    "FBX_has_game_simulation": false
+  },
+  "Modules_31_40": {
+    "mesh_objects": 29,
+    "bounds_m": [
+      -3.15,
+      57.2255,
+      -2.281,
+      21.635,
+      -0.137,
+      12.5965
+    ],
+    "meters_delta": 0.0,
+    "material_slots": 29,
+    "FBX_has_game_simulation": false
+  }
+}

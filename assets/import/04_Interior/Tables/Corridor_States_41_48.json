@@ -1,0 +1,74 @@
+[
+  {
+    "id": 41,
+    "title": "Emergency lamps",
+    "start": 1,
+    "end": 120,
+    "show_wall": true,
+    "power": false,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 42,
+    "title": "Power disabled",
+    "start": 121,
+    "end": 240,
+    "show_wall": true,
+    "power": false,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 43,
+    "title": "Bloom stage",
+    "start": 241,
+    "end": 360,
+    "show_wall": true,
+    "power": true,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 44,
+    "title": "Damage",
+    "start": 361,
+    "end": 480,
+    "show_wall": true,
+    "power": true,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 45,
+    "title": "Nominal",
+    "start": 481,
+    "end": 600,
+    "show_wall": true,
+    "power": true,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 46,
+    "title": "Decompression appearance",
+    "start": 601,
+    "end": 720,
+    "show_wall": false,
+    "power": true,
+    "breach_non_walkable": true
+  },
+  {
+    "id": 47,
+    "title": "Isolation bulkhead",
+    "start": 721,
+    "end": 840,
+    "show_wall": true,
+    "power": false,
+    "breach_non_walkable": false
+  },
+  {
+    "id": 48,
+    "title": "Repaired wall",
+    "start": 841,
+    "end": 960,
+    "show_wall": true,
+    "power": true,
+    "breach_non_walkable": false
+  }
+]

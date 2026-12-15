@@ -1,0 +1,9 @@
+{
+  "exact_canonical_Crawl": "separate verified 60 fps FBX and 120 fps sampled local Blender keys; named combined export at 30 fps",
+  "clip_count": 82,
+  "modified_action": [
+    "Crew_Crawl"
+  ],
+  "rig_count": 16,
+  "preview_only_runtime_bank_not_included_in_zip": true
+}

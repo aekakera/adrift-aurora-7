@@ -1,0 +1,104 @@
+{
+  "full_hull_sha256": "d8eaebdacfa0a737f0282f18737b68c4cdcac95d2e9011e483b4d87d09f2cb20",
+  "rooms_checked": 30,
+  "intersections_with_8_structural_hull_meshes": {},
+  "signed_hull_threshold": [
+    -21.8,
+    -12.6,
+    0.0
+  ],
+  "two_body_proxy_routes_across_matched_signed_hull": {
+    "actor_1": {
+      "samples": 231,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.32454,
+        [
+          -22.45,
+          -11.73333,
+          0.36
+        ],
+        "R30_Static_AIRLOCK",
+        [
+          -22.46748,
+          -11.73991,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "actor_2": {
+      "samples": 231,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -21.15,
+          -11.66111,
+          0.36
+        ],
+        "R30_Static_AIRLOCK",
+        [
+          -21.15,
+          -11.66111,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    }
+  },
+  "signed_dual_casing_mesh_check": "Two exterior leaves disabled in mounted-fit test so one room interlock owns the threshold; standalone platform omitted.",
+  "interior_leaf_sweep": {
+    "R30_Inner_Left": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    },
+    "R30_Inner_Right": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    },
+    "R30_Outer_Left_Main": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    },
+    "R30_Outer_Left_Pocket": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    },
+    "R30_Outer_Right_Main": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    },
+    "R30_Outer_Right_Pocket": {
+      "samples_60hz": 61,
+      "samples_with_intersection": 0,
+      "hit_nodes": [],
+      "first_hits": []
+    }
+  },
+  "animated_interlock_sample_count": 268,
+  "simultaneous_native_open_violation": [],
+  "measurement_limit": "No exterior game physics, Crawler, multiplayer networking or Roblox runtime. Clearance checks of authored mesh/pose only."
+}

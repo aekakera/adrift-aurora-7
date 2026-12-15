@@ -1,0 +1,237 @@
+{
+  "Crew_Ladder_Climb": {
+    "asset": "Animated_Alternatives_GLB/ladder-rack.glb",
+    "duration_s": 1.6,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Ladder_Climb",
+    "upper_rungs": 0.4,
+    "foot_contacts": {
+      "L_start": 0.147,
+      "R_start": 0.547
+    },
+    "forward_glb": 1.414,
+    "static_fbx": "Import_FBX/ladder-rack.fbx"
+  },
+  "Crew_Threshold_Vault": {
+    "asset": "Animated_Alternatives_GLB/threshold-deck.glb",
+    "duration_s": 1.4333333333333333,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Threshold_Vault",
+    "low_plane_y": 0,
+    "high_plane_y": 0.39,
+    "high_leading_z": 1.135,
+    "static_fbx": "Import_FBX/threshold-deck.fbx"
+  },
+  "Crew_Sit_Down": {
+    "asset": "Animated_Alternatives_GLB/pilot-seat.glb",
+    "duration_s": 1.2333333333333334,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "seat_height_y": 1.4958,
+    "seat_center_z": -0.575,
+    "static_fbx": "Import_FBX/pilot-seat.fbx"
+  },
+  "Crew_Sit_Idle": {
+    "asset": "Animated_Alternatives_GLB/pilot-seat.glb",
+    "duration_s": 2.7333333333333334,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "seat_height_y": 1.4958,
+    "seat_center_z": -0.575,
+    "static_fbx": "Import_FBX/pilot-seat.fbx"
+  },
+  "Crew_Sit_Up": {
+    "asset": "Animated_Alternatives_GLB/pilot-seat.glb",
+    "duration_s": 1.1333333333333333,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "seat_height_y": 1.4958,
+    "seat_center_z": -0.575,
+    "static_fbx": "Import_FBX/pilot-seat.fbx"
+  },
+  "Crew_Bunk_Rest": {
+    "asset": "Animated_Alternatives_GLB/crew-bunk.glb",
+    "duration_s": 3.2666666666666666,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "global_deck_y": 0.127,
+    "static_fbx": "Import_FBX/crew-bunk.fbx"
+  },
+  "Crew_Cryo_Sleep": {
+    "asset": "Animated_Alternatives_GLB/cryo-cell.glb",
+    "duration_s": 3.566666666666667,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Cryo_Sleep",
+    "sleep_pelvis_support_y": 0.304,
+    "seat_exit_support_y": 1.4958,
+    "static_fbx": "Import_FBX/cryo-cell.fbx"
+  },
+  "Crew_Cryo_Wake": {
+    "asset": "Animated_Alternatives_GLB/cryo-cell.glb",
+    "duration_s": 2.3333333333333335,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Cryo_Wake",
+    "sleep_pelvis_support_y": 0.304,
+    "seat_exit_support_y": 1.4958,
+    "static_fbx": "Import_FBX/cryo-cell.fbx"
+  },
+  "Crew_Cryo_Exit": {
+    "asset": "Animated_Alternatives_GLB/cryo-cell.glb",
+    "duration_s": 1.9,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Cryo_Exit",
+    "sleep_pelvis_support_y": 0.304,
+    "seat_exit_support_y": 1.4958,
+    "static_fbx": "Import_FBX/cryo-cell.fbx"
+  },
+  "Crew_Locker_Enter": {
+    "asset": "Animated_Alternatives_GLB/locker-bay.glb",
+    "duration_s": 1.1,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Locker_Enter",
+    "hand": "RightHand",
+    "static_fbx": "Import_FBX/locker-bay.fbx"
+  },
+  "Crew_Locker_Wait": {
+    "asset": "Animated_Alternatives_GLB/locker-bay.glb",
+    "duration_s": 2.7333333333333334,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Locker_Wait",
+    "hand": "RightHand",
+    "static_fbx": "Import_FBX/locker-bay.fbx"
+  },
+  "Crew_Locker_Exit": {
+    "asset": "Animated_Alternatives_GLB/locker-bay.glb",
+    "duration_s": 1.0333333333333334,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_Locker_Exit",
+    "hand": "RightHand",
+    "static_fbx": "Import_FBX/locker-bay.fbx"
+  },
+  "Crew_EVA_GrabRail": {
+    "asset": "Animated_Alternatives_GLB/eva-rail.glb",
+    "duration_s": 1.2,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_GrabRail",
+    "hand": "both",
+    "rail_hand_point_BU": [
+      0,
+      4.15,
+      1.525
+    ],
+    "static_fbx": "Import_FBX/eva-rail.fbx"
+  },
+  "Crew_EVA_PushOff": {
+    "asset": "Animated_Alternatives_GLB/eva-rail.glb",
+    "duration_s": 0.9666666666666667,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_PushOff",
+    "hand": "both",
+    "rail_hand_point_BU": [
+      0,
+      4.15,
+      1.525
+    ],
+    "static_fbx": "Import_FBX/eva-rail.fbx"
+  },
+  "Crew_EVA_Brake": {
+    "asset": "Animated_Alternatives_GLB/eva-rail.glb",
+    "duration_s": 1.2333333333333334,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_Brake",
+    "hand": "both",
+    "rail_hand_point_BU": [
+      0,
+      4.15,
+      1.525
+    ],
+    "static_fbx": "Import_FBX/eva-rail.fbx"
+  },
+  "Crew_EVA_Anchor": {
+    "asset": "Animated_Alternatives_GLB/eva-rail.glb",
+    "duration_s": 1.3666666666666667,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_Anchor",
+    "hand": "both",
+    "rail_hand_point_BU": [
+      0,
+      4.15,
+      1.525
+    ],
+    "static_fbx": "Import_FBX/eva-rail.fbx"
+  },
+  "Crew_EVA_Airlock": {
+    "asset": "Animated_Alternatives_GLB/eva-rail.glb",
+    "duration_s": 1.5,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_Airlock",
+    "hand": "both",
+    "rail_hand_point_BU": [
+      0,
+      4.15,
+      1.525
+    ],
+    "static_fbx": "Import_FBX/eva-rail.fbx"
+  },
+  "Crew_EVA_Equip": {
+    "asset": "Animated_Alternatives_GLB/eva-tether.glb",
+    "duration_s": 1.4666666666666666,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_Equip",
+    "hand": "RightHand",
+    "test_fixture": "EVA right tether and safety gate; not server inventory",
+    "hideDock": {
+      "role": "eva",
+      "nodes": [
+        "Gear_EVA_Hip"
+      ]
+    },
+    "static_fbx": "Import_FBX/eva-tether.fbx"
+  },
+  "Crew_EVA_ClipTether": {
+    "asset": "Animated_Alternatives_GLB/eva-tether.glb",
+    "duration_s": 1.1333333333333333,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_ClipTether",
+    "hand": "RightHand",
+    "test_fixture": "EVA right tether and safety gate; not server inventory",
+    "hideDock": {
+      "role": "eva",
+      "nodes": [
+        "Gear_EVA_Hip"
+      ]
+    },
+    "static_fbx": "Import_FBX/eva-tether.fbx"
+  },
+  "Crew_EVA_Tension": {
+    "asset": "Animated_Alternatives_GLB/eva-tether.glb",
+    "duration_s": 1.4333333333333333,
+    "units": "crew BU",
+    "hide_flat_grid": true,
+    "animation": "Crew_EVA_Tension",
+    "hand": "RightHand",
+    "test_fixture": "EVA right tether and safety gate; not server inventory",
+    "hideDock": {
+      "role": "eva",
+      "nodes": [
+        "Gear_EVA_Hip"
+      ]
+    },
+    "static_fbx": "Import_FBX/eva-tether.fbx"
+  }
+}

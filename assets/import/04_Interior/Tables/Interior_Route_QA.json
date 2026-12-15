@@ -1,0 +1,2765 @@
+{
+  "software": "4.3.2",
+  "private": true,
+  "build": "detail",
+  "rooms": 30,
+  "moving_leaf_closed_pivots": [
+    [
+      "R30_Inner_Left",
+      [
+        -23.672,
+        -7.44,
+        1.25
+      ]
+    ],
+    [
+      "R30_Inner_Right",
+      [
+        -23.672,
+        -8.56,
+        1.25
+      ]
+    ],
+    [
+      "R30_Outer_Left_Main",
+      [
+        -21.4925,
+        -12.187,
+        1.25
+      ]
+    ],
+    [
+      "R30_Outer_Left_Pocket",
+      [
+        -20.8775,
+        -12.023,
+        1.25
+      ]
+    ],
+    [
+      "R30_Outer_Right_Main",
+      [
+        -22.1075,
+        -12.187,
+        1.25
+      ]
+    ],
+    [
+      "R30_Outer_Right_Pocket",
+      [
+        -22.7225,
+        -12.023,
+        1.25
+      ]
+    ]
+  ],
+  "route_graph": {
+    "connected_rooms": 30,
+    "connected_without_lift": 30,
+    "room_30_links": [
+      "Door_29_30",
+      "Door_30_Outer"
+    ],
+    "EVA_links": [
+      "Door_30_Outer"
+    ]
+  },
+  "summary_axes": "metres, +Z up; geometry-only probes. Stretcher carried with fore/aft capsule checks.",
+  "single_actor": {
+    "11_entry_to_A": {
+      "samples": 333,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_01",
+        [
+          -32.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "A_ramp_D2_D1": {
+      "samples": 546,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.65,
+        1.1,
+        1.5
+      ],
+      "closest": [
+        0.39753,
+        [
+          -22.58,
+          4.58727,
+          8.28182
+        ],
+        "INT_ARCH_Stair_A_Flights",
+        [
+          -22.58,
+          4.32745,
+          7.98095
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "A_exit_to_01": {
+      "samples": 468,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_01",
+        [
+          -32.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "01_return_to_02": {
+      "samples": 831,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_01",
+        [
+          -32.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "A_no_lift_D3_D2": {
+      "samples": 546,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.65,
+        1.1,
+        1.5
+      ],
+      "closest": [
+        0.39753,
+        [
+          -22.58,
+          3.23273,
+          4.72727
+        ],
+        "INT_ARCH_Stair_A_Flights",
+        [
+          -22.58,
+          2.9729,
+          4.42641
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "B_no_lift_D3_D2": {
+      "samples": 546,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.65,
+        1.1,
+        1.5
+      ],
+      "closest": [
+        0.39753,
+        [
+          25.42,
+          3.23273,
+          4.72727
+        ],
+        "INT_ARCH_Stair_B_Flights",
+        [
+          25.42,
+          2.9729,
+          4.42641
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "B_no_lift_D2_D1": {
+      "samples": 546,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.65,
+        1.1,
+        1.5
+      ],
+      "closest": [
+        0.39753,
+        [
+          25.42,
+          4.58727,
+          8.28182
+        ],
+        "INT_ARCH_Stair_B_Flights",
+        [
+          25.42,
+          4.32745,
+          7.98095
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "27_to_lift": {
+      "samples": 792,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31753,
+        [
+          0.0,
+          1.9,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_03",
+        [
+          0.0,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_12": {
+      "samples": 771,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31753,
+        [
+          0.0,
+          1.9,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_13": {
+      "samples": 771,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31753,
+        [
+          0.0,
+          1.9,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "16_to_17": {
+      "samples": 288,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_04",
+        [
+          16.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "17_to_lift": {
+      "samples": 765,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31753,
+        [
+          0.0,
+          1.9,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_04": {
+      "samples": 438,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31753,
+        [
+          0.0,
+          1.9,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          0.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "04_to_05": {
+      "samples": 459,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          4.65,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          4.65,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "26_to_29_EVA_preparation": {
+      "samples": 1734,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          4.65,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_03",
+        [
+          4.65,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "29_to_30_inner_only": {
+      "samples": 225,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -23.42609,
+          -8.0,
+          0.36
+        ],
+        "R30_Static_AIRLOCK",
+        [
+          -23.42609,
+          -8.0,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "30_to_EVA_outer_only": {
+      "samples": 183,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -21.8,
+          -11.76429,
+          0.36
+        ],
+        "R30_Static_AIRLOCK",
+        [
+          -21.8,
+          -11.76429,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "return_outer_only": {
+      "samples": 183,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -21.8,
+          -15.96923,
+          0.36
+        ],
+        "EX_Starboard_EVA_Platform",
+        [
+          -21.8,
+          -15.96923,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    }
+  },
+  "room_door_passes": {
+    "01": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_01",
+        [
+          -32.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "02": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -16.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_02",
+        [
+          -16.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "04": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          4.65,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          4.65,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "06": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_04",
+        [
+          16.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "09": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_05",
+        [
+          32.0,
+          1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "10": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          -1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_01",
+        [
+          -32.0,
+          -1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "03": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -16.0,
+          -1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_02",
+        [
+          -16.0,
+          -1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "05": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          0.0,
+          -1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          0.0,
+          -1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "07": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          -1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_04",
+        [
+          16.0,
+          -1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "08": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          -1.91304,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_05",
+        [
+          32.0,
+          -1.8955,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "11": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_01",
+        [
+          -32.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "12": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -16.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_02",
+        [
+          -16.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "14": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          4.65,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          4.65,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "16": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_04",
+        [
+          16.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "18": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_05",
+        [
+          32.0,
+          1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "20": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          -1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_01",
+        [
+          -32.0,
+          -1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "13": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -16.0,
+          -1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_02",
+        [
+          -16.0,
+          -1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "15": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          0.0,
+          -1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          -1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "17": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          -1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_04",
+        [
+          16.0,
+          -1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "19": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          -1.91304,
+          4.96
+        ],
+        "INT_ARCH_01_Corridor_D2_05",
+        [
+          32.0,
+          -1.8955,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "24": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_01",
+        [
+          -32.0,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "25": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -16.0,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_02",
+        [
+          -16.0,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "26": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          4.65,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_03",
+        [
+          4.65,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "23": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_04",
+        [
+          16.0,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "21": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_05",
+        [
+          32.0,
+          1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "29": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          -32.0,
+          -1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_01",
+        [
+          -32.0,
+          -1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "28": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          0.0,
+          -1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_03",
+        [
+          0.0,
+          -1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "27": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          16.0,
+          -1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_04",
+        [
+          16.0,
+          -1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "22": {
+      "samples": 99,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.31798,
+        [
+          32.0,
+          -1.91304,
+          0.36
+        ],
+        "INT_ARCH_01_Corridor_D3_05",
+        [
+          32.0,
+          -1.8955,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    }
+  },
+  "cargo_or_stretcher": {
+    "27_to_lift": {
+      "samples": 5808,
+      "radius_m": 0.28,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          16.0,
+          -1.89316,
+          0.66
+        ],
+        "INT_ARCH_01_Corridor_D3_04",
+        [
+          16.0,
+          -1.89322,
+          0.0425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_12": {
+      "samples": 5688,
+      "radius_m": 0.28,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          0.0,
+          1.895,
+          5.26
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.895,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_13": {
+      "samples": 5688,
+      "radius_m": 0.28,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          0.0,
+          1.895,
+          5.26
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.895,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "16_to_17": {
+      "samples": 1308,
+      "radius_m": 0.23,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          16.0,
+          1.88526,
+          5.26
+        ],
+        "INT_ARCH_01_Corridor_D2_04",
+        [
+          16.0,
+          1.88526,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "17_to_lift": {
+      "samples": 2832,
+      "radius_m": 0.23,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          -0.0,
+          1.87625,
+          5.26
+        ],
+        "INT_ARCH_01_Corridor_D2_03",
+        [
+          0.0,
+          1.87625,
+          4.6425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_to_04": {
+      "samples": 1764,
+      "radius_m": 0.23,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          0.0,
+          1.87625,
+          9.86
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          0.0,
+          1.87625,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "04_to_05": {
+      "samples": 1968,
+      "radius_m": 0.23,
+      "floor_heights_m": [
+        0.66,
+        1.04,
+        1.5
+      ],
+      "closest": [
+        0.6175,
+        [
+          0.0,
+          -1.88526,
+          9.86
+        ],
+        "INT_ARCH_01_Corridor_D1_03",
+        [
+          0.0,
+          -1.88539,
+          9.2425
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    }
+  },
+  "final_medical_docks": {
+    "12.Bed_A_StretcherDock": {
+      "size_m": [
+        3.61,
+        0.98,
+        1.8
+      ],
+      "world_pose_samples": 1723,
+      "first_hits": [],
+      "passes": true,
+      "w_world_dock": [
+        -19.9,
+        7.165,
+        4.6
+      ]
+    },
+    "12.Bed_B_StretcherDock": {
+      "size_m": [
+        3.61,
+        0.98,
+        1.8
+      ],
+      "world_pose_samples": 1723,
+      "first_hits": [],
+      "passes": true,
+      "w_world_dock": [
+        -12.1,
+        7.165,
+        4.6
+      ]
+    },
+    "13.SideDock": {
+      "size_m": [
+        3.61,
+        0.98,
+        1.8
+      ],
+      "world_pose_samples": 1592,
+      "first_hits": [],
+      "passes": true,
+      "w_world_dock": [
+        -15.500001,
+        -7.968,
+        4.6
+      ]
+    },
+    "17.Harvest_Packing": {
+      "stand_world": [
+        15.999999,
+        -9.32,
+        4.6
+      ],
+      "checks": {
+        "samples": 3,
+        "radius_m": 0.34,
+        "floor_heights_m": [
+          0.36,
+          0.91,
+          1.48
+        ],
+        "closest": [
+          0.35105,
+          [
+            16.0,
+            -9.32,
+            4.96
+          ],
+          "INT_ARCH_R17_Floor",
+          [
+            16.006,
+            -9.32,
+            4.609
+          ]
+        ],
+        "obstructed_samples": 0,
+        "first_hits": []
+      }
+    },
+    "R04.Tray_Staging": {
+      "use_world": [
+        4.4,
+        8.2,
+        9.2
+      ],
+      "checks": {
+        "samples": 3,
+        "radius_m": 0.34,
+        "floor_heights_m": [
+          0.36,
+          0.91,
+          1.48
+        ],
+        "closest": [
+          0.35,
+          [
+            4.4,
+            8.2,
+            9.56
+          ],
+          "INT_ARCH_R04_Floor",
+          [
+            4.4,
+            8.2,
+            9.21
+          ]
+        ],
+        "obstructed_samples": 0,
+        "first_hits": []
+      }
+    }
+  },
+  "group_and_airlock": {
+    "hallway_6": {
+      "samples": 54,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.35,
+        [
+          -19.4,
+          -0.61,
+          9.56
+        ],
+        "INT_ARCH_01_Corridor_D1_02",
+        [
+          -19.4,
+          -0.61,
+          9.21
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "lift_6": {
+      "samples": 18,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.35,
+        [
+          -0.99,
+          3.4,
+          4.96
+        ],
+        "INT_ARCH_Lift_Car_Moving",
+        [
+          -0.99,
+          3.4,
+          4.61
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "EVA_pair_forward": {
+      "samples": 450,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -21.15,
+          -11.70946,
+          0.36
+        ],
+        "R30_Static_AIRLOCK",
+        [
+          -21.15,
+          -11.70946,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "EVA_pair_back": {
+      "samples": 450,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.324,
+        [
+          -21.15,
+          -16.02297,
+          0.36
+        ],
+        "EX_Starboard_EVA_Platform",
+        [
+          -21.15,
+          -16.02297,
+          0.036
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "EVA_hold_pair_closed": {
+      "samples": 6,
+      "radius_m": 0.34,
+      "floor_heights_m": [
+        0.36,
+        0.91,
+        1.48
+      ],
+      "closest": [
+        0.35,
+        [
+          -22.45,
+          -10.62,
+          0.36
+        ],
+        "INT_ARCH_R30_Floor",
+        [
+          -22.45,
+          -10.62,
+          0.01
+        ]
+      ],
+      "obstructed_samples": 0,
+      "first_hits": []
+    },
+    "interlock_Inner_Reentry_Blocked": [
+      {
+        "p": [
+          -24.19,
+          -8.0,
+          1.2
+        ],
+        "nearest": "R30_Inner_Right",
+        "d": 0.41992,
+        "close": false
+      },
+      {
+        "p": [
+          -24.09,
+          -8.0,
+          1.2
+        ],
+        "nearest": "R30_Inner_Right",
+        "d": 0.32099,
+        "close": false
+      },
+      {
+        "p": [
+          -24.0,
+          -8.0,
+          1.2
+        ],
+        "nearest": "R30_Inner_Right",
+        "d": 0.23274,
+        "close": true
+      },
+      {
+        "p": [
+          -23.91,
+          -8.0,
+          1.2
+        ],
+        "nearest": "R30_Inner_Right",
+        "d": 0.14661,
+        "close": true
+      },
+      {
+        "p": [
+          -23.81,
+          -8.0,
+          1.2
+        ],
+        "nearest": "R30_Inner_Right",
+        "d": 0.06365,
+        "close": true
+      }
+    ],
+    "interlock_Outer_Exit_Blocked": [
+      {
+        "p": [
+          -21.8,
+          -12.79,
+          1.2
+        ],
+        "nearest": "R30_Outer_Right_Main",
+        "d": 0.5495,
+        "close": false
+      },
+      {
+        "p": [
+          -21.8,
+          -12.69,
+          1.2
+        ],
+        "nearest": "R30_Outer_Right_Main",
+        "d": 0.4495,
+        "close": false
+      },
+      {
+        "p": [
+          -21.8,
+          -12.6,
+          1.2
+        ],
+        "nearest": "R30_Outer_Right_Main",
+        "d": 0.3595,
+        "close": false
+      },
+      {
+        "p": [
+          -21.8,
+          -12.51,
+          1.2
+        ],
+        "nearest": "R30_Outer_Left_Main",
+        "d": 0.2695,
+        "close": true
+      },
+      {
+        "p": [
+          -21.8,
+          -12.41,
+          1.2
+        ],
+        "nearest": "R30_Outer_Left_Main",
+        "d": 0.16951,
+        "close": true
+      }
+    ],
+    "no_ordinary_corridor_entry_R30": [
+      {
+        "p": [
+          -16.0,
+          -2.39,
+          1.2
+        ],
+        "nearest": "INT_ARCH_D3_CorrWall_-1_1",
+        "d": 0.109,
+        "close": true
+      },
+      {
+        "p": [
+          -16.0,
+          -2.29,
+          1.2
+        ],
+        "nearest": "INT_ARCH_D3_CorrWall_-1_1",
+        "d": 0.009,
+        "close": true
+      },
+      {
+        "p": [
+          -16.0,
+          -2.2,
+          1.2
+        ],
+        "nearest": "INT_ARCH_D3_CorrWall_-1_1",
+        "d": 0.063,
+        "close": true
+      },
+      {
+        "p": [
+          -16.0,
+          -2.11,
+          1.2
+        ],
+        "nearest": "INT_ARCH_D3_CorrWall_-1_1",
+        "d": 0.011,
+        "close": true
+      },
+      {
+        "p": [
+          -16.0,
+          -2.01,
+          1.2
+        ],
+        "nearest": "INT_ARCH_D3_CorrWall_-1_1",
+        "d": 0.0655,
+        "close": true
+      }
+    ]
+  },
+  "route_points": {
+    "11_entry_to_A": [
+      [
+        -31.94,
+        3.85,
+        4.6
+      ],
+      [
+        -32.0,
+        2.2,
+        4.6
+      ],
+      [
+        -32.0,
+        0.0,
+        4.6
+      ],
+      [
+        -25.42,
+        0.0,
+        4.6
+      ]
+    ],
+    "A_ramp_D2_D1": [
+      [
+        -25.42,
+        0.0,
+        4.6
+      ],
+      [
+        -25.42,
+        2.2,
+        4.6
+      ],
+      [
+        -25.42,
+        2.55545,
+        4.80909
+      ],
+      [
+        -25.42,
+        2.82636,
+        5.01818
+      ],
+      [
+        -25.42,
+        3.09727,
+        5.22727
+      ],
+      [
+        -25.42,
+        3.36818,
+        5.43636
+      ],
+      [
+        -25.42,
+        3.63909,
+        5.64545
+      ],
+      [
+        -25.42,
+        3.91,
+        5.85455
+      ],
+      [
+        -25.42,
+        4.18091,
+        6.06364
+      ],
+      [
+        -25.42,
+        4.45182,
+        6.27273
+      ],
+      [
+        -25.42,
+        4.72273,
+        6.48182
+      ],
+      [
+        -25.42,
+        4.99364,
+        6.69091
+      ],
+      [
+        -25.42,
+        5.26455,
+        6.9
+      ],
+      [
+        -25.42,
+        5.91,
+        6.9
+      ],
+      [
+        -22.58,
+        5.91,
+        6.9
+      ],
+      [
+        -22.58,
+        5.26455,
+        7.10909
+      ],
+      [
+        -22.58,
+        4.99364,
+        7.31818
+      ],
+      [
+        -22.58,
+        4.72273,
+        7.52727
+      ],
+      [
+        -22.58,
+        4.45182,
+        7.73636
+      ],
+      [
+        -22.58,
+        4.18091,
+        7.94545
+      ],
+      [
+        -22.58,
+        3.91,
+        8.15455
+      ],
+      [
+        -22.58,
+        3.63909,
+        8.36364
+      ],
+      [
+        -22.58,
+        3.36818,
+        8.57273
+      ],
+      [
+        -22.58,
+        3.09727,
+        8.78182
+      ],
+      [
+        -22.58,
+        2.82636,
+        8.99091
+      ],
+      [
+        -22.58,
+        2.55545,
+        9.2
+      ],
+      [
+        -22.58,
+        2.22,
+        9.2
+      ],
+      [
+        -22.58,
+        0.0,
+        9.2
+      ]
+    ],
+    "A_exit_to_01": [
+      [
+        -22.58,
+        0.0,
+        9.2
+      ],
+      [
+        -32.0,
+        0.0,
+        9.2
+      ],
+      [
+        -32.0,
+        2.2,
+        9.2
+      ],
+      [
+        -32.0,
+        5.3,
+        9.2
+      ]
+    ],
+    "01_return_to_02": [
+      [
+        -32.0,
+        5.3,
+        9.2
+      ],
+      [
+        -32.0,
+        2.2,
+        9.2
+      ],
+      [
+        -32.0,
+        0.0,
+        9.2
+      ],
+      [
+        -16.0,
+        0.0,
+        9.2
+      ],
+      [
+        -16.0,
+        2.2,
+        9.2
+      ],
+      [
+        -16.0,
+        5.05,
+        9.2
+      ]
+    ],
+    "A_no_lift_D3_D2": [
+      [
+        -25.42,
+        0.0,
+        0.0
+      ],
+      [
+        -25.42,
+        2.2,
+        0.0
+      ],
+      [
+        -25.42,
+        2.55545,
+        0.20909
+      ],
+      [
+        -25.42,
+        2.82636,
+        0.41818
+      ],
+      [
+        -25.42,
+        3.09727,
+        0.62727
+      ],
+      [
+        -25.42,
+        3.36818,
+        0.83636
+      ],
+      [
+        -25.42,
+        3.63909,
+        1.04545
+      ],
+      [
+        -25.42,
+        3.91,
+        1.25455
+      ],
+      [
+        -25.42,
+        4.18091,
+        1.46364
+      ],
+      [
+        -25.42,
+        4.45182,
+        1.67273
+      ],
+      [
+        -25.42,
+        4.72273,
+        1.88182
+      ],
+      [
+        -25.42,
+        4.99364,
+        2.09091
+      ],
+      [
+        -25.42,
+        5.26455,
+        2.3
+      ],
+      [
+        -25.42,
+        5.91,
+        2.3
+      ],
+      [
+        -22.58,
+        5.91,
+        2.3
+      ],
+      [
+        -22.58,
+        5.26455,
+        2.50909
+      ],
+      [
+        -22.58,
+        4.99364,
+        2.71818
+      ],
+      [
+        -22.58,
+        4.72273,
+        2.92727
+      ],
+      [
+        -22.58,
+        4.45182,
+        3.13636
+      ],
+      [
+        -22.58,
+        4.18091,
+        3.34545
+      ],
+      [
+        -22.58,
+        3.91,
+        3.55455
+      ],
+      [
+        -22.58,
+        3.63909,
+        3.76364
+      ],
+      [
+        -22.58,
+        3.36818,
+        3.97273
+      ],
+      [
+        -22.58,
+        3.09727,
+        4.18182
+      ],
+      [
+        -22.58,
+        2.82636,
+        4.39091
+      ],
+      [
+        -22.58,
+        2.55545,
+        4.6
+      ],
+      [
+        -22.58,
+        2.22,
+        4.6
+      ],
+      [
+        -22.58,
+        0.0,
+        4.6
+      ]
+    ],
+    "B_no_lift_D3_D2": [
+      [
+        22.58,
+        0.0,
+        0.0
+      ],
+      [
+        22.58,
+        2.2,
+        0.0
+      ],
+      [
+        22.58,
+        2.55545,
+        0.20909
+      ],
+      [
+        22.58,
+        2.82636,
+        0.41818
+      ],
+      [
+        22.58,
+        3.09727,
+        0.62727
+      ],
+      [
+        22.58,
+        3.36818,
+        0.83636
+      ],
+      [
+        22.58,
+        3.63909,
+        1.04545
+      ],
+      [
+        22.58,
+        3.91,
+        1.25455
+      ],
+      [
+        22.58,
+        4.18091,
+        1.46364
+      ],
+      [
+        22.58,
+        4.45182,
+        1.67273
+      ],
+      [
+        22.58,
+        4.72273,
+        1.88182
+      ],
+      [
+        22.58,
+        4.99364,
+        2.09091
+      ],
+      [
+        22.58,
+        5.26455,
+        2.3
+      ],
+      [
+        22.58,
+        5.91,
+        2.3
+      ],
+      [
+        25.42,
+        5.91,
+        2.3
+      ],
+      [
+        25.42,
+        5.26455,
+        2.50909
+      ],
+      [
+        25.42,
+        4.99364,
+        2.71818
+      ],
+      [
+        25.42,
+        4.72273,
+        2.92727
+      ],
+      [
+        25.42,
+        4.45182,
+        3.13636
+      ],
+      [
+        25.42,
+        4.18091,
+        3.34545
+      ],
+      [
+        25.42,
+        3.91,
+        3.55455
+      ],
+      [
+        25.42,
+        3.63909,
+        3.76364
+      ],
+      [
+        25.42,
+        3.36818,
+        3.97273
+      ],
+      [
+        25.42,
+        3.09727,
+        4.18182
+      ],
+      [
+        25.42,
+        2.82636,
+        4.39091
+      ],
+      [
+        25.42,
+        2.55545,
+        4.6
+      ],
+      [
+        25.42,
+        2.22,
+        4.6
+      ],
+      [
+        25.42,
+        0.0,
+        4.6
+      ]
+    ],
+    "B_no_lift_D2_D1": [
+      [
+        22.58,
+        0.0,
+        4.6
+      ],
+      [
+        22.58,
+        2.2,
+        4.6
+      ],
+      [
+        22.58,
+        2.55545,
+        4.80909
+      ],
+      [
+        22.58,
+        2.82636,
+        5.01818
+      ],
+      [
+        22.58,
+        3.09727,
+        5.22727
+      ],
+      [
+        22.58,
+        3.36818,
+        5.43636
+      ],
+      [
+        22.58,
+        3.63909,
+        5.64545
+      ],
+      [
+        22.58,
+        3.91,
+        5.85455
+      ],
+      [
+        22.58,
+        4.18091,
+        6.06364
+      ],
+      [
+        22.58,
+        4.45182,
+        6.27273
+      ],
+      [
+        22.58,
+        4.72273,
+        6.48182
+      ],
+      [
+        22.58,
+        4.99364,
+        6.69091
+      ],
+      [
+        22.58,
+        5.26455,
+        6.9
+      ],
+      [
+        22.58,
+        5.91,
+        6.9
+      ],
+      [
+        25.42,
+        5.91,
+        6.9
+      ],
+      [
+        25.42,
+        5.26455,
+        7.10909
+      ],
+      [
+        25.42,
+        4.99364,
+        7.31818
+      ],
+      [
+        25.42,
+        4.72273,
+        7.52727
+      ],
+      [
+        25.42,
+        4.45182,
+        7.73636
+      ],
+      [
+        25.42,
+        4.18091,
+        7.94545
+      ],
+      [
+        25.42,
+        3.91,
+        8.15455
+      ],
+      [
+        25.42,
+        3.63909,
+        8.36364
+      ],
+      [
+        25.42,
+        3.36818,
+        8.57273
+      ],
+      [
+        25.42,
+        3.09727,
+        8.78182
+      ],
+      [
+        25.42,
+        2.82636,
+        8.99091
+      ],
+      [
+        25.42,
+        2.55545,
+        9.2
+      ],
+      [
+        25.42,
+        2.22,
+        9.2
+      ],
+      [
+        25.42,
+        0.0,
+        9.2
+      ]
+    ],
+    "27_to_lift": [
+      [
+        16.0,
+        -5.3,
+        0.0
+      ],
+      [
+        16.0,
+        -2.2,
+        0.0
+      ],
+      [
+        16.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.8,
+        0.0
+      ]
+    ],
+    "lift_to_12": [
+      [
+        0.0,
+        3.8,
+        4.6
+      ],
+      [
+        0.0,
+        0.0,
+        4.6
+      ],
+      [
+        -16.0,
+        0.0,
+        4.6
+      ],
+      [
+        -16.0,
+        2.2,
+        4.6
+      ],
+      [
+        -16.0,
+        4.68,
+        4.6
+      ]
+    ],
+    "lift_to_13": [
+      [
+        0.0,
+        3.8,
+        4.6
+      ],
+      [
+        0.0,
+        0.0,
+        4.6
+      ],
+      [
+        -16.0,
+        0.0,
+        4.6
+      ],
+      [
+        -16.0,
+        -2.2,
+        4.6
+      ],
+      [
+        -16.0,
+        -4.68,
+        4.6
+      ]
+    ],
+    "16_to_17": [
+      [
+        16.0,
+        4.5,
+        4.6
+      ],
+      [
+        16.0,
+        2.2,
+        4.6
+      ],
+      [
+        16.0,
+        0.0,
+        4.6
+      ],
+      [
+        16.0,
+        0.0,
+        4.6
+      ],
+      [
+        16.0,
+        -2.2,
+        4.6
+      ],
+      [
+        16.0,
+        -4.5,
+        4.6
+      ]
+    ],
+    "17_to_lift": [
+      [
+        16.0,
+        -4.5,
+        4.6
+      ],
+      [
+        16.0,
+        -2.2,
+        4.6
+      ],
+      [
+        16.0,
+        0.0,
+        4.6
+      ],
+      [
+        0.0,
+        0.0,
+        4.6
+      ],
+      [
+        0.0,
+        3.8,
+        4.6
+      ]
+    ],
+    "lift_to_04": [
+      [
+        0.0,
+        3.8,
+        9.2
+      ],
+      [
+        0.0,
+        0.0,
+        9.2
+      ],
+      [
+        4.65,
+        0.0,
+        9.2
+      ],
+      [
+        4.65,
+        2.2,
+        9.2
+      ],
+      [
+        4.65,
+        5.3,
+        9.2
+      ]
+    ],
+    "04_to_05": [
+      [
+        4.65,
+        5.3,
+        9.2
+      ],
+      [
+        4.65,
+        2.2,
+        9.2
+      ],
+      [
+        4.65,
+        0.0,
+        9.2
+      ],
+      [
+        0.0,
+        0.0,
+        9.2
+      ],
+      [
+        0.0,
+        -2.2,
+        9.2
+      ],
+      [
+        0.0,
+        -4.5,
+        9.2
+      ]
+    ],
+    "26_to_29_EVA_preparation": [
+      [
+        4.65,
+        5.02,
+        0.0
+      ],
+      [
+        4.65,
+        2.2,
+        0.0
+      ],
+      [
+        4.65,
+        0.0,
+        0.0
+      ],
+      [
+        -32.0,
+        0.0,
+        0.0
+      ],
+      [
+        -32.0,
+        -2.2,
+        0.0
+      ],
+      [
+        -32.0,
+        -5.08,
+        0.0
+      ],
+      [
+        -31.72,
+        -8.0,
+        0.0
+      ],
+      [
+        -26.18,
+        -8.0,
+        0.0
+      ]
+    ],
+    "29_to_30_inner_only": [
+      [
+        -26.18,
+        -8.0,
+        0.0
+      ],
+      [
+        -24.0,
+        -8.0,
+        0.0
+      ],
+      [
+        -21.8,
+        -8.0,
+        0.0
+      ],
+      [
+        -21.8,
+        -10.65,
+        0.0
+      ]
+    ],
+    "30_to_EVA_outer_only": [
+      [
+        -21.8,
+        -10.65,
+        0.0
+      ],
+      [
+        -21.8,
+        -12.6,
+        0.0
+      ],
+      [
+        -21.8,
+        -16.25,
+        0.0
+      ]
+    ],
+    "return_outer_only": [
+      [
+        -21.8,
+        -16.25,
+        0.0
+      ],
+      [
+        -21.8,
+        -12.6,
+        0.0
+      ],
+      [
+        -21.8,
+        -10.65,
+        0.0
+      ]
+    ]
+  },
+  "limitations": [
+    "Modeled clearance sampled at 0.096–0.12 m; not collision locomotion or simultaneous Roblox network.",
+    "Game zero-g force, animation retarget and Crawler turn not executed."
+  ]
+}

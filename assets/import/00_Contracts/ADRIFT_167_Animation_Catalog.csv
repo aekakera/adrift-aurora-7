@@ -1,0 +1,168 @@
+﻿number;scope;id;title;status;seconds;loop;fbx;prop_animation;frame_start;frame_end;notes
+1;Crew;Crew_Idle;Покой;verified;3.3;True;01_Crew/Import_Animations/Crew_Idle.fbx;;;;
+2;Crew;Crew_Idle_Tired;Усталое дыхание;verified;3.6666667;True;01_Crew/Import_Animations/Crew_Idle_Tired.fbx;;;;
+3;Crew;Crew_LookScan;Осмотр по сторонам;verified;2.4;False;01_Crew/Import_Animations/Crew_LookScan.fbx;;;;
+4;Crew;Crew_Pivot_L90;Поворот налево;verified;1.1;False;01_Crew/Import_Animations/Crew_Pivot_L90.fbx;;;;
+5;Crew;Crew_Pivot_R90;Поворот направо;verified;1.1;False;01_Crew/Import_Animations/Crew_Pivot_R90.fbx;;;;
+6;Crew;Crew_QuickTurn_180;Смена направления 180°;fixed;1.6;False;01_Crew/Import_Animations/Crew_QuickTurn_180.fbx;;;;
+7;Crew;Crew_Walk;Шаг;verified;1.1666667;True;01_Crew/Import_Animations/Crew_Walk.fbx;;;;
+8;Crew;Crew_Run;Бег;fixed;0.7666667;True;01_Crew/Import_Animations/Crew_Run.fbx;;;;
+9;Crew;Crew_Backpedal;Ход назад;fixed;1.2333333;True;01_Crew/Import_Animations/Crew_Backpedal.fbx;;;;
+10;Crew;Crew_Crouch_Creep;Крадущийся шаг;verified;1.4666667;True;01_Crew/Import_Animations/Crew_Crouch_Creep.fbx;;;;
+11;Crew;Crew_Limp;Хромота;verified;1.3666667;True;01_Crew/Import_Animations/Crew_Limp.fbx;;;;
+12;Crew;Crew_Strafe_L;Шаг влево;verified;1.3;True;01_Crew/Import_Animations/Crew_Strafe_L.fbx;;;;
+13;Crew;Crew_Strafe_R;Шаг вправо;verified;1.3;True;01_Crew/Import_Animations/Crew_Strafe_R.fbx;;;;
+14;Crew;Crew_WalkStart;Начало шага;verified;0.9666667;False;01_Crew/Import_Animations/Crew_WalkStart.fbx;;;;
+15;Crew;Crew_WalkStop;Остановка;verified;0.9333333;False;01_Crew/Import_Animations/Crew_WalkStop.fbx;;;;
+16;Crew;Crew_Crouch_Enter;Вход в приседание;fixed;0.7333333;False;01_Crew/Import_Animations/Crew_Crouch_Enter.fbx;;;;
+17;Crew;Crew_Crouch_Idle;Покой в приседе;fixed;2.6;True;01_Crew/Import_Animations/Crew_Crouch_Idle.fbx;;;;
+18;Crew;Crew_Crouch_Exit;Выход из приседа;fixed;0.8;False;01_Crew/Import_Animations/Crew_Crouch_Exit.fbx;;;;
+19;Crew;Crew_Ladder_Climb;Подъём по лестнице;fixed;1.6;True;01_Crew/Import_Animations/Crew_Ladder_Climb.fbx;;;;
+20;Crew;Crew_Threshold_Vault;Перелезание через порог;fixed;1.4333333;False;01_Crew/Import_Animations/Crew_Threshold_Vault.fbx;;;;
+21;Crew;Crew_Crawl;Ползание;fixed;1.5333333;True;01_Crew/Import_Animations/Crew_Crawl.fbx;;;;"RC3: verified local knee/toe/palm patch; 60 FPS separate FBX."
+22;Crew;Crew_Jump_Takeoff;Отрыв от опоры;fixed;0.6666667;False;01_Crew/Import_Animations/Crew_Jump_Takeoff.fbx;;;;
+23;Crew;Crew_Fall;Падение;verified;1.2666667;True;01_Crew/Import_Animations/Crew_Fall.fbx;;;;
+24;Crew;Crew_Land;Приземление;fixed;0.8333333;False;01_Crew/Import_Animations/Crew_Land.fbx;;;;
+25;Crew;Crew_Hurt;Реакция на урон;verified;0.9333333;False;01_Crew/Import_Animations/Crew_Hurt.fbx;;;;
+26;Crew;Crew_Down;Потеря сознания;verified;1.5333333;False;01_Crew/Import_Animations/Crew_Down.fbx;;;;
+27;Crew;Crew_Down_Breathe;Дыхание лёжа;verified;2.9333333;True;01_Crew/Import_Animations/Crew_Down_Breathe.fbx;;;;
+28;Crew;Crew_GetUp;Подъём с пола;fixed;2.1333333;False;01_Crew/Import_Animations/Crew_GetUp.fbx;;;;
+29;Crew;Crew_Death;Падение при гибели;verified;1.2;False;01_Crew/Import_Animations/Crew_Death.fbx;;;;
+30;Crew;Crew_Sit_Down;Сесть на сиденье;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Sit_Down.fbx;;;;
+31;Crew;Crew_Sit_Idle;Покой сидя;fixed;2.7333333;True;01_Crew/Import_Animations/Crew_Sit_Idle.fbx;;;;
+32;Crew;Crew_Sit_Up;Встать с сиденья;fixed;1.1333333;False;01_Crew/Import_Animations/Crew_Sit_Up.fbx;;;;
+33;Crew;Crew_Bunk_Rest;Отдых на койке;verified;3.2666667;True;01_Crew/Import_Animations/Crew_Bunk_Rest.fbx;;;;
+34;Crew;Crew_Cryo_Sleep;Криосон;fixed;3.5666667;True;01_Crew/Import_Animations/Crew_Cryo_Sleep.fbx;;;;
+35;Crew;Crew_Cryo_Wake;Криопробуждение;fixed;2.3333333;False;01_Crew/Import_Animations/Crew_Cryo_Wake.fbx;;;;
+36;Crew;Crew_Cryo_Exit;Выход из капсулы;fixed;1.9;False;01_Crew/Import_Animations/Crew_Cryo_Exit.fbx;;;;
+37;Crew;Crew_Locker_Enter;Вход в укрытие;fixed;1.1;False;01_Crew/Import_Animations/Crew_Locker_Enter.fbx;;;;
+38;Crew;Crew_Locker_Wait;Ожидание в укрытии;fixed;2.7333333;True;01_Crew/Import_Animations/Crew_Locker_Wait.fbx;;;;
+39;Crew;Crew_Locker_Exit;Выход из укрытия;fixed;1.0333333;False;01_Crew/Import_Animations/Crew_Locker_Exit.fbx;;;;
+40;Crew;Crew_Gesture_Stop;Жест «стой»;fixed;1.2666667;False;01_Crew/Import_Animations/Crew_Gesture_Stop.fbx;;;;
+41;Crew;Crew_Gesture_Follow;Жест «за мной»;fixed;1.4666667;False;01_Crew/Import_Animations/Crew_Gesture_Follow.fbx;;;;
+42;Crew;Crew_Gesture_Quiet;Жест «тише»;fixed;1.2666667;False;01_Crew/Import_Animations/Crew_Gesture_Quiet.fbx;;;;
+43;Crew;Crew_Gesture_Point;Указание направления;fixed;1.2666667;False;01_Crew/Import_Animations/Crew_Gesture_Point.fbx;;;;
+44;Crew;Crew_EVA_Equip;Подготовить комплект EVA;fixed;1.4666667;False;01_Crew/Import_Animations/Crew_EVA_Equip.fbx;;;;
+45;Crew;Crew_EVA_ClipTether;Пристегнуть страховочный трос;fixed;1.1333333;False;01_Crew/Import_Animations/Crew_EVA_ClipTether.fbx;;;;
+46;Crew;Crew_EVA_GrabRail;Взяться за поручень;fixed;1.2;False;01_Crew/Import_Animations/Crew_EVA_GrabRail.fbx;;;;
+47;Crew;Crew_EVA_PushOff;Оттолкнуться от поручня;fixed;0.9666667;False;01_Crew/Import_Animations/Crew_EVA_PushOff.fbx;;;;
+48;Crew;Crew_EVA_Drift;Дрейф в невесомости;verified;3.3666667;True;01_Crew/Import_Animations/Crew_EVA_Drift.fbx;;;;
+49;Crew;Crew_EVA_Turn;Разворот в невесомости;verified;1.5333333;False;01_Crew/Import_Animations/Crew_EVA_Turn.fbx;;;;
+50;Crew;Crew_EVA_Brake;Торможение в невесомости;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_EVA_Brake.fbx;;;;
+51;Crew;Crew_EVA_Anchor;Зафиксироваться у панели;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_EVA_Anchor.fbx;;;;
+52;Crew;Crew_EVA_Tension;Натяжение страховки;fixed;1.4333333;False;01_Crew/Import_Animations/Crew_EVA_Tension.fbx;;;;
+53;Crew;Crew_EVA_Airlock;Возвращение в шлюз;fixed;1.5;False;01_Crew/Import_Animations/Crew_EVA_Airlock.fbx;;;;
+54;Crew;Crew_EVA_RestoreGravity;Восстановление опоры;fixed;1.1333333;False;01_Crew/Import_Animations/Crew_EVA_RestoreGravity.fbx;;;;
+55;Crew;Crew_Pickup_Floor_R_TP;Pickup Floor R / правая;fixed;1.6666667;False;01_Crew/Import_Animations/Crew_Pickup_Floor_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Floor_R_TP.fbx;;;
+56;Crew;Crew_Pickup_Table_R_TP;Pickup Table R / правая;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_Pickup_Table_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Table_R_TP.fbx;;;
+57;Crew;Crew_Pickup_Shelf_R_TP;Pickup Shelf R / правая;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_Pickup_Shelf_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Shelf_R_TP.fbx;;;
+58;Crew;Crew_Inspect_R_TP;Осмотр предмета / правая;fixed;1.5;False;01_Crew/Import_Animations/Crew_Inspect_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Inspect_R_TP.fbx;;;
+59;Crew;Crew_Pickup_Floor_L_TP;Pickup Floor L / левая;fixed;1.6666667;False;01_Crew/Import_Animations/Crew_Pickup_Floor_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Floor_L_TP.fbx;;;
+60;Crew;Crew_Pickup_Table_L_TP;Pickup Table L / левая;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_Pickup_Table_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Table_L_TP.fbx;;;
+61;Crew;Crew_Pickup_Shelf_L_TP;Pickup Shelf L / левая;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_Pickup_Shelf_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pickup_Shelf_L_TP.fbx;;;
+62;Crew;Crew_Inspect_L_TP;Осмотр предмета / левая;fixed;1.5;False;01_Crew/Import_Animations/Crew_Inspect_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Inspect_L_TP.fbx;;;
+63;Crew;Crew_Stow_Belt_L_TP;Убрать предмет Belt / левая;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Stow_Belt_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_L_TP.fbx;;;
+64;Crew;Crew_Unslot_Belt_L_TP;Unslot Belt L / левая;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Unslot_Belt_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_L_TP.fbx;;;
+65;Crew;Crew_Stow_Belt_C_TP;Убрать предмет Belt C;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Stow_Belt_C_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_C_TP.fbx;;;
+66;Crew;Crew_Unslot_Belt_C_TP;Unslot Belt C;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Unslot_Belt_C_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_C_TP.fbx;;;
+67;Crew;Crew_Stow_Belt_R_TP;Убрать предмет Belt / правая;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Stow_Belt_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_R_TP.fbx;;;
+68;Crew;Crew_Unslot_Belt_R_TP;Unslot Belt R / правая;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Unslot_Belt_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_R_TP.fbx;;;
+69;Crew;Crew_Stow_Back_TP;Убрать предмет со спины;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Stow_Back_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Stow_Back_TP.fbx;;;
+70;Crew;Crew_Unslot_Back_TP;Unslot Back;fixed;1.2333333;False;01_Crew/Import_Animations/Crew_Unslot_Back_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Unslot_Back_TP.fbx;;;
+71;Crew;Crew_Pass_R_TP;Передать / правая;fixed;1.2;False;01_Crew/Import_Animations/Crew_Pass_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Pass_R_TP.fbx;;;
+72;Crew;Crew_Receive_L_TP;Принять / левая;fixed;1.2;False;01_Crew/Import_Animations/Crew_Receive_L_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Receive_L_TP.fbx;;;
+73;Crew;Crew_SetDown_Table_R_TP;Положить предмет на стол;fixed;1.1666667;False;01_Crew/Import_Animations/Crew_SetDown_Table_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_SetDown_Table_R_TP.fbx;;;
+74;Crew;Crew_Release_R_TP;Уронить предмет / правая;fixed;0.4333333;False;01_Crew/Import_Animations/Crew_Release_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Release_R_TP.fbx;;;
+75;Crew;Crew_Toss_Underhand_R_TP;Бросить предмет Underhand / правая;fixed;0.7666667;False;01_Crew/Import_Animations/Crew_Toss_Underhand_R_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Toss_Underhand_R_TP.fbx;;;
+76;Crew;Crew_Carry_Heavy_Loop_TP;Нести груз Heavy Loop;fixed;0.8;True;01_Crew/Import_Animations/Crew_Carry_Heavy_Loop_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Carry_Heavy_Loop_TP.fbx;;;
+77;Crew;Crew_Radar_Tune_TP;Навигатор / Radar Tune;fixed;1.6333333;False;01_Crew/Import_Animations/Crew_Radar_Tune_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Radar_Tune_TP.fbx;;;
+78;Crew;Crew_Wrench_Repair_TP;Инженер / Wrench Repair;fixed;2.2666667;False;01_Crew/Import_Animations/Crew_Wrench_Repair_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Wrench_Repair_TP.fbx;;;
+79;Crew;Crew_Medic_Case_TP;Медик / Medic Case;fixed;2.1666667;False;01_Crew/Import_Animations/Crew_Medic_Case_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Medic_Case_TP.fbx;;;
+80;Crew;Crew_Botanist_Seed_Gesture_TP;Ботаник / Botanist Seed Gesture;fixed;1.8333333;False;01_Crew/Import_Animations/Crew_Botanist_Seed_Gesture_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Botanist_Seed_Gesture_TP.fbx;;;
+81;Crew;Crew_EVA_Clip_Check_TP;EVA / EVA Clip Check;fixed;1.3666667;False;01_Crew/Import_Animations/Crew_EVA_Clip_Check_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_EVA_Clip_Check_TP.fbx;;;
+82;Crew;Crew_Bio_Scan_TP;Биолог / Bio Scan;fixed;2.5;False;01_Crew/Import_Animations/Crew_Bio_Scan_TP.fbx;02_Equipment/Animated_Props_FBX/Crew_Bio_Scan_TP.fbx;;;
+83;Ship;Ship_Systems_Demo;Системы корабля;rigid_trs_verified;12;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;1;361;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+84;Ship;Ship_Dish_Track;Антенна • поиск сигнала;rigid_trs_verified;8;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;365;605;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+85;Ship;Ship_Solar_Deploy;Панели • развернуть;rigid_trs_verified;4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;609;729;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+86;Ship;Ship_Solar_Retract;Панели • сложить;rigid_trs_verified;4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;733;853;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+87;Ship;Ship_Radiator_Open;Радиаторы • раскрыть;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;857;947;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+88;Ship;Ship_Radiator_Cool;Радиаторы • терморегуляция;rigid_trs_verified;4;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;951;1071;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+89;Ship;Ship_Radiator_Close;Радиаторы • закрыть;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1075;1165;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+90;Ship;Ship_Airlock_Exit;Шлюз • выход;rigid_trs_verified;8;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1169;1409;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+91;Ship;Ship_Airlock_Entry;Шлюз • возвращение;rigid_trs_verified;8;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1413;1653;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+92;Ship;Ship_Hatch_Inner;Шлюз • внутренняя дверь;rigid_trs_verified;3.4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1657;1759;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+93;Ship;Ship_Hatch_Outer;Шлюз • наружная дверь;rigid_trs_verified;3.4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1763;1865;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+94;Ship;Ship_Pressure_Equalize;Шлюз • набор давления;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1869;1959;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+95;Ship;Ship_Lockdown;Шлюз • аварийная блокировка;rigid_trs_verified;2;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;1963;2023;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+96;Ship;Ship_Camera_Sweep;Внешние камеры • обзор;rigid_trs_verified;7;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;2027;2237;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+97;Ship;Ship_Beacons;Мачты • маячки;rigid_trs_verified;3;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;2241;2331;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+98;Ship;Ship_Drive_Charge;Двигатели • заряд;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2335;2425;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+99;Ship;Ship_Drive_Ignition;Двигатели • запуск;rigid_trs_verified;2.4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2429;2501;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+100;Ship;Ship_Drive_Idle;Двигатели • тяга;rigid_trs_verified;4;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;2505;2625;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+101;Ship;Ship_Drive_Stop;Двигатели • остановка;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2629;2719;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+102;Ship;Ship_Drive_Fault;Двигатели • отказ левого;rigid_trs_verified;2.6;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2723;2801;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+103;Ship;Ship_Drive_Restart;Двигатели • перезапуск;rigid_trs_verified;3.4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2805;2907;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+104;Ship;Ship_Power_Loss;Питание • отказ;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;2911;3001;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+105;Ship;Ship_Power_Restore;Питание • возврат;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3005;3095;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+106;Ship;Ship_Hull_Breach;Обшивка • разгерметизация;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3099;3189;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+107;Ship;Ship_EVA_Repair;Наружный ремонт • герметизация;rigid_trs_verified;4;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3193;3313;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+108;Ship;Ship_Aux_Fault;Оборудование • заклинивание;rigid_trs_verified;3.2;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3317;3413;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+109;Ship;Ship_Aux_Restore;Оборудование • восстановление;rigid_trs_verified;3.5;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3417;3522;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+110;Ship;Ship_Maneuver;Маневровые двигатели;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3526;3616;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+111;Ship;Ship_Jump_Start;Прыжок • вход;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3620;3710;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+112;Ship;Ship_Jump_End;Прыжок • выход;rigid_trs_verified;3;False;03_Ship/Import_R5/AURORA7_Motion.fbx;;3714;3804;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+113;Ship;Ship_Menu_Drift;Меню • постановочный дрейф;rigid_trs_verified;12;True;03_Ship/Import_R5/AURORA7_Motion.fbx;;3808;4168;"Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+114;Drifter;Drifter_01_Drift_Loop;Drifter_01_Drift_Loop;fixed;9.6;True;05_Entities/Drifter/Import_Animations/Drifter_01_Drift_Loop.fbx;;;;
+115;Drifter;Drifter_02_Interest_Loop;Drifter_02_Interest_Loop;fixed;7.2;True;05_Entities/Drifter/Import_Animations/Drifter_02_Interest_Loop.fbx;;;;
+116;Drifter;Drifter_03_Turn;Drifter_03_Turn;fixed;8.0;False;05_Entities/Drifter/Import_Animations/Drifter_03_Turn.fbx;;;;
+117;Drifter;Drifter_04_Approach;Drifter_04_Approach;fixed;6.4;False;05_Entities/Drifter/Import_Animations/Drifter_04_Approach.fbx;;;;
+118;Drifter;Drifter_05_Eclipse;Drifter_05_Eclipse;fixed;7.2;False;05_Entities/Drifter/Import_Animations/Drifter_05_Eclipse.fbx;;;;
+119;Drifter;Drifter_06_Window;Drifter_06_Window;fixed;6.4;False;05_Entities/Drifter/Import_Animations/Drifter_06_Window.fbx;;;;
+120;Drifter;Drifter_07_Touch;Drifter_07_Touch;fixed;4.8;False;05_Entities/Drifter/Import_Animations/Drifter_07_Touch.fbx;;;;
+121;Drifter;Drifter_08_DamageCue;Drifter_08_DamageCue;fixed;4.0;False;05_Entities/Drifter/Import_Animations/Drifter_08_DamageCue.fbx;;;;
+122;Drifter;Drifter_09_Depart;Drifter_09_Depart;fixed;9.6;False;05_Entities/Drifter/Import_Animations/Drifter_09_Depart.fbx;;;;
+123;Crawler;Crawler_Ambush;Crawler_Ambush;fixed;3.6;True;05_Entities/Crawler/Import_Animations/Crawler_Ambush.fbx;;;;
+124;Crawler;Crawler_Listen;Crawler_Listen;verified;1.9;False;05_Entities/Crawler/Import_Animations/Crawler_Listen.fbx;;;;
+125;Crawler;Crawler_Search;Crawler_Search;verified;4.6;True;05_Entities/Crawler/Import_Animations/Crawler_Search.fbx;;;;
+126;Crawler;Crawler_Rise;Crawler_Rise;verified;2.8;False;05_Entities/Crawler/Import_Animations/Crawler_Rise.fbx;;;;
+127;Crawler;Crawler_Walk;Crawler_Walk;verified;2.6;False;05_Entities/Crawler/Import_Animations/Crawler_Walk.fbx;;;;
+128;Crawler;Crawler_Sprint;Crawler_Sprint;verified;2.6;False;05_Entities/Crawler/Import_Animations/Crawler_Sprint.fbx;;;;
+129;Crawler;Crawler_Brake;Crawler_Brake;verified;1.1;False;05_Entities/Crawler/Import_Animations/Crawler_Brake.fbx;;;;
+130;Crawler;Crawler_Turn;Crawler_Turn;verified;4.4;False;05_Entities/Crawler/Import_Animations/Crawler_Turn.fbx;;;;
+131;Crawler;Crawler_FloorToWall;Crawler_FloorToWall;verified;4.2;False;05_Entities/Crawler/Import_Animations/Crawler_FloorToWall.fbx;;;;
+132;Crawler;Crawler_WallCling;Crawler_WallCling;verified;2.6;True;05_Entities/Crawler/Import_Animations/Crawler_WallCling.fbx;;;;
+133;Crawler;Crawler_WallToCeiling;Crawler_WallToCeiling;verified;4.2;False;05_Entities/Crawler/Import_Animations/Crawler_WallToCeiling.fbx;;;;
+134;Crawler;Crawler_CeilingCling;Crawler_CeilingCling;verified;3.0;True;05_Entities/Crawler/Import_Animations/Crawler_CeilingCling.fbx;;;;
+135;Crawler;Crawler_GrilleGrip;Crawler_GrilleGrip;fixed;2.766667;False;05_Entities/Crawler/Import_Animations/Crawler_GrilleGrip.fbx;;;;
+136;Crawler;Crawler_CeilingToWall;Crawler_CeilingToWall;fixed;4.2;False;05_Entities/Crawler/Import_Animations/Crawler_CeilingToWall.fbx;;;;
+137;Crawler;Crawler_WallToFloor;Crawler_WallToFloor;fixed;4.2;False;05_Entities/Crawler/Import_Animations/Crawler_WallToFloor.fbx;;;;
+138;Crawler;Crawler_ShaftEnter;Crawler_ShaftEnter;fixed;6.0;False;05_Entities/Crawler/Import_Animations/Crawler_ShaftEnter.fbx;;;;
+139;Crawler;Crawler_ShaftExit;Crawler_ShaftExit;fixed;6.0;False;05_Entities/Crawler/Import_Animations/Crawler_ShaftExit.fbx;;;;
+140;Crawler;Crawler_Descent;Crawler_Descent;fixed;3.266667;False;05_Entities/Crawler/Import_Animations/Crawler_Descent.fbx;;;;
+141;Crawler;Crawler_Windup;Crawler_Windup;verified;1.433333;False;05_Entities/Crawler/Import_Animations/Crawler_Windup.fbx;;;;
+142;Crawler;Crawler_Contact;Crawler_Contact;verified;1.033333;False;05_Entities/Crawler/Import_Animations/Crawler_Contact.fbx;;;;
+143;Crawler;Crawler_Miss;Crawler_Miss;verified;1.2;False;05_Entities/Crawler/Import_Animations/Crawler_Miss.fbx;;;;
+144;Crawler;Crawler_Recover;Crawler_Recover;verified;1.466667;False;05_Entities/Crawler/Import_Animations/Crawler_Recover.fbx;;;;
+145;Crawler;Crawler_Retreat;Crawler_Retreat;verified;2.4;False;05_Entities/Crawler/Import_Animations/Crawler_Retreat.fbx;;;;
+146;Bloom;Bloom_Overview;Bloom_Overview;fixed;28.0;True;05_Entities/Bloom/Import_Animations/Bloom_Overview.fbx;;;;
+147;Bloom;Bloom_Seed;Bloom_Seed;fixed;1.8;False;05_Entities/Bloom/Import_Animations/Bloom_Seed.fbx;;;;
+148;Bloom;Bloom_Stage_01;Bloom_Stage_01;fixed;3.6;True;05_Entities/Bloom/Import_Animations/Bloom_Stage_01.fbx;;;;
+149;Bloom;Bloom_Grow_01_02;Bloom_Grow_01_02;fixed;2.8;False;05_Entities/Bloom/Import_Animations/Bloom_Grow_01_02.fbx;;;;
+150;Bloom;Bloom_Stage_02;Bloom_Stage_02;verified;3.6;True;05_Entities/Bloom/Import_Animations/Bloom_Stage_02.fbx;;;;
+151;Bloom;Bloom_Grow_02_03;Bloom_Grow_02_03;fixed;3.0;False;05_Entities/Bloom/Import_Animations/Bloom_Grow_02_03.fbx;;;;
+152;Bloom;Bloom_Stage_03;Bloom_Stage_03;verified;3.6;True;05_Entities/Bloom/Import_Animations/Bloom_Stage_03.fbx;;;;
+153;Bloom;Bloom_Grow_03_04;Bloom_Grow_03_04;fixed;3.3;False;05_Entities/Bloom/Import_Animations/Bloom_Grow_03_04.fbx;;;;
+154;Bloom;Bloom_Stage_04;Bloom_Stage_04;fixed;3.6;True;05_Entities/Bloom/Import_Animations/Bloom_Stage_04.fbx;;;;
+155;Bloom;Bloom_Grow_04_05;Bloom_Grow_04_05;fixed;4.75;False;05_Entities/Bloom/Import_Animations/Bloom_Grow_04_05.fbx;;;;
+156;Bloom;Bloom_Stage_05;Bloom_Stage_05;fixed;3.6;True;05_Entities/Bloom/Import_Animations/Bloom_Stage_05.fbx;;;;
+157;Bloom;Bloom_Telegraph;Bloom_Telegraph;fixed;1.2;False;05_Entities/Bloom/Import_Animations/Bloom_Telegraph.fbx;;;;
+158;Bloom;Bloom_Reach;Bloom_Reach;fixed;0.8;False;05_Entities/Bloom/Import_Animations/Bloom_Reach.fbx;;;;
+159;Bloom;Bloom_Hold;Bloom_Hold;fixed;2.4;True;05_Entities/Bloom/Import_Animations/Bloom_Hold.fbx;;;;
+160;Bloom;Bloom_Release;Bloom_Release;fixed;1.35;False;05_Entities/Bloom/Import_Animations/Bloom_Release.fbx;;;;
+161;Bloom;Bloom_Growth_Stop;Bloom_Growth_Stop;fixed;2.4;False;05_Entities/Bloom/Import_Animations/Bloom_Growth_Stop.fbx;;;;
+162;Bloom;Bloom_Cleanse;Bloom_Cleanse;fixed;9.6;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse.fbx;;;;
+163;Bloom;Bloom_Cleanse_05_04;Bloom_Cleanse_05_04;fixed;2.65;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse_05_04.fbx;;;;
+164;Bloom;Bloom_Cleanse_04_03;Bloom_Cleanse_04_03;fixed;1.95;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse_04_03.fbx;;;;
+165;Bloom;Bloom_Cleanse_03_02;Bloom_Cleanse_03_02;verified;1.95;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse_03_02.fbx;;;;
+166;Bloom;Bloom_Cleanse_02_01;Bloom_Cleanse_02_01;verified;1.95;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse_02_01.fbx;;;;
+167;Bloom;Bloom_Cleanse_01_00;Bloom_Cleanse_01_00;verified;1.95;False;05_Entities/Bloom/Import_Animations/Bloom_Cleanse_01_00.fbx;;;;

@@ -1,0 +1,104 @@
+{
+  "D01_Aurora7_Interior": {
+    "objects": 267,
+    "triangles": 216838,
+    "largest": [
+      8620,
+      "R01_COMMAND_Fixtures"
+    ],
+    "bounds_m": [
+      -40.13,
+      40.081,
+      -12.73,
+      12.681,
+      9.006,
+      12.599
+    ],
+    "bytes": 5171180
+  },
+  "D02_Aurora7_Interior": {
+    "objects": 208,
+    "triangles": 236316,
+    "largest": [
+      10068,
+      "R15_Static_CONTAINMENT"
+    ],
+    "bounds_m": [
+      -40.081,
+      40.081,
+      -12.681,
+      12.55,
+      4.406,
+      8.156
+    ],
+    "bytes": 5839292
+  },
+  "D03_Aurora7_Interior": {
+    "objects": 191,
+    "triangles": 185406,
+    "largest": [
+      7212,
+      "R28_Static_SPARES"
+    ],
+    "bounds_m": [
+      -40.081,
+      40.081,
+      -12.745,
+      12.681,
+      -0.305,
+      3.556
+    ],
+    "bytes": 4280060
+  },
+  "Common_A_B_L_Shafts": {
+    "objects": 7,
+    "triangles": 11876,
+    "largest": [
+      3852,
+      "INT_ARCH_Lift_Car_Moving"
+    ],
+    "bounds_m": [
+      -26.65,
+      26.65,
+      2.1205,
+      6.635,
+      -0.039,
+      12.5965
+    ],
+    "bytes": 399516
+  },
+  "Optional_EVA_Standalone_Platform": {
+    "objects": 1,
+    "triangles": 728,
+    "largest": [
+      728,
+      "EX_Starboard_EVA_Platform"
+    ],
+    "bounds_m": [
+      -25.79,
+      -17.81,
+      -18.225,
+      -12.36864,
+      -1.2633,
+      3.5
+    ],
+    "bytes": 63580
+  },
+  "Modules_31_40": {
+    "objects": 43,
+    "triangles": 27264,
+    "largest": [
+      3852,
+      "M38_Lift_Car_Moving"
+    ],
+    "bounds_m": [
+      -3.15,
+      57.2255,
+      -2.281,
+      21.635,
+      -0.137,
+      12.5965
+    ],
+    "bytes": 812204
+  }
+}

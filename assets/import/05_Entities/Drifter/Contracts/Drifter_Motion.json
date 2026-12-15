@@ -1,0 +1,470 @@
+{
+  "asset": "ADRIFT_Drifter.glb",
+  "unit": "m",
+  "fps": 60,
+  "up": "+Y",
+  "front": "-X",
+  "clips": [
+    {
+      "id": "Drifter_01_Drift_Loop",
+      "title": "Дальний дрейф",
+      "loop": true,
+      "duration_s": 9.6,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Дрейф",
+          "code": "Drift"
+        },
+        {
+          "at": 2.4,
+          "label": "Волна по спине",
+          "code": "FirstPulse"
+        },
+        {
+          "at": 5.2,
+          "label": "Ответ хвостов",
+          "code": "TailWake"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Observe",
+      "exit": "Observe",
+      "priority": "Movement",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Тихий рокот",
+      "vfx_cue": "Движение хвостов",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter"
+    },
+    {
+      "id": "Drifter_02_Interest_Loop",
+      "title": "Интерес к кораблю",
+      "loop": true,
+      "duration_s": 7.2,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Поиск энергии",
+          "code": "Listen"
+        },
+        {
+          "at": 1.8,
+          "label": "Поворот к источнику",
+          "code": "Trace"
+        },
+        {
+          "at": 4.4,
+          "label": "Фиксация курса",
+          "code": "Focus"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Observe",
+      "exit": "Observe",
+      "priority": "Movement",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Тон в радаре",
+      "vfx_cue": "Раскрытие рёбер",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter"
+    },
+    {
+      "id": "Drifter_03_Turn",
+      "title": "Разворот",
+      "loop": false,
+      "duration_s": 8.0,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Подготовка",
+          "code": "Prepare"
+        },
+        {
+          "at": 1.6,
+          "label": "Крен",
+          "code": "Bank"
+        },
+        {
+          "at": 4.4,
+          "label": "Смена курса",
+          "code": "Yaw"
+        },
+        {
+          "at": 6.6,
+          "label": "След хвостов",
+          "code": "Rudder"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Observe",
+      "exit": "Pursue",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Низкая волна",
+      "vfx_cue": "Контур в крене",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter"
+    },
+    {
+      "id": "Drifter_04_Approach",
+      "title": "Сближение",
+      "loop": false,
+      "duration_s": 6.4,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Наведение на сигнал",
+          "code": "Aim"
+        },
+        {
+          "at": 1.8,
+          "label": "Импульс корпуса",
+          "code": "Launch"
+        },
+        {
+          "at": 4.0,
+          "label": "Рёбра в потоке",
+          "code": "Brace"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Pursue",
+      "exit": "Transit",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Гул нарастает",
+      "vfx_cue": "Сокращение дистанции",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter"
+    },
+    {
+      "id": "Drifter_05_Eclipse",
+      "title": "Затмение звёзд",
+      "loop": false,
+      "duration_s": 7.2,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Перекрытие звёзд",
+          "code": "Occlude"
+        },
+        {
+          "at": 3.2,
+          "label": "Пик затмения",
+          "code": "Eclipse"
+        },
+        {
+          "at": 5.8,
+          "label": "Просвет",
+          "code": "Reveal"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Transit",
+      "exit": "Parallel",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Затишье",
+      "vfx_cue": "Геометрическое перекрытие",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter",
+      "companions": {
+        "show_ship": true,
+        "ship_asset": "ship.glb",
+        "ship_offset_m": [
+          0,
+          0,
+          0
+        ],
+        "ship_yaw_rad": 0.0,
+        "drifter_q_xyzw": [
+          0.10483545,
+          0.05113635,
+          -0.00319645,
+          0.99316886
+        ],
+        "root_authority": "APPLY_ONLY_ONCE as outer transform; Drifter clip contains no translation",
+        "local_ship_clamp_s": 3.0,
+        "ship_clip": null,
+        "ship_start_in_this_clip_s": null,
+        "ship_hit_t_s": 0.43,
+        "drifter_contact_t_s": 3.2,
+        "blend_in_s": 0,
+        "q_outward_surface": [
+          0,
+          0,
+          1.0
+        ],
+        "carrier_ref": "Encounter.json#Drifter_05_Eclipse"
+      }
+    },
+    {
+      "id": "Drifter_06_Window",
+      "title": "Проход у иллюминатора",
+      "loop": false,
+      "duration_s": 6.4,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Кромка панциря",
+          "code": "Enter"
+        },
+        {
+          "at": 2.2,
+          "label": "Рёбра у окна",
+          "code": "Ribs"
+        },
+        {
+          "at": 4.6,
+          "label": "Свет в трещинах",
+          "code": "Fractures"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Parallel",
+      "exit": "Warn",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Скрежет за стеклом",
+      "vfx_cue": "Ближний план",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter",
+      "companions": {
+        "show_ship": true,
+        "ship_asset": "ship.glb",
+        "ship_offset_m": [
+          0,
+          0,
+          0
+        ],
+        "ship_yaw_rad": 0.0,
+        "drifter_q_xyzw": [
+          0.12215587,
+          -0.08544335,
+          -0.00199268,
+          0.98882425
+        ],
+        "root_authority": "APPLY_ONLY_ONCE as outer transform; Drifter clip contains no translation",
+        "local_ship_clamp_s": 3.0,
+        "ship_clip": null,
+        "ship_start_in_this_clip_s": null,
+        "ship_hit_t_s": 0.43,
+        "drifter_contact_t_s": 3.2,
+        "blend_in_s": 0,
+        "q_outward_surface": [
+          0,
+          0,
+          1.0
+        ],
+        "carrier_ref": "Encounter.json#Drifter_06_Window"
+      }
+    },
+    {
+      "id": "Drifter_07_Touch",
+      "title": "Контакт с корпусом",
+      "loop": false,
+      "duration_s": 4.8,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Предупреждение",
+          "code": "Warn"
+        },
+        {
+          "at": 1.4,
+          "label": "Рёбра сжимаются",
+          "code": "Fold"
+        },
+        {
+          "at": 3.2,
+          "label": "Касание",
+          "code": "Contact"
+        },
+        {
+          "at": 4.2,
+          "label": "Прижатие к корпусу",
+          "code": "Press"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Warn",
+      "exit": "Press",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Скрип металла",
+      "vfx_cue": "Касание у внешнего узла",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter",
+      "companions": {
+        "show_ship": true,
+        "ship_asset": "ship.glb",
+        "ship_offset_m": [
+          0,
+          0,
+          0
+        ],
+        "ship_yaw_rad": 0.0,
+        "drifter_q_xyzw": [
+          0.64813533,
+          0.0435189,
+          0.04255063,
+          0.75908902
+        ],
+        "root_authority": "APPLY_ONLY_ONCE as outer transform; Drifter clip contains no translation",
+        "local_ship_clamp_s": 3.0,
+        "ship_clip": "Ship_Hull_Breach",
+        "ship_start_in_this_clip_s": 2.77,
+        "ship_hit_t_s": 0.43,
+        "drifter_contact_t_s": 3.2,
+        "blend_in_s": 0,
+        "q_outward_surface": [
+          0,
+          0,
+          1.0
+        ],
+        "carrier_ref": "Encounter.json#Drifter_07_Touch"
+      }
+    },
+    {
+      "id": "Drifter_08_DamageCue",
+      "title": "Повреждение модуля",
+      "loop": false,
+      "duration_s": 4.0,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Натяжение",
+          "code": "Tension"
+        },
+        {
+          "at": 0.8,
+          "label": "Сигнал повреждения",
+          "code": "DamageCue"
+        },
+        {
+          "at": 1.4,
+          "label": "Отдача",
+          "code": "Recoil"
+        },
+        {
+          "at": 2.6,
+          "label": "Отрыв",
+          "code": "Release"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Press",
+      "exit": "Release",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Глухой удар",
+      "vfx_cue": "Реакция на повреждение модуля",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter",
+      "companions": {
+        "show_ship": true,
+        "ship_asset": "ship.glb",
+        "ship_offset_m": [
+          0,
+          0,
+          0
+        ],
+        "ship_yaw_rad": 0.0,
+        "drifter_q_xyzw": [
+          0.64813533,
+          0.0435189,
+          0.04255063,
+          0.75908902
+        ],
+        "root_authority": "APPLY_ONLY_ONCE as outer transform; Drifter clip contains no translation",
+        "local_ship_clamp_s": 3.0,
+        "ship_clip": "Ship_Hull_Breach",
+        "ship_start_in_this_clip_s": -2.03,
+        "ship_hit_t_s": 0.43,
+        "drifter_contact_t_s": 3.2,
+        "blend_in_s": 0,
+        "q_outward_surface": [
+          0,
+          0,
+          1.0
+        ],
+        "carrier_ref": "Encounter.json#Drifter_08_DamageCue"
+      }
+    },
+    {
+      "id": "Drifter_09_Depart",
+      "title": "Уход",
+      "loop": false,
+      "duration_s": 9.6,
+      "markers_s": [
+        {
+          "at": 0.0,
+          "label": "Освобождение",
+          "code": "Release"
+        },
+        {
+          "at": 2.4,
+          "label": "Размах хвостов",
+          "code": "Swing"
+        },
+        {
+          "at": 5.4,
+          "label": "Курс прочь",
+          "code": "Exit"
+        },
+        {
+          "at": 8.4,
+          "label": "Дальний след",
+          "code": "Fade"
+        }
+      ],
+      "owner": "03 / Drifter",
+      "rig": "DrifterRig",
+      "view": "Outside + window",
+      "enter": "Release",
+      "exit": "Observe",
+      "priority": "Action",
+      "mask": "FullBody",
+      "cancel": "Blend 0.35 s to Observe / normalize encounter state",
+      "sound_cue": "Гул затихает",
+      "vfx_cue": "Отход от борта",
+      "network": "ServerEncounterState; no client damage",
+      "status": "Animation; FX and audio cues only",
+      "stage": "drifter"
+    }
+  ],
+  "encounter": "Encounter.json"
+}

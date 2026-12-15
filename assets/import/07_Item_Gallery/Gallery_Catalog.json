@@ -1,0 +1,2450 @@
+{
+  "title": "ADRIFT / модели предметов",
+  "items": [
+    {
+      "id": "engineer-wrench",
+      "title": "Гаечный ключ",
+      "category": "Инструменты экипажа",
+      "description": "Инженер держит ключ за открытую рукоять; губки и ограничитель входят в исходную модель.",
+      "bounds": [
+        -0.141,
+        0.0,
+        -0.0545,
+        0.141,
+        0.8785,
+        0.0545
+      ],
+      "units": "BU",
+      "triangles": 152,
+      "asset": "Models/engineer-wrench.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "c61ecaf66f8c30bd09e2560e18803024b9a88f5f5ccc9baffb62af5d3a5b297a",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "utility-clamp",
+      "title": "Поясной фиксатор инструмента",
+      "category": "Крепления и снаряжение",
+      "description": "Общий поясной зажим с раздельными губками. Показан открытым; варианты комплекта меняют цвет.",
+      "bounds": [
+        -0.207781,
+        0.0,
+        -0.13425,
+        0.207781,
+        0.35,
+        0.13425
+      ],
+      "units": "BU",
+      "triangles": 296,
+      "asset": "Models/utility-clamp.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "5639cb616599c9098dd49b9bf722a295a67310c6d177a411c50b8ae778798412",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "repair-bench",
+      "title": "Стойка для ремонта",
+      "category": "Груз и рабочие места",
+      "description": "Панель с опорой для ладони и одной гайкой для обоих рабочих ходов.",
+      "bounds": [
+        -0.3835,
+        0.0,
+        -0.28675,
+        0.3835,
+        3.59,
+        0.28675
+      ],
+      "units": "BU",
+      "triangles": 380,
+      "asset": "Models/repair-bench.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f20c1b352c960ade3cf54b6902f16a48a90e5f291f8f978554574daee642aa4c",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "navigator-radar",
+      "title": "Карманный радар",
+      "category": "Инструменты экипажа",
+      "description": "Экран, индикатор сигнала, два раздельных регулятора и антенна.",
+      "bounds": [
+        -0.23,
+        0.0,
+        -0.12825,
+        0.23,
+        0.8405,
+        0.12825
+      ],
+      "units": "BU",
+      "triangles": 488,
+      "asset": "Models/navigator-radar.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "2a970ca4fd5039d41faa245995e15516733ab05012e25dee00a6a928e8e34260",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "medic-case",
+      "title": "Кейс медика",
+      "category": "Инструменты экипажа",
+      "description": "Кейс с дужкой, раскладной крышкой, защёлкой и уложенными пакетами.",
+      "bounds": [
+        -0.2675,
+        -0.0,
+        -0.315027,
+        0.2675,
+        0.62002,
+        0.315027
+      ],
+      "units": "BU",
+      "triangles": 596,
+      "asset": "Models/medic-case.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "bfdbd4bf1f4b3481fff866c813bbdbd8bdda3a027c2dff2919d2ec30d0178131",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "medic-case-mount",
+      "title": "Крепление аптечки",
+      "category": "Крепления и снаряжение",
+      "description": "Нижний упор и боковые фиксаторы поясного кейса.",
+      "bounds": [
+        -0.2915,
+        0.0,
+        -0.163,
+        0.2915,
+        0.25,
+        0.163
+      ],
+      "units": "BU",
+      "triangles": 112,
+      "asset": "Models/medic-case-mount.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "d489020bfd750c7674f3ab1186cb8fad3dc6e8e90dc9f846382395f94154c8cf",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "botanist-cassette",
+      "title": "Кассета ботаника",
+      "category": "Инструменты экипажа",
+      "description": "Три гнезда; в третьем показано место извлечённого флакона.",
+      "bounds": [
+        -0.277,
+        0.0,
+        -0.17,
+        0.277,
+        0.408,
+        0.17
+      ],
+      "units": "BU",
+      "triangles": 628,
+      "asset": "Models/botanist-cassette.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "e6a536ad96026b20c931ecaee0e5f7199fdb92e45e5e035b987c7ce60adabfc1",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "botanist-vial",
+      "title": "Флакон ботаника",
+      "category": "Инструменты экипажа",
+      "description": "Отдельный зелёный флакон с крышкой и свободной шейкой для захвата.",
+      "bounds": [
+        -0.052,
+        0.0,
+        -0.052,
+        0.052,
+        0.4015,
+        0.052
+      ],
+      "units": "BU",
+      "triangles": 192,
+      "asset": "Models/botanist-vial.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "5723c0460b17b2aa9a46163fa034219052381ee210968acdf1a8ed9c5b2abf7e",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "botanist-growing-pot",
+      "title": "Горшок и саженец",
+      "category": "Груз и рабочие места",
+      "description": "Лоток с краем, грунтом и ростком из действия посадки.",
+      "bounds": [
+        -0.269,
+        0.0,
+        -0.255834,
+        0.269,
+        0.657,
+        0.255834
+      ],
+      "units": "BU",
+      "triangles": 164,
+      "asset": "Models/botanist-growing-pot.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f7d825bc1607699b4ad349854dcbe87a2b3cf3e34e90187726b60f217c8a9103",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "eva-carabiner",
+      "title": "Карабин EVA",
+      "category": "Крепления и снаряжение",
+      "description": "Крюк и открываемый подпружиненный язычок показаны на кадре проверки.",
+      "bounds": [
+        -0.184088,
+        0.0,
+        -0.0465,
+        0.184088,
+        0.508025,
+        0.0465
+      ],
+      "units": "BU",
+      "triangles": 224,
+      "asset": "Models/eva-carabiner.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "bb46004564bfc627acdbe7a0ddf917464787f595a94493f708156c79371511e5",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "eva-hip-reel",
+      "title": "Поясная катушка EVA",
+      "category": "Крепления и снаряжение",
+      "description": "Катушка с направляющей троса и посадочным местом карабина.",
+      "bounds": [
+        -0.2885,
+        0.0,
+        -0.153,
+        0.2885,
+        0.5775,
+        0.153
+      ],
+      "units": "BU",
+      "triangles": 228,
+      "asset": "Models/eva-hip-reel.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "ec0b979430d7e74803aafbf46fd3a9ffe16a606bcf150b36cd5c98466e862b39",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "eva-oxygen-cylinder",
+      "title": "Баллон EVA",
+      "category": "Крепления и снаряжение",
+      "description": "Отдельное штатное крепление с баллоном на спине специалиста EVA.",
+      "bounds": [
+        -0.206441,
+        0.0,
+        -0.171,
+        0.206441,
+        0.658,
+        0.171
+      ],
+      "units": "BU",
+      "triangles": 610,
+      "asset": "Models/eva-oxygen-cylinder.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "cb7be39c168ad774637e394a0c92e13b603bbba2a6fbb9b5c09798c7ad41919f",
+      "textures_in_zip": [
+        "01_Crew/Textures/Gear_EVA_Biologist.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "biologist-scanner",
+      "title": "Ручной сканер биолога",
+      "category": "Инструменты экипажа",
+      "description": "Фиолетовый дисплей, раздельный сенсор и длинный свободный участок рукояти.",
+      "bounds": [
+        -0.2365,
+        -0.0,
+        -0.13325,
+        0.2365,
+        0.6595,
+        0.13325
+      ],
+      "units": "BU",
+      "triangles": 448,
+      "asset": "Models/biologist-scanner.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "0d83b1540b9efc4360f649a68beeef5fded71857b73575a495b3f13e27df228b",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "biologist-tray",
+      "title": "Лоток образцов",
+      "category": "Груз и рабочие места",
+      "description": "Лабораторный лоток с тремя минеральными пробами.",
+      "bounds": [
+        -0.295,
+        0.0,
+        -0.226,
+        0.295,
+        0.3385,
+        0.226
+      ],
+      "units": "BU",
+      "triangles": 188,
+      "asset": "Models/biologist-tray.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "cd941c8d90705522476f74a579297def83de420dbce44ba6ea1c9d35d0629c51",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "lab-stand",
+      "title": "Стойка лабораторного лотка",
+      "category": "Груз и рабочие места",
+      "description": "Отдельная опора для лотка в сцене сканирования.",
+      "bounds": [
+        -0.3835,
+        0.0,
+        -0.28675,
+        0.3835,
+        3.051,
+        0.28675
+      ],
+      "units": "BU",
+      "triangles": 124,
+      "asset": "Models/lab-stand.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "52ef5e98612a356597adbc0f06af037a87824b2acdd3d8d9102ce335d830f679",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-navigator",
+      "title": "Задний модуль навигатора",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.185,
+        0.0,
+        -0.102,
+        0.185,
+        0.45,
+        0.102
+      ],
+      "units": "BU",
+      "triangles": 76,
+      "asset": "Models/pack-navigator.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8446a4bfbae636154d2ff2fbdefee09527c236e8b5465a96a6e653598486d800",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-engineer",
+      "title": "Задний модуль инженера",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.245,
+        0.0,
+        -0.1175,
+        0.245,
+        0.31,
+        0.1175
+      ],
+      "units": "BU",
+      "triangles": 100,
+      "asset": "Models/pack-engineer.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "715cb40a7b19a2565475dc8f298d020df1ae624e3dbc7e26a86fcab513050523",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-medic",
+      "title": "Задний модуль медика",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.205,
+        0.0,
+        -0.1215,
+        0.205,
+        0.37,
+        0.1215
+      ],
+      "units": "BU",
+      "triangles": 120,
+      "asset": "Models/pack-medic.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "27bbb9fa647af4956b059afeb9a4165edbeb67f296906918e01135257163a9e2",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-botanist",
+      "title": "Задний модуль ботаника",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.275,
+        0.0,
+        -0.1055,
+        0.275,
+        0.37,
+        0.1055
+      ],
+      "units": "BU",
+      "triangles": 132,
+      "asset": "Models/pack-botanist.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "ecefe00d287d12be531ff9a064725af801b75089e02a09184dd7fb4d38542770",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-eva",
+      "title": "Задний модуль EVA",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.12,
+        0.0,
+        -0.107,
+        0.12,
+        0.31,
+        0.107
+      ],
+      "units": "BU",
+      "triangles": 76,
+      "asset": "Models/pack-eva.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "80f5eca5cfde6db802b8d52c846a84de35938eff2f2244dc374b97562184ddb6",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "pack-biologist",
+      "title": "Задний модуль биолога",
+      "category": "Крепления и снаряжение",
+      "description": "Комплект хранения с цветовой маркировкой профессии; отдельный носимый меш.",
+      "bounds": [
+        -0.225,
+        0.0,
+        -0.124,
+        0.225,
+        0.4875,
+        0.124
+      ],
+      "units": "BU",
+      "triangles": 252,
+      "asset": "Models/pack-biologist.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "7bdc3084646c27685a0b9e4739980e2e5e87a4eb5e127d0e90141bc48fac4ab3",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "astronaut-glove",
+      "title": "Перчатка скафандра",
+      "category": "Крепления и снаряжение",
+      "description": "Манжета, ладонь, банк пальцев и подвижный большой палец. Правая перчатка зеркальная.",
+      "bounds": [
+        -0.173256,
+        -0.0,
+        -0.146015,
+        0.173256,
+        0.543721,
+        0.146015
+      ],
+      "units": "BU",
+      "triangles": 424,
+      "asset": "Models/astronaut-glove.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "55ed5e79610e0b1ae578149473253b8a71846268ec27c1051c77bcd464030299",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "small-cargo-case",
+      "title": "Компактный грузовой кейс",
+      "category": "Груз и рабочие места",
+      "description": "Синий ящик с металлической дужкой для одной руки. Используется для осмотра, постановки и поясных действий.",
+      "bounds": [
+        -0.237,
+        0.0,
+        -0.1915,
+        0.237,
+        0.62114,
+        0.1915
+      ],
+      "units": "BU",
+      "triangles": 292,
+      "asset": "Models/small-cargo-case.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "d28b9fa25284c4b55d1cb2849dcf9dfdba83723196dbe44df9be648bc7006d52",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "tall-cargo-case",
+      "title": "Высокий транспортный контейнер",
+      "category": "Груз и рабочие места",
+      "description": "Отдельная высокая модель из захвата с палубы.",
+      "bounds": [
+        -0.237,
+        0.0,
+        -0.1915,
+        0.237,
+        0.92816,
+        0.1915
+      ],
+      "units": "BU",
+      "triangles": 292,
+      "asset": "Models/tall-cargo-case.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "1f1a375a47fc70285a29dff2ab4cc0376256a16d3316483d3842431440525223",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "shared-transfer-case",
+      "title": "Кейс для передачи",
+      "category": "Груз и рабочие места",
+      "description": "Широкая дужка рассчитана на одновременный хват с двух сторон.",
+      "bounds": [
+        -0.3655,
+        0.0,
+        -0.2165,
+        0.3655,
+        0.62114,
+        0.2165
+      ],
+      "units": "BU",
+      "triangles": 292,
+      "asset": "Models/shared-transfer-case.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "afaf3a5af9a38f0818bcecf784bd4ae9ed29f8c9b6e98344167d6d956db727a3",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "two-hand-crate",
+      "title": "Двуручный тяжёлый груз",
+      "category": "Груз и рабочие места",
+      "description": "Две разнесённые рукоятки, широкое основание и яркая маркировка.",
+      "bounds": [
+        -0.6605,
+        0.0,
+        -0.3165,
+        0.6605,
+        0.7494,
+        0.3165
+      ],
+      "units": "BU",
+      "triangles": 316,
+      "asset": "Models/two-hand-crate.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "60f7347b4d2d3496d52661839948c6ecaf2e1428ddf7765456652978e9dec744",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "floor-pickup-pad",
+      "title": "Палубная площадка",
+      "category": "Груз и рабочие места",
+      "description": "Посадочная площадка для высокого кейса на полу.",
+      "bounds": [
+        -0.525,
+        0.0,
+        -0.457,
+        0.525,
+        0.1035,
+        0.457
+      ],
+      "units": "BU",
+      "triangles": 52,
+      "asset": "Models/floor-pickup-pad.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "237872a720d5eb61b50f21634d491b25c7498e410d3a6ef63b2b85f3d57149fe",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "work-table",
+      "title": "Рабочий стол",
+      "category": "Груз и рабочие места",
+      "description": "Стол для захвата и постановки кейса; положение опоры совпадает с анимацией.",
+      "bounds": [
+        -0.655,
+        0.0,
+        -0.38375,
+        0.655,
+        2.2674,
+        0.38375
+      ],
+      "units": "BU",
+      "triangles": 192,
+      "asset": "Models/work-table.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "7d2c7a7b90fd7f6c95f2f855584398bbbd01ad2f7cddefbc67d5cefc69d02b87",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "overhead-shelf",
+      "title": "Верхняя полка",
+      "category": "Груз и рабочие места",
+      "description": "Настенная полка с задним ребром и отдельной опорой.",
+      "bounds": [
+        -0.655,
+        0.0,
+        -0.38575,
+        0.655,
+        3.682,
+        0.38575
+      ],
+      "units": "BU",
+      "triangles": 268,
+      "asset": "Models/overhead-shelf.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "806c0c00eff47048161a23773cb90340692f936a1b763cd05b84a2c3d166f7e7",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "catch-tray",
+      "title": "Приёмный поддон",
+      "category": "Груз и рабочие места",
+      "description": "Амортизирующий поддон из демонстрации сброса и броска.",
+      "bounds": [
+        -0.655,
+        0.0,
+        -0.38375,
+        0.655,
+        2.1,
+        0.38375
+      ],
+      "units": "BU",
+      "triangles": 192,
+      "asset": "Models/catch-tray.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "3ed48492e132133832c221351a1e1022c726d960b585224107592472726f9d84",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "unused-equipment-slot",
+      "title": "Паз снаряжения",
+      "category": "Груз и рабочие места",
+      "description": "Общая конструкция съёмного держателя для поясных и спинных точек.",
+      "bounds": [
+        -0.27,
+        0.0,
+        -0.1365,
+        0.27,
+        0.353,
+        0.1365
+      ],
+      "units": "BU",
+      "triangles": 88,
+      "asset": "Models/unused-equipment-slot.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "c553848c33a689e6e6d0c5823fde8261ccd6da0b7ad377ae84e1dcd53c931345",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "occupied-equipment-module",
+      "title": "Модуль занятого паза",
+      "category": "Груз и рабочие места",
+      "description": "Неподвижная боковая вставка, показывающая занятое место на экипировке.",
+      "bounds": [
+        -0.1255,
+        0.0,
+        -0.106,
+        0.1255,
+        0.393,
+        0.106
+      ],
+      "units": "BU",
+      "triangles": 40,
+      "asset": "Models/occupied-equipment-module.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "d5414dc02c3c7bcc6618822be5703401ca58f5099d08f33e6e225faa32bb8379",
+      "textures_in_zip": [
+        "02_Equipment/Textures/ADRIFT_Equipment_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-pilot-seat",
+      "title": "Пилотское кресло",
+      "category": "Оснастка палубы",
+      "description": "Посадочная опора и жёсткая спинка. Та же модель используется во всех трёх действиях посадки.",
+      "bounds": [
+        -0.915,
+        0.0,
+        -0.69125,
+        0.915,
+        2.705,
+        0.69125
+      ],
+      "units": "BU",
+      "triangles": 264,
+      "asset": "Models/fixture-pilot-seat.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "7def65b6c09306ab16fb7716e35ef5d74217caa120a9137c19f536fdb0f620bf",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_8f7806dfbd43e.png",
+        "07_Item_Gallery/Textures/Atlas_a39512ac2ff3e.png",
+        "07_Item_Gallery/Textures/Atlas_bc05fdc6b8ec3.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-crew-bunk",
+      "title": "Полётная койка",
+      "category": "Оснастка палубы",
+      "description": "Пяточная и лопаточная опоры задают положение тела для отдыха экипажа.",
+      "bounds": [
+        -1.703,
+        0.0,
+        -3.29,
+        1.703,
+        0.525,
+        3.29
+      ],
+      "units": "BU",
+      "triangles": 440,
+      "asset": "Models/fixture-crew-bunk.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "e1d1655f009af6daab1ac34c42ae540fea32045e1a1693f01d8420f339493c9c",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_560e48dd69aa6.png",
+        "07_Item_Gallery/Textures/Atlas_a39512ac2ff3e.png",
+        "07_Item_Gallery/Textures/Atlas_bb0303ce527ad.png",
+        "07_Item_Gallery/Textures/Atlas_bc05fdc6b8ec3.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-cryo-cell",
+      "title": "Криокапсула тренажёра",
+      "category": "Оснастка палубы",
+      "description": "Капсула с подвижной крышкой, люлькой и узлом выхода. Сохранены исходные анимации.",
+      "bounds": [
+        -1.787497,
+        -0.0345,
+        -3.6775,
+        1.874672,
+        5.375891,
+        3.6775
+      ],
+      "units": "BU",
+      "triangles": 1760,
+      "asset": "Models/fixture-cryo-cell.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "60c26bbeab418406a3f5b8176666c759d4efe6f7781ccf7fba2c4ab659f30cfa",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_24c655ce3b10f.png",
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_560e48dd69aa6.png",
+        "07_Item_Gallery/Textures/Atlas_a4835d8ee79f5.png",
+        "07_Item_Gallery/Textures/Atlas_bb0303ce527ad.png",
+        "07_Item_Gallery/Textures/Atlas_bbd42337e6dcf.png",
+        "07_Item_Gallery/Textures/Atlas_bc05fdc6b8ec3.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-locker-bay",
+      "title": "Встроенный шкаф тренажёра",
+      "category": "Оснастка палубы",
+      "description": "Поворотная створка, ручка и защёлка. Сохранены исходные анимации.",
+      "bounds": [
+        -1.78,
+        0.0,
+        -1.38,
+        1.78,
+        5.9775,
+        1.38
+      ],
+      "units": "BU",
+      "triangles": 704,
+      "asset": "Models/fixture-locker-bay.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "a8edf74d4423d00f991511e70bd5ae1c41090f927e0c16d9952c6f34a4383543",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_560e48dd69aa6.png",
+        "07_Item_Gallery/Textures/Atlas_a39512ac2ff3e.png",
+        "07_Item_Gallery/Textures/Atlas_a4835d8ee79f5.png",
+        "07_Item_Gallery/Textures/Atlas_bb0303ce527ad.png",
+        "07_Item_Gallery/Textures/Atlas_bbd42337e6dcf.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-eva-rail",
+      "title": "Поручень EVA",
+      "category": "Оснастка палубы",
+      "description": "Поручень с двумя точками хвата, гнёздами крепления и индикаторами.",
+      "bounds": [
+        -1.65,
+        0.0,
+        -0.39325,
+        1.65,
+        1.25,
+        0.39325
+      ],
+      "units": "BU",
+      "triangles": 308,
+      "asset": "Models/fixture-eva-rail.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "74a74080467297398e54ef3e9c0f6b55efa84d061a8ef2e0d6258ffbd79140c0",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_4ead5ac0b4f32.png",
+        "07_Item_Gallery/Textures/Atlas_560e48dd69aa6.png",
+        "07_Item_Gallery/Textures/Atlas_8f7806dfbd43e.png",
+        "07_Item_Gallery/Textures/Atlas_bb0303ce527ad.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-eva-tether",
+      "title": "Сборка страховки EVA",
+      "category": "Оснастка палубы",
+      "description": "Катушка, отдельный крюк с язычком, фиксированное ушко и сегменты ленты.",
+      "bounds": [
+        -1.0105,
+        0.0,
+        -1.03025,
+        1.0105,
+        4.476737,
+        1.03025
+      ],
+      "units": "BU",
+      "triangles": 1056,
+      "asset": "Models/fixture-eva-tether.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "04a3ba61c2c64a984ca5e0edf65921b174352c974a9e84cc69c52052a4ae2f4d",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_8f7806dfbd43e.png",
+        "07_Item_Gallery/Textures/Atlas_a39512ac2ff3e.png",
+        "07_Item_Gallery/Textures/Atlas_a4835d8ee79f5.png",
+        "07_Item_Gallery/Textures/Atlas_bb0303ce527ad.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-ladder-rack",
+      "title": "Секция лестницы",
+      "category": "Оснастка палубы",
+      "description": "Отдельный лестничный модуль с опорами стоп и поручнями.",
+      "bounds": [
+        -1.1785,
+        0.0,
+        -0.29125,
+        1.1785,
+        8.12,
+        0.29125
+      ],
+      "units": "BU",
+      "triangles": 3740,
+      "asset": "Models/fixture-ladder-rack.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "b547a81b9d6814fb8e0c612ef31353050ee2add2815993338d1d7181b45f1b02",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_4ead5ac0b4f32.png",
+        "07_Item_Gallery/Textures/Atlas_560e48dd69aa6.png",
+        "07_Item_Gallery/Textures/Atlas_8f7806dfbd43e.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-threshold-deck",
+      "title": "Порог между палубами",
+      "category": "Оснастка палубы",
+      "description": "Модуль шага через уступ; это отдельная секция пола, не целая комната.",
+      "bounds": [
+        -1.9,
+        0.0,
+        -3.403,
+        1.9,
+        0.635,
+        3.403
+      ],
+      "units": "BU",
+      "triangles": 348,
+      "asset": "Models/fixture-threshold-deck.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8b34e69db435e0957f91c32f53687392129ad63cf083967f3fe9fb61d586cc87",
+      "textures_in_zip": [
+        "07_Item_Gallery/Textures/Atlas_3c944c764835a.png",
+        "07_Item_Gallery/Textures/Atlas_8f7806dfbd43e.png",
+        "07_Item_Gallery/Textures/Atlas_a39512ac2ff3e.png",
+        "07_Item_Gallery/Textures/Atlas_bbd42337e6dcf.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-vent-grille",
+      "title": "Вентиляционная решётка",
+      "category": "Оснастка палубы",
+      "description": "Стальная рама и утопленные ламели из механической пробы вентиляции. Стены и потолок не включены.",
+      "bounds": [
+        -0.4165,
+        0.0,
+        -0.932,
+        0.4165,
+        0.1655,
+        0.932
+      ],
+      "units": "м",
+      "triangles": 480,
+      "asset": "Models/fixture-vent-grille.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "b222cd652f0a65cdf8b1eeb96ed7f57628555bd65de1412898c743eb365e8e7e",
+      "textures_in_zip": [],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "fixture-r5-pressure-hatch",
+      "title": "Наружный шлюзовой люк",
+      "category": "Оснастка палубы",
+      "description": "Фактическая наружная створка AURORA-7 с отдельным запорным пальцем. Корпус корабля не включён.",
+      "bounds": [
+        -1.2965,
+        0.0,
+        -0.24725,
+        1.2965,
+        2.998,
+        0.24725
+      ],
+      "units": "м",
+      "triangles": 440,
+      "asset": "Models/fixture-r5-pressure-hatch.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "d8ffbff6fc861cfbab78508c42218b2b48e1ac5e88ec43cc60ca73fc002d35ae",
+      "textures_in_zip": [
+        "03_Ship/Import_R5/AURORA7_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-captain-chair",
+      "title": "Кресло капитана",
+      "category": "Мебель и быт",
+      "description": "Охристое кресло из рубки, с подголовником, подлокотниками и кольцевым основанием.",
+      "bounds": [
+        -0.43665,
+        0.0,
+        -0.354069,
+        0.43665,
+        1.187,
+        0.354069
+      ],
+      "units": "м",
+      "triangles": 440,
+      "asset": "Models/in-captain-chair.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "df657ad1146d0b4ad3cb349e6253a902aa64de3ad34a412b83b1fbfa81076cd1",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-bridge-dais",
+      "title": "Подиум рубки",
+      "category": "Интерьер · модули",
+      "description": "Отдельная двухступенчатая плита пилотского места с защитной маркировкой.",
+      "bounds": [
+        -1.955,
+        0.0,
+        -1.825,
+        1.955,
+        0.337,
+        1.825
+      ],
+      "units": "м",
+      "triangles": 118,
+      "asset": "Models/in-bridge-dais.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "396702cfd72fb5a47c82dd06c91e2dfaad0ab88efe4c2126d420a83a0b4eef4d",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-bridge-console",
+      "title": "Рабочая консоль рубки",
+      "category": "Интерьер · техника",
+      "description": "Одна из отдельных операторских консолей с клавиатурой, дисплеем и вентиляцией.",
+      "bounds": [
+        -0.5875,
+        0.0,
+        -0.50375,
+        0.5875,
+        1.484892,
+        0.50375
+      ],
+      "units": "м",
+      "triangles": 1190,
+      "asset": "Models/in-bridge-console.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "c472b84fb7111056151c3d196fb96e93086485df9e5f45eb9956723487bf0e42",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-astrogation-console",
+      "title": "Астрогационный пульт",
+      "category": "Интерьер · техника",
+      "description": "Центральный радар навигационной с тремя раздельными ручками: азимут, фаза и дальность.",
+      "bounds": [
+        -1.2125,
+        0.0,
+        -0.914249,
+        1.2125,
+        2.610676,
+        0.914249
+      ],
+      "units": "м",
+      "triangles": 1674,
+      "asset": "Models/in-astrogation-console.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "e07dbb4c2ed578238bcfdca7584abe3402633ebd5d8aebbf4d7a16e118505250",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-comms-patchbay",
+      "title": "Кросс-панель радиорубки",
+      "category": "Интерьер · техника",
+      "description": "Аналоговая соединительная панель: гнёзда и уложенные кабели.",
+      "bounds": [
+        -0.791,
+        0.0,
+        -0.261268,
+        0.791,
+        1.3,
+        0.261268
+      ],
+      "units": "м",
+      "triangles": 3180,
+      "asset": "Models/in-comms-patchbay.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "72655f80fdb80c4fb61959cd0863987b9d76ecf8c61922e8f96eab4c5ae67f02",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-comms-microphone",
+      "title": "Настольный микрофон",
+      "category": "Интерьер · техника",
+      "description": "Микрофон со стойкой и решёткой из радиорубки.",
+      "bounds": [
+        -0.159,
+        0.0,
+        -0.174834,
+        0.159,
+        0.5315,
+        0.174834
+      ],
+      "units": "м",
+      "triangles": 196,
+      "asset": "Models/in-comms-microphone.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "747736d67554aa443be1a58fbe313556882698c531e0242ede411e3c1d25ba47",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-comms-headset",
+      "title": "Наушники радиорубки",
+      "category": "Мебель и быт",
+      "description": "Отдельные амбушюры и соединённое жёсткое оголовье.",
+      "bounds": [
+        -0.262067,
+        0.0,
+        -0.176,
+        0.262067,
+        0.445944,
+        0.176
+      ],
+      "units": "м",
+      "triangles": 396,
+      "asset": "Models/in-comms-headset.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "bf7b4d19f4b9a620dfbbdaaf8a909e3c220ac5484d1ea86361dab5440a660fd4",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-galley-fridge",
+      "title": "Холодильник камбуза",
+      "category": "Мебель и быт",
+      "description": "Корпус с вентиляцией, отдельная дверь и ручка.",
+      "bounds": [
+        -0.4695,
+        0.0,
+        -0.609,
+        0.4695,
+        2.153,
+        0.609
+      ],
+      "units": "м",
+      "triangles": 300,
+      "asset": "Models/in-galley-fridge.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "7af6e7cb30b39cfc5df416a274a6fc83b5f27785fc9fbe896c3f2cdd4985cc9a",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-galley-stove",
+      "title": "Камбузная плита",
+      "category": "Мебель и быт",
+      "description": "Четыре конфорки с отдельными ручками и посуда на передней конфорке.",
+      "bounds": [
+        -0.5845,
+        0.0,
+        -0.72175,
+        0.5845,
+        1.34383,
+        0.72175
+      ],
+      "units": "м",
+      "triangles": 1352,
+      "asset": "Models/in-galley-stove.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "855ea87f649e4531399f6cb48ca474de307af02f7e8cfbcfa4f6a52bd7f607c1",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-mess-table",
+      "title": "Стол кают-компании",
+      "category": "Мебель и быт",
+      "description": "Длинный стол с тёмными тумбами и центральной полосой; лавки показаны отдельно.",
+      "bounds": [
+        -0.785,
+        0.0,
+        -1.7975,
+        0.785,
+        0.914,
+        1.7975
+      ],
+      "units": "м",
+      "triangles": 380,
+      "asset": "Models/in-mess-table.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8df097ef3d5107ef994d464895d991ecc1c562343261aaa3aa05ba08101b992d",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-mess-bench",
+      "title": "Трёхместная лавка",
+      "category": "Мебель и быт",
+      "description": "Одна из двух лавок, на которых размечено по три посадочных места.",
+      "bounds": [
+        -1.66,
+        0.0,
+        -0.302,
+        1.66,
+        0.4865,
+        0.302
+      ],
+      "units": "м",
+      "triangles": 224,
+      "asset": "Models/in-mess-bench.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "cdcd5adc327b9cead75b2c41518d6605c414ffa275015e4d09ac38d67c769b26",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-enamel-mug",
+      "title": "Кружка экипажа",
+      "category": "Мебель и быт",
+      "description": "Настоящая отдельная кружка с ручкой из столовой.",
+      "bounds": [
+        -0.109125,
+        0.0,
+        -0.083,
+        0.109125,
+        0.134552,
+        0.083
+      ],
+      "units": "м",
+      "triangles": 164,
+      "asset": "Models/in-enamel-mug.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "bd611f7a6fee82741c40cdd07595569be55cb64c0983d1defb003c1cf61e3b9d",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-berth-a",
+      "title": "Жилой модуль койки A",
+      "category": "Мебель и быт",
+      "description": "Шкаф и освещённая ниша с охристым постельным комплектом; один из реальных шести модулей.",
+      "bounds": [
+        -1.297,
+        0.0,
+        -0.883725,
+        1.297,
+        3.0615,
+        0.883725
+      ],
+      "units": "м",
+      "triangles": 824,
+      "asset": "Models/in-berth-a.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "ac6698d7e6a04d2dda6816e6b954625ed01d211460ec0a583a00abdc6128d185",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-berth-b",
+      "title": "Жилой модуль койки B",
+      "category": "Мебель и быт",
+      "description": "В другом отсеке синее постельное бельё и отдельная полка с книгами.",
+      "bounds": [
+        -1.297,
+        0.0,
+        -0.883725,
+        1.297,
+        3.0615,
+        0.883725
+      ],
+      "units": "м",
+      "triangles": 964,
+      "asset": "Models/in-berth-b.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "3b49707924b4669de43a55f2f6eaf8140c93e5e810d1a52a2c1fc48f9d442aa2",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-cabin-locker",
+      "title": "Личный шкаф экипажа",
+      "category": "Мебель и быт",
+      "description": "Поясная решётка створки, ручка и отдельный корпус.",
+      "bounds": [
+        -0.462,
+        0.0,
+        -0.565725,
+        0.462,
+        2.246,
+        0.565725
+      ],
+      "units": "м",
+      "triangles": 360,
+      "asset": "Models/in-cabin-locker.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f31ad7e3a6e58a4db305765ed76de8f1321dd052e970c4988ba9d0424a81ae1d",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-cabin-mascot",
+      "title": "Игрушка из каюты A",
+      "category": "Мебель и быт",
+      "description": "Медвежонок, собранный из фасетированных объёмов на койке экипажа.",
+      "bounds": [
+        -0.230425,
+        0.0,
+        -0.179246,
+        0.230425,
+        0.5005,
+        0.179246
+      ],
+      "units": "м",
+      "triangles": 340,
+      "asset": "Models/in-cabin-mascot.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "5a7a40543693c6148759acdffae55437108e601fd0b9588772c8ecf4495ac14c",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-reel-deck",
+      "title": "Катушечный магнитофон",
+      "category": "Мебель и быт",
+      "description": "Стойка с двумя настоящими раздельными катушками и шкалами.",
+      "bounds": [
+        -1.1455,
+        0.0,
+        -0.4285,
+        1.1455,
+        1.291,
+        0.4285
+      ],
+      "units": "м",
+      "triangles": 1084,
+      "asset": "Models/in-reel-deck.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "455ce3015dae6163698bdfb640e6e06e294a2fbdbc14a977e8dddce95e7235f6",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-rec-sofa",
+      "title": "Диван комнаты отдыха",
+      "category": "Мебель и быт",
+      "description": "Продольная мягкая лавка с подушками и тремя точками посадки.",
+      "bounds": [
+        -2.071,
+        0.0,
+        -0.488876,
+        2.071,
+        1.001779,
+        0.488876
+      ],
+      "units": "м",
+      "triangles": 504,
+      "asset": "Models/in-rec-sofa.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "58ea72b74fe2c7ec5e1120368d99d20e963f6e63327d7e89a2a73f7aed1fc445",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-rec-game-table",
+      "title": "Игровой стол экипажа",
+      "category": "Мебель и быт",
+      "description": "Зелёное сукно, карты и коробка. Стулья и остальная комната исключены.",
+      "bounds": [
+        -0.788,
+        0.0,
+        -0.772,
+        0.788,
+        0.974,
+        0.772
+      ],
+      "units": "м",
+      "triangles": 244,
+      "asset": "Models/in-rec-game-table.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "4a03f7f6835732bf6d58279f07b6ddb734d4b8b062c24bf7baf4fa204c9d8f2c",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-rec-floor-lamp",
+      "title": "Торшер комнаты отдыха",
+      "category": "Мебель и быт",
+      "description": "Отдельная напольная лампа с коническим плафоном и видимым источником.",
+      "bounds": [
+        -0.466,
+        0.0,
+        -0.443192,
+        0.466,
+        2.6365,
+        0.443192
+      ],
+      "units": "м",
+      "triangles": 136,
+      "asset": "Models/in-rec-floor-lamp.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "a322a112155b2ae8b1a193c4c7be40dd25c961f29ea6f68f3935195143122230",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-hygiene-sink",
+      "title": "Санитарная раковина",
+      "category": "Мебель и быт",
+      "description": "Раковина с краном, открытым сливом, зеркалом и лампой.",
+      "bounds": [
+        -0.619,
+        0.0,
+        -0.63225,
+        0.619,
+        2.194,
+        0.63225
+      ],
+      "units": "м",
+      "triangles": 788,
+      "asset": "Models/in-hygiene-sink.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "608a9a6e510d8ac86088d3aec8b203d9bcb9e1370fd29382ef31cba8f1f08a0d",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-shower-cabin",
+      "title": "Душевой модуль",
+      "category": "Мебель и быт",
+      "description": "Одна кабина с трапом, арматурой и отдельной створкой. Соседние кабины и стены отсека исключены.",
+      "bounds": [
+        -0.62,
+        0.0,
+        -0.623751,
+        0.62,
+        2.5115,
+        0.623751
+      ],
+      "units": "м",
+      "triangles": 468,
+      "asset": "Models/in-shower-cabin.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "da0bb70fd3a3ff42808467f38828f6a251ffd4fe7aa2e6b50aa19c252c905e05",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-observation-seat",
+      "title": "Лавка обсерватории",
+      "category": "Мебель и быт",
+      "description": "Скамья у окна наблюдения; окно и внешнее небо не включены.",
+      "bounds": [
+        -1.1005,
+        0.0,
+        -0.3538,
+        1.1005,
+        1.001779,
+        0.3538
+      ],
+      "units": "м",
+      "triangles": 336,
+      "asset": "Models/in-observation-seat.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8f9fb933fd6b2f89a0db2f0ee14f500fbbba4e2ce7ec0a7ee39fef01eb9e84f2",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-inboard-cryo-pod",
+      "title": "Капсула хранения в криоотсеке",
+      "category": "Интерьер · лаборатория",
+      "description": "Вертикальная капсула 06, с реальным гнездом и отдельным стеклянным козырьком. Не учебная горизонтальная капсула.",
+      "bounds": [
+        -0.735,
+        0.0,
+        -0.971014,
+        0.735,
+        2.795708,
+        0.971014
+      ],
+      "units": "м",
+      "triangles": 1654,
+      "asset": "Models/in-inboard-cryo-pod.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "22fe9f0fff4075f437690c4afe8e08d6f697142ea38256233030843bcd06268e",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png",
+        "04_Interior/Textures/D02_Terminal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-medical-bed",
+      "title": "Кровать медотсека",
+      "category": "Интерьер · лаборатория",
+      "description": "Ложе, бортики и ножки сохранили геометрию медотсека.",
+      "bounds": [
+        -1.12,
+        0.0,
+        -0.5295,
+        1.12,
+        1.0035,
+        0.5295
+      ],
+      "units": "м",
+      "triangles": 520,
+      "asset": "Models/in-medical-bed.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "bacdc68e167cbe47525e0d98ca7f5cad7466743d7c2880971104d0044f976f51",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-medical-reader",
+      "title": "Медицинский считыватель",
+      "category": "Интерьер · лаборатория",
+      "description": "Отдельная стойка с дисплеем и кнопками для места пациента.",
+      "bounds": [
+        -0.417,
+        0.0,
+        -0.27,
+        0.417,
+        1.797,
+        0.27
+      ],
+      "units": "м",
+      "triangles": 330,
+      "asset": "Models/in-medical-reader.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "913d5553d8248ca23475368104bd83adb6a197729cdde9f717cbdebe3929b565",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png",
+        "04_Interior/Textures/D02_Terminal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-regen-capsule",
+      "title": "Капсула регенерации",
+      "category": "Интерьер · лаборатория",
+      "description": "Наклонное ложе с прозрачной откидной крышкой.",
+      "bounds": [
+        -1.43,
+        0.0,
+        -0.746212,
+        1.43,
+        1.547658,
+        0.746212
+      ],
+      "units": "м",
+      "triangles": 728,
+      "asset": "Models/in-regen-capsule.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "dd91885bc142bc78c8d225ff7013e283713bc6e3b28c03b0a4e88252d994a609",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-regen-coolant-column",
+      "title": "Циркуляционная колонна",
+      "category": "Интерьер · лаборатория",
+      "description": "Стеклянный цилиндр с кольцами, внутренней подсветкой и опорами.",
+      "bounds": [
+        -0.363469,
+        0.0,
+        -0.363469,
+        0.363469,
+        1.813,
+        0.363469
+      ],
+      "units": "м",
+      "triangles": 368,
+      "asset": "Models/in-regen-coolant-column.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "9ceaf42abec96110f8f2bb1386437adb8684c63eaa8cd0e4960362b17a6d4f01",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-microscope",
+      "title": "Микроскоп биолаборатории",
+      "category": "Интерьер · лаборатория",
+      "description": "Оптика, основание и предметный столик от настоящего лабораторного рабочего места.",
+      "bounds": [
+        -0.206,
+        0.0,
+        -0.269881,
+        0.206,
+        0.775899,
+        0.269881
+      ],
+      "units": "м",
+      "triangles": 192,
+      "asset": "Models/in-microscope.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "047e1d54ef942474e156a2d0c84d703fd99cf811286c13d006ac1adbd115dc48",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-vial-array",
+      "title": "Лабораторный блок пробирок",
+      "category": "Интерьер · лаборатория",
+      "description": "Фиолетовые и зелёные пробы в отдельной стойке; это оснащение помещения, не поясной флакон.",
+      "bounds": [
+        -0.36,
+        0.0,
+        -0.30475,
+        0.36,
+        0.378976,
+        0.30475
+      ],
+      "units": "м",
+      "triangles": 428,
+      "asset": "Models/in-vial-array.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "814d6202f203e463f24f0bb30605ff508c0db7f39709ba4ae7e504da606fa542",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-sample-vault-cabinet",
+      "title": "Герметичная витрина образцов",
+      "category": "Интерьер · лаборатория",
+      "description": "Двухъярусная витрина минералов. Нижний стеклянный узел — отдельная подвижная деталь.",
+      "bounds": [
+        -0.8135,
+        0.0,
+        -0.56375,
+        0.8135,
+        2.5295,
+        0.56375
+      ],
+      "units": "м",
+      "triangles": 1928,
+      "asset": "Models/in-sample-vault-cabinet.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f77927daee60413ed1088afc1eb0fd034159be3c65597168fbcb63d9cff8c886",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-grow-station",
+      "title": "Модуль гидропоники",
+      "category": "Интерьер · лаборатория",
+      "description": "Лампа, корпус, приборы и выдвижной лоток с шестью растениями из отсека 16.",
+      "bounds": [
+        -0.9735,
+        0.0,
+        -0.74875,
+        0.9735,
+        2.662,
+        0.74875
+      ],
+      "units": "м",
+      "triangles": 1380,
+      "asset": "Models/in-grow-station.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "95cb7a5aca377f1ec65a0ed41e13aca7b45ce60967d9da2ad0c6334333e35f3c",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-cold-storage",
+      "title": "Пищевой холодильный шкаф",
+      "category": "Мебель и быт",
+      "description": "Шкаф запасов: отдельная дверца, прибор и жёсткая внутренняя стойка.",
+      "bounds": [
+        -0.61,
+        0.0,
+        -0.563,
+        0.61,
+        2.28,
+        0.563
+      ],
+      "units": "м",
+      "triangles": 512,
+      "asset": "Models/in-cold-storage.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "51df76f9ad89a531a7dd4d4dcf8f9480425ae58abeed7903bf37a116a4e0ce0e",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-dry-storage",
+      "title": "Стеллаж сухих запасов",
+      "category": "Мебель и быт",
+      "description": "Стеллаж с уложенными ящиками и банками. Одно изделие вместо повторов по ряду.",
+      "bounds": [
+        -0.9385,
+        0.0,
+        -0.3585,
+        0.9385,
+        2.386,
+        0.3585
+      ],
+      "units": "м",
+      "triangles": 2208,
+      "asset": "Models/in-dry-storage.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "de74c55564775dba447d990eaf8137adc3915f5198c028b07acef42c27816d7b",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-server-rack",
+      "title": "Серверная стойка",
+      "category": "Интерьер · техника",
+      "description": "Одна отдельная серверная стойка с кассетами, индикацией и лицевыми кабелями.",
+      "bounds": [
+        -0.74,
+        0.0,
+        -0.59675,
+        0.74,
+        2.57,
+        0.59675
+      ],
+      "units": "м",
+      "triangles": 684,
+      "asset": "Models/in-server-rack.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "1f86f740c1c4b3dd3d97270ecb169b7639e454aa4ebd093d5bd3924d4298e5dd",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-server-patch-terminal",
+      "title": "Терминал коммутации",
+      "category": "Интерьер · техника",
+      "description": "Напольный терминал связи с отдельным механическим выключателем.",
+      "bounds": [
+        -0.349,
+        0.0,
+        -0.26325,
+        0.349,
+        1.739,
+        0.26325
+      ],
+      "units": "м",
+      "triangles": 342,
+      "asset": "Models/in-server-patch-terminal.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "eecc4de6840d64fe133b90cbd27ee6ee57220a130c1c306f85cb9aa52eb3393e",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png",
+        "04_Interior/Textures/D02_Terminal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-archive-shelf",
+      "title": "Выдвижной архивный стеллаж",
+      "category": "Мебель и быт",
+      "description": "Подвижный архивный модуль с полками и бумажными журналами.",
+      "bounds": [
+        -0.755,
+        0.0,
+        -0.5755,
+        0.755,
+        2.473,
+        0.5755
+      ],
+      "units": "м",
+      "triangles": 1112,
+      "asset": "Models/in-archive-shelf.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "faa441563a646dfae22e22dd8e8363bf92ad7f5d20883f5d5fa7d4c842184ec4",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-quarantine-leaf",
+      "title": "Створки карантинной перегородки",
+      "category": "Интерьер · модули",
+      "description": "Две реальные створки с ручками и обзорными вставками. Прочие стены комнаты исключены.",
+      "bounds": [
+        -0.909,
+        0.0,
+        -0.105,
+        0.909,
+        2.382,
+        0.105
+      ],
+      "units": "м",
+      "triangles": 224,
+      "asset": "Models/in-quarantine-leaf.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "e181cd7b3087212e650cf14af633b83a70f5578c5144ec8407b3d2b7def5d807",
+      "textures_in_zip": [
+        "04_Interior/Textures/D02_Metal_Atlas.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-reactor-core",
+      "title": "Реакторный модуль",
+      "category": "Интерьер · техника",
+      "description": "Кольца и стойки центрального визуального реактора; защитные ограждения и помещение не включены.",
+      "bounds": [
+        -2.35,
+        0.0,
+        -2.35,
+        2.35,
+        3.1,
+        2.35
+      ],
+      "units": "м",
+      "triangles": 760,
+      "asset": "Models/in-reactor-core.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f45c089f3f6ad0c2afbd852bb4cd52886573cefe9c2dbe2717773fea53d1370e",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-drive-coil",
+      "title": "Секция гипердвигателя",
+      "category": "Интерьер · техника",
+      "description": "Одна реально отличимая секция привода: цилиндр, активное кольцо и крепёж.",
+      "bounds": [
+        -1.26,
+        0.0,
+        -1.22,
+        1.26,
+        2.82,
+        1.22
+      ],
+      "units": "м",
+      "triangles": 248,
+      "asset": "Models/in-drive-coil.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "78c16837354bcb47561b6e74d383d46eb5fb334d2ef86719209be33b308b6e15",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-switchgear-cabinet",
+      "title": "Шкаф энергосети",
+      "category": "Интерьер · техника",
+      "description": "Один пульт из ряда шкафов, с отдельным рычагом отключения.",
+      "bounds": [
+        -0.805,
+        0.0,
+        -0.4805,
+        0.805,
+        2.46,
+        0.4805
+      ],
+      "units": "м",
+      "triangles": 240,
+      "asset": "Models/in-switchgear-cabinet.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8f06c4caa4632023576a61073c84e5024ee8ec3e8295a8fd5b23093b8a9ef85f",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-life-support-fan",
+      "title": "Вентилятор жизнеобеспечения",
+      "category": "Интерьер · техника",
+      "description": "Шестилопастная крыльчатка сохранена как отдельный подвижный узел в круглой раме.",
+      "bounds": [
+        -1.24,
+        0.0,
+        -0.293,
+        1.24,
+        2.48,
+        0.293
+      ],
+      "units": "м",
+      "triangles": 188,
+      "asset": "Models/in-life-support-fan.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "0125b72780f413d731091b2f9ed4096cc29318cadf1ae69594bfe195c21c2817",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-life-support-filter",
+      "title": "Основной фильтрующий бак",
+      "category": "Интерьер · техника",
+      "description": "Отдельный основной бак с оранжевым поясом и местной панелью.",
+      "bounds": [
+        -1.04,
+        0.0,
+        -1.025549,
+        1.04,
+        2.68855,
+        1.025549
+      ],
+      "units": "м",
+      "triangles": 248,
+      "asset": "Models/in-life-support-filter.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "4d6d4bf561755643f0eebcf16911f83ed6a704500da22e1a8b397954b9fe42b0",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_copper.png",
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-water-cylinder",
+      "title": "Бак водоподготовки",
+      "category": "Интерьер · техника",
+      "description": "Вертикальный резервуар из водяного отсека, отдельно от бассейна и ограждений.",
+      "bounds": [
+        -0.5928,
+        0.0,
+        -0.563786,
+        0.5928,
+        2.4551,
+        0.563786
+      ],
+      "units": "м",
+      "triangles": 208,
+      "asset": "Models/in-water-cylinder.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "f422ff0d9fe794eaaaa7646f03adbf5473b878a5693f88460bfcc5f1dfb76fb5",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_copper.png",
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-workshop-vise",
+      "title": "Верстак с тисками",
+      "category": "Интерьер · техника",
+      "description": "Интерьерный верстак, отдельная губка тисков и опоры. Не тестовая стойка Инженера.",
+      "bounds": [
+        -1.775,
+        0.0,
+        -0.68,
+        1.775,
+        1.425,
+        0.68
+      ],
+      "units": "м",
+      "triangles": 144,
+      "asset": "Models/in-workshop-vise.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "819ebcea6c51deeccbc9165a9737b8427d1b4f59f025274589aa2fa530d10d74",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_copper.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-workshop-toolboard",
+      "title": "Ремонтный стенд инструментов",
+      "category": "Интерьер · техника",
+      "description": "Панель мастерской с набором рукодельных инструментов и держателей.",
+      "bounds": [
+        -2.265,
+        0.0,
+        -0.078,
+        2.265,
+        1.4,
+        0.078
+      ],
+      "units": "м",
+      "triangles": 292,
+      "asset": "Models/in-workshop-toolboard.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "10c09860e07a01a53d594042a3204fc1642048d411e33758d90351d684fc6142",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-deck-cargo-module",
+      "title": "Крупный складской контейнер",
+      "category": "Интерьер · техника",
+      "description": "Контейнер трюма в масштабе метров, не переносимый тренировочный кейс.",
+      "bounds": [
+        -1.26,
+        0.0,
+        -0.82575,
+        1.26,
+        0.92,
+        0.82575
+      ],
+      "units": "м",
+      "triangles": 148,
+      "asset": "Models/in-deck-cargo-module.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "a1873063d7095602a6b667f3f41314048981c847af86763bdd4d75df7510a18e",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_iron.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-cargo-hoist",
+      "title": "Рельс и каретка грузоподъёмника",
+      "category": "Интерьер · техника",
+      "description": "Каретка, крюк и поперечная балка, без стен и остальных рельсов помещения.",
+      "bounds": [
+        -4.73,
+        0.0,
+        -0.21,
+        4.73,
+        0.8235,
+        0.21
+      ],
+      "units": "м",
+      "triangles": 96,
+      "asset": "Models/in-cargo-hoist.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "eec588432068d1478ec55a89a21f38f2d0b607ed078bf8738ae3f8fde447b91c",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-spare-stock-rack",
+      "title": "Стеллаж деталей",
+      "category": "Интерьер · техника",
+      "description": "Одна стойка склада с ящиками и свёрнутыми трубными узлами.",
+      "bounds": [
+        -0.685,
+        0.0,
+        -0.94,
+        0.685,
+        2.78,
+        0.94
+      ],
+      "units": "м",
+      "triangles": 952,
+      "asset": "Models/in-spare-stock-rack.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "8078711444747e2ed3f7ca4f1be73722cf85f85b0ce15e2d6715569f0e2e2608",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_copper.png",
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-eva-suit-bay",
+      "title": "Настенная стойка EVA",
+      "category": "Интерьер · модули",
+      "description": "Ниша экипировки и модель-силуэт скафандра для хранения, не активный экипаж.",
+      "bounds": [
+        -0.75,
+        0.0,
+        -0.575,
+        0.75,
+        3.1,
+        0.575
+      ],
+      "units": "м",
+      "triangles": 652,
+      "asset": "Models/in-eva-suit-bay.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "db68c1bfa8e300f1e9a6a609f77c4b7b3911856842658edeccca90b3e548b6d0",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_gray.png",
+        "04_Interior/Textures/D3_Pixel_iron.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png",
+        "04_Interior/Textures/D3_Pixel_offwhite.png",
+        "04_Interior/Textures/D3_Pixel_steel.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-pressure-control",
+      "title": "Пульт давления шлюза",
+      "category": "Интерьер · техника",
+      "description": "Отдельная стойка с индикацией давления и ручным переключателем.",
+      "bounds": [
+        -0.38,
+        0.0,
+        -0.32025,
+        0.38,
+        1.3066,
+        0.32025
+      ],
+      "units": "м",
+      "triangles": 148,
+      "asset": "Models/in-pressure-control.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "926628e21a04246dc848decb798d50a23cbeea045fe7bd5a477fcc84c4bfe50c",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_graphite.png",
+        "04_Interior/Textures/D3_Pixel_ivory.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "in-tether-eye",
+      "title": "Стационарная точка страховки",
+      "category": "Интерьер · модули",
+      "description": "Отдельное жёлтое фиксированное ушко в камере шлюза.",
+      "bounds": [
+        -0.14,
+        0.0,
+        -0.11675,
+        0.14,
+        0.27,
+        0.11675
+      ],
+      "units": "м",
+      "triangles": 56,
+      "asset": "Models/in-tether-eye.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "429eae84eee0bb889b40f20034217ca8a22a25dedc9e2f0629273ad13e2c4473",
+      "textures_in_zip": [
+        "04_Interior/Textures/D3_Pixel_iron.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "kit-standard-door",
+      "title": "Модуль стандартной двери",
+      "category": "Интерьер · модули",
+      "description": "Монтажная рама и две штатные створки из модульного набора 33.",
+      "bounds": [
+        -1.3965,
+        0.0,
+        -0.2215,
+        1.3965,
+        2.993,
+        0.2215
+      ],
+      "units": "м",
+      "triangles": 1210,
+      "asset": "Models/kit-standard-door.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "16f6c44489e8cff5cfdd90bd7a5d8bcb1f1fbe55a3ff4918199005a3bbcb0b9c",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "kit-bulkhead-door",
+      "title": "Модуль гермопереборки",
+      "category": "Интерьер · модули",
+      "description": "Модуль 34: толстая посадочная рама, створки и ручной запор.",
+      "bounds": [
+        -1.3965,
+        0.0,
+        -0.22275,
+        1.3965,
+        2.994,
+        0.22275
+      ],
+      "units": "м",
+      "triangles": 1518,
+      "asset": "Models/kit-bulkhead-door.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "3a2c9f13a327a0f526e44d42707ea6d2c7bbb59ff727aa760490f894c964ce6e",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "kit-stair-flight",
+      "title": "Марш стационарной лестницы",
+      "category": "Интерьер · модули",
+      "description": "Штатные лестничные пролёты с ограждениями; наружная шахта исключена.",
+      "bounds": [
+        -2.51,
+        0.0,
+        -2.135,
+        2.51,
+        10.209028,
+        2.135
+      ],
+      "units": "м",
+      "triangles": 3562,
+      "asset": "Models/kit-stair-flight.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "19addc5c1e9ae06bcda08d4d5d3caf86b05cc771135a3a640f8fa4fc9588fc76",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    },
+    {
+      "id": "kit-lift-cabin",
+      "title": "Кабина лифта",
+      "category": "Интерьер · модули",
+      "description": "Подвижная кабина, без трёх внешних фасадов и шахты.",
+      "bounds": [
+        -2.148001,
+        0.0,
+        -2.025,
+        2.148001,
+        3.574,
+        2.025
+      ],
+      "units": "м",
+      "triangles": 3852,
+      "asset": "Models/kit-lift-cabin.fbx",
+      "format": "FBX",
+      "textures": "embedded",
+      "asset_sha256": "df3b6c734b4dbe9e9bbfbaccc416c9908740ba6035911392d966c0212f7f4b3a",
+      "textures_in_zip": [
+        "04_Interior/Textures/Aurora7_Interior_Color.png",
+        "04_Interior/Textures/Aurora7_Interior_Emission.png"
+      ],
+      "pivot": "Gallery-local placement; not position inside assembled ship."
+    }
+  ],
+  "catalog_entries": 98,
+  "unique_models": 98,
+  "units_rule": "Original geometry dimensions preserved. BU and metres are distinct authored units. FBX materials/textures embedded."
+}

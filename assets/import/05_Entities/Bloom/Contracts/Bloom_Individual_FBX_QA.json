@@ -1,0 +1,209 @@
+{
+  "take_count": 22,
+  "clips": {
+    "Bloom_Cleanse": {
+      "fbx": "Bloom_Cleanse.fbx",
+      "bytes": 1959292,
+      "sha256": "89062650495428653a40e3966a9eda6a0c9bc138cb90dfe0a384a8d75ac767ef",
+      "source_stack_uid": 509476810,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Cleanse_01_00": {
+      "fbx": "Bloom_Cleanse_01_00.fbx",
+      "bytes": 1453788,
+      "sha256": "86e05d4a4fa5e82dc3a6b64f3ece108d847a081794d4e36d9bb8c8b8eaded05d",
+      "source_stack_uid": 897102944,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Cleanse_02_01": {
+      "fbx": "Bloom_Cleanse_02_01.fbx",
+      "bytes": 1434876,
+      "sha256": "5e4f9e215aff8d46d38d50ed8a0196ab66c2de4e97b7a930001fa9fd7ad57460",
+      "source_stack_uid": 569263666,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Cleanse_03_02": {
+      "fbx": "Bloom_Cleanse_03_02.fbx",
+      "bytes": 1424876,
+      "sha256": "a6cfda0b5847215dae2355a4254cc7d903ddb0151cc48462379f456ee6ed6047",
+      "source_stack_uid": 771167652,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Cleanse_04_03": {
+      "fbx": "Bloom_Cleanse_04_03.fbx",
+      "bytes": 1459948,
+      "sha256": "fe609ffab538caa65d1c34dda35b00ecf8a5125df59570864a7d20ad648f347d",
+      "source_stack_uid": 551871564,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Cleanse_05_04": {
+      "fbx": "Bloom_Cleanse_05_04.fbx",
+      "bytes": 1546620,
+      "sha256": "4eba6e7ff55d39f7c97bf4b36b16e1cfde79ec97039567b7cf8fa766a4f01db0",
+      "source_stack_uid": 490134353,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Grow_01_02": {
+      "fbx": "Bloom_Grow_01_02.fbx",
+      "bytes": 1471020,
+      "sha256": "6c6e0cde07e9b75b70dca9809e325801cff49915b91bffdaf037240858400424",
+      "source_stack_uid": 817140012,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Grow_02_03": {
+      "fbx": "Bloom_Grow_02_03.fbx",
+      "bytes": 1478012,
+      "sha256": "a77208a892581625db68ead3d8e77bb35abb4b1bd7a1db6d7ffe515fadbea212",
+      "source_stack_uid": 418596504,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Grow_03_04": {
+      "fbx": "Bloom_Grow_03_04.fbx",
+      "bytes": 1551916,
+      "sha256": "97211bea73106a978decc8da802df1821e4c7e646dad085b69f0e01875c6441f",
+      "source_stack_uid": 289198210,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Grow_04_05": {
+      "fbx": "Bloom_Grow_04_05.fbx",
+      "bytes": 1711132,
+      "sha256": "797aca789cf0b466f3d4e6ce22df9e4fba87eafe75bb9b15c9f9f2880fc91335",
+      "source_stack_uid": 61315262,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Growth_Stop": {
+      "fbx": "Bloom_Growth_Stop.fbx",
+      "bytes": 1401628,
+      "sha256": "3c130249ce168c17f243955db72d13d995f9187cc2f905c9b14908803297347e",
+      "source_stack_uid": 995856318,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Hold": {
+      "fbx": "Bloom_Hold.fbx",
+      "bytes": 1440652,
+      "sha256": "a2477ce6e0a0e1eb4bd7072387cf4ca52d0b3adba3f9670e0a0115ede85c5791",
+      "source_stack_uid": 160759979,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Overview": {
+      "fbx": "Bloom_Overview.fbx",
+      "bytes": 3009116,
+      "sha256": "778bf15a499db2eb40f0fb7dc6dee3bd9cd980bca842964ce5880c6c8f4b867c",
+      "source_stack_uid": 361411311,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Reach": {
+      "fbx": "Bloom_Reach.fbx",
+      "bytes": 1391244,
+      "sha256": "8db8c3b65de135d92535b0bd02e87a8b95af930fefd930e5a763dd149059896e",
+      "source_stack_uid": 874953147,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Release": {
+      "fbx": "Bloom_Release.fbx",
+      "bytes": 1420988,
+      "sha256": "65384702476cc2e38bce151d2640167206da9c87513a60322a21961432cd7776",
+      "source_stack_uid": 470219207,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Seed": {
+      "fbx": "Bloom_Seed.fbx",
+      "bytes": 1460604,
+      "sha256": "6ffcecda6af32b286a6da744164e0514efe8c1c0986ed84567e8787539ebe995",
+      "source_stack_uid": 365100451,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Stage_01": {
+      "fbx": "Bloom_Stage_01.fbx",
+      "bytes": 1448364,
+      "sha256": "805ca48ec8b353f4ca195e8b1102c2757d119e47118bcd5b6061c8a1296ee67d",
+      "source_stack_uid": 238178978,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Stage_02": {
+      "fbx": "Bloom_Stage_02.fbx",
+      "bytes": 1453804,
+      "sha256": "5e2b10d0a9f9e2f82fbefe8bb5d4f632373264d16f8829a83404ebbf32b67377",
+      "source_stack_uid": 450080053,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Stage_03": {
+      "fbx": "Bloom_Stage_03.fbx",
+      "bytes": 1468540,
+      "sha256": "e0c9462bf2e1e5e230a3c20ad6a0d889d86687b8283d9a6a918f83ee6852c470",
+      "source_stack_uid": 116122627,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Stage_04": {
+      "fbx": "Bloom_Stage_04.fbx",
+      "bytes": 1553948,
+      "sha256": "c24c011b90953e0d06e6cef229425322a2a8a38890c3c3eba167d22fc3acd582",
+      "source_stack_uid": 371193059,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Stage_05": {
+      "fbx": "Bloom_Stage_05.fbx",
+      "bytes": 1587452,
+      "sha256": "f9be7739f00d8015e0f181a88b0d06b60554e59cfb4a14d670970f1e72f2e79a",
+      "source_stack_uid": 839492931,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    },
+    "Bloom_Telegraph": {
+      "fbx": "Bloom_Telegraph.fbx",
+      "bytes": 1411100,
+      "sha256": "ae0633751607a751540e0614e36979f4c3c4b20aa2f39f2843c616a745e95822",
+      "source_stack_uid": 779900741,
+      "animation_records_identical": 2750,
+      "model_records_identical": 229,
+      "no_mesh": true
+    }
+  },
+  "fps": 60,
+  "bones": 228,
+  "mesh_per_file": 0,
+  "axes": "Same bind matrices / Y-up as canonical Bloom rig FBX. These files are animation-only; Studio not tested.",
+  "bank_sha256": "a90617703d4afe92879b9ea15d2ff28e61cffe94772b40d30458c83dcb2a1e99",
+  "source_native_sha256": "1713b8f9275c902699485d473a3b220f69818472ec1ffb1f190b92e243c4283a"
+}

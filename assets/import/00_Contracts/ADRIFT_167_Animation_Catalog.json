@@ -1,0 +1,2738 @@
+{
+  "clips": [
+    {
+      "number": 1,
+      "scope": "Crew",
+      "id": "Crew_Idle",
+      "title": "Покой",
+      "status": "verified",
+      "seconds": 3.3,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Idle.fbx",
+      "notes": null
+    },
+    {
+      "number": 2,
+      "scope": "Crew",
+      "id": "Crew_Idle_Tired",
+      "title": "Усталое дыхание",
+      "status": "verified",
+      "seconds": 3.6666667,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Idle_Tired.fbx",
+      "notes": null
+    },
+    {
+      "number": 3,
+      "scope": "Crew",
+      "id": "Crew_LookScan",
+      "title": "Осмотр по сторонам",
+      "status": "verified",
+      "seconds": 2.4,
+      "loop": false,
+      "markers_s": {
+        "Scan_L": 0.7333333,
+        "Scan_R": 1.8333333,
+        "Done": 2.4
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_LookScan.fbx",
+      "notes": null
+    },
+    {
+      "number": 4,
+      "scope": "Crew",
+      "id": "Crew_Pivot_L90",
+      "title": "Поворот налево",
+      "status": "verified",
+      "seconds": 1.1,
+      "loop": false,
+      "markers_s": {
+        "Footstep_Lead": 0.5666667,
+        "Footstep_Trail": 1.0333333,
+        "Done": 1.1
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pivot_L90.fbx",
+      "notes": null
+    },
+    {
+      "number": 5,
+      "scope": "Crew",
+      "id": "Crew_Pivot_R90",
+      "title": "Поворот направо",
+      "status": "verified",
+      "seconds": 1.1,
+      "loop": false,
+      "markers_s": {
+        "Footstep_Lead": 0.5666667,
+        "Footstep_Trail": 1.0333333,
+        "Done": 1.1
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pivot_R90.fbx",
+      "notes": null
+    },
+    {
+      "number": 6,
+      "scope": "Crew",
+      "id": "Crew_QuickTurn_180",
+      "title": "Смена направления 180°",
+      "status": "fixed",
+      "seconds": 1.6,
+      "loop": false,
+      "markers_s": {
+        "Footstep_Lead_A": 0.4333333,
+        "Footstep_Trail_A": 0.7666667,
+        "Footstep_Lead_B": 1.2333333,
+        "Footstep_Trail_B": 1.5666667,
+        "Done": 1.6
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_QuickTurn_180.fbx",
+      "notes": null
+    },
+    {
+      "number": 7,
+      "scope": "Crew",
+      "id": "Crew_Walk",
+      "title": "Шаг",
+      "status": "verified",
+      "seconds": 1.1666667,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.0,
+        "Footstep_R": 0.6
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Walk.fbx",
+      "notes": null
+    },
+    {
+      "number": 8,
+      "scope": "Crew",
+      "id": "Crew_Run",
+      "title": "Бег",
+      "status": "fixed",
+      "seconds": 0.7666667,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.0,
+        "Footstep_R": 0.4
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Run.fbx",
+      "notes": null
+    },
+    {
+      "number": 9,
+      "scope": "Crew",
+      "id": "Crew_Backpedal",
+      "title": "Ход назад",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.0,
+        "Footstep_R": 0.6
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Backpedal.fbx",
+      "notes": null
+    },
+    {
+      "number": 10,
+      "scope": "Crew",
+      "id": "Crew_Crouch_Creep",
+      "title": "Крадущийся шаг",
+      "status": "verified",
+      "seconds": 1.4666667,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.0,
+        "Footstep_R": 0.7333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Crouch_Creep.fbx",
+      "notes": null
+    },
+    {
+      "number": 11,
+      "scope": "Crew",
+      "id": "Crew_Limp",
+      "title": "Хромота",
+      "status": "verified",
+      "seconds": 1.3666667,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.0,
+        "Footstep_R": 0.6666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Limp.fbx",
+      "notes": null
+    },
+    {
+      "number": 12,
+      "scope": "Crew",
+      "id": "Crew_Strafe_L",
+      "title": "Шаг влево",
+      "status": "verified",
+      "seconds": 1.3,
+      "loop": true,
+      "markers_s": {
+        "Footstep_L": 0.5,
+        "Footstep_R": 1.1666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Strafe_L.fbx",
+      "notes": null
+    },
+    {
+      "number": 13,
+      "scope": "Crew",
+      "id": "Crew_Strafe_R",
+      "title": "Шаг вправо",
+      "status": "verified",
+      "seconds": 1.3,
+      "loop": true,
+      "markers_s": {
+        "Footstep_R": 0.5,
+        "Footstep_L": 1.1666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Strafe_R.fbx",
+      "notes": null
+    },
+    {
+      "number": 14,
+      "scope": "Crew",
+      "id": "Crew_WalkStart",
+      "title": "Начало шага",
+      "status": "verified",
+      "seconds": 0.9666667,
+      "loop": false,
+      "markers_s": {
+        "Footstep_L": 0.8666667,
+        "Footstep_R": 0.3333333,
+        "Done": 0.9666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_WalkStart.fbx",
+      "notes": null
+    },
+    {
+      "number": 15,
+      "scope": "Crew",
+      "id": "Crew_WalkStop",
+      "title": "Остановка",
+      "status": "verified",
+      "seconds": 0.9333333,
+      "loop": false,
+      "markers_s": {
+        "Footstep_R": 0.4333333,
+        "Footstep_L": 0.9,
+        "Done": 0.9333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_WalkStop.fbx",
+      "notes": null
+    },
+    {
+      "number": 16,
+      "scope": "Crew",
+      "id": "Crew_Crouch_Enter",
+      "title": "Вход в приседание",
+      "status": "fixed",
+      "seconds": 0.7333333,
+      "loop": false,
+      "markers_s": {
+        "Crouched": 0.5333333,
+        "Done": 0.7333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Crouch_Enter.fbx",
+      "notes": null
+    },
+    {
+      "number": 17,
+      "scope": "Crew",
+      "id": "Crew_Crouch_Idle",
+      "title": "Покой в приседе",
+      "status": "fixed",
+      "seconds": 2.6,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Crouch_Idle.fbx",
+      "notes": null
+    },
+    {
+      "number": 18,
+      "scope": "Crew",
+      "id": "Crew_Crouch_Exit",
+      "title": "Выход из приседа",
+      "status": "fixed",
+      "seconds": 0.8,
+      "loop": false,
+      "markers_s": {
+        "Stand": 0.6666667,
+        "Done": 0.8
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Crouch_Exit.fbx",
+      "notes": null
+    },
+    {
+      "number": 19,
+      "scope": "Crew",
+      "id": "Crew_Ladder_Climb",
+      "title": "Подъём по лестнице",
+      "status": "fixed",
+      "seconds": 1.6,
+      "loop": true,
+      "markers_s": {
+        "Grip_L": 0.6666667,
+        "Grip_R": 1.4333333,
+        "Footstep_L": 1.3666667,
+        "Footstep_R": 0.6
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Ladder_Climb.fbx",
+      "notes": null
+    },
+    {
+      "number": 20,
+      "scope": "Crew",
+      "id": "Crew_Threshold_Vault",
+      "title": "Перелезание через порог",
+      "status": "fixed",
+      "seconds": 1.4333333,
+      "loop": false,
+      "markers_s": {
+        "Footstep_L": 0.6666667,
+        "Footstep_R": 1.3333333,
+        "Done": 1.4333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Threshold_Vault.fbx",
+      "notes": null
+    },
+    {
+      "number": 21,
+      "scope": "Crew",
+      "id": "Crew_Crawl",
+      "title": "Ползание",
+      "status": "fixed",
+      "seconds": 1.5333333,
+      "loop": true,
+      "markers_s": {
+        "Palm_R": 0.5,
+        "Knee_L": 0.6666667,
+        "Toe_L": 0.7666667,
+        "Palm_L": 1.2,
+        "Knee_R": 1.4,
+        "Toe_R": 1.4666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Crawl.fbx",
+      "notes": "RC3: verified local knee/toe/palm patch; 60 FPS separate FBX."
+    },
+    {
+      "number": 22,
+      "scope": "Crew",
+      "id": "Crew_Jump_Takeoff",
+      "title": "Отрыв от опоры",
+      "status": "fixed",
+      "seconds": 0.6666667,
+      "loop": false,
+      "markers_s": {
+        "Push": 0.3666667,
+        "Lift": 0.4,
+        "Done": 0.6666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Jump_Takeoff.fbx",
+      "notes": null
+    },
+    {
+      "number": 23,
+      "scope": "Crew",
+      "id": "Crew_Fall",
+      "title": "Падение",
+      "status": "verified",
+      "seconds": 1.2666667,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Fall.fbx",
+      "notes": null
+    },
+    {
+      "number": 24,
+      "scope": "Crew",
+      "id": "Crew_Land",
+      "title": "Приземление",
+      "status": "fixed",
+      "seconds": 0.8333333,
+      "loop": false,
+      "markers_s": {
+        "Land": 0.1333333,
+        "Done": 0.8333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Land.fbx",
+      "notes": null
+    },
+    {
+      "number": 25,
+      "scope": "Crew",
+      "id": "Crew_Hurt",
+      "title": "Реакция на урон",
+      "status": "verified",
+      "seconds": 0.9333333,
+      "loop": false,
+      "markers_s": {
+        "Flinch": 0.1333333,
+        "Done": 0.9333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Hurt.fbx",
+      "notes": null
+    },
+    {
+      "number": 26,
+      "scope": "Crew",
+      "id": "Crew_Down",
+      "title": "Потеря сознания",
+      "status": "verified",
+      "seconds": 1.5333333,
+      "loop": false,
+      "markers_s": {
+        "Release": 0.2,
+        "Knee": 0.8333333,
+        "Contact": 0.9,
+        "Shoulder": 1.2,
+        "Done": 1.5333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Down.fbx",
+      "notes": null
+    },
+    {
+      "number": 27,
+      "scope": "Crew",
+      "id": "Crew_Down_Breathe",
+      "title": "Дыхание лёжа",
+      "status": "verified",
+      "seconds": 2.9333333,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Down_Breathe.fbx",
+      "notes": null
+    },
+    {
+      "number": 28,
+      "scope": "Crew",
+      "id": "Crew_GetUp",
+      "title": "Подъём с пола",
+      "status": "fixed",
+      "seconds": 2.1333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.2333333,
+        "Palm_L": 0.3666667,
+        "Knee_R": 0.5333333,
+        "Footstep_L": 1.0,
+        "Palm_Release": 1.0333333,
+        "Footstep_R": 1.6666667,
+        "Recovery_L": 2.0333333,
+        "Stand": 2.0666667,
+        "Done": 2.1333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_GetUp.fbx",
+      "notes": null
+    },
+    {
+      "number": 29,
+      "scope": "Crew",
+      "id": "Crew_Death",
+      "title": "Падение при гибели",
+      "status": "verified",
+      "seconds": 1.2,
+      "loop": false,
+      "markers_s": {
+        "Release": 0.0,
+        "Contact": 0.6333333,
+        "Settle": 1.0333333,
+        "Done": 1.2
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Death.fbx",
+      "notes": null
+    },
+    {
+      "number": 30,
+      "scope": "Crew",
+      "id": "Crew_Sit_Down",
+      "title": "Сесть на сиденье",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.8666667,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Sit_Down.fbx",
+      "notes": null
+    },
+    {
+      "number": 31,
+      "scope": "Crew",
+      "id": "Crew_Sit_Idle",
+      "title": "Покой сидя",
+      "status": "fixed",
+      "seconds": 2.7333333,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Sit_Idle.fbx",
+      "notes": null
+    },
+    {
+      "number": 32,
+      "scope": "Crew",
+      "id": "Crew_Sit_Up",
+      "title": "Встать с сиденья",
+      "status": "fixed",
+      "seconds": 1.1333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.8,
+        "Done": 1.1333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Sit_Up.fbx",
+      "notes": null
+    },
+    {
+      "number": 33,
+      "scope": "Crew",
+      "id": "Crew_Bunk_Rest",
+      "title": "Отдых на койке",
+      "status": "verified",
+      "seconds": 3.2666667,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Bunk_Rest.fbx",
+      "notes": null
+    },
+    {
+      "number": 34,
+      "scope": "Crew",
+      "id": "Crew_Cryo_Sleep",
+      "title": "Криосон",
+      "status": "fixed",
+      "seconds": 3.5666667,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Cryo_Sleep.fbx",
+      "notes": null
+    },
+    {
+      "number": 35,
+      "scope": "Crew",
+      "id": "Crew_Cryo_Wake",
+      "title": "Криопробуждение",
+      "status": "fixed",
+      "seconds": 2.3333333,
+      "loop": false,
+      "markers_s": {
+        "Wake": 0.6333333,
+        "Done": 2.3333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Cryo_Wake.fbx",
+      "notes": null
+    },
+    {
+      "number": 36,
+      "scope": "Crew",
+      "id": "Crew_Cryo_Exit",
+      "title": "Выход из капсулы",
+      "status": "fixed",
+      "seconds": 1.9,
+      "loop": false,
+      "markers_s": {
+        "Contact": 1.0,
+        "Done": 1.9
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Cryo_Exit.fbx",
+      "notes": null
+    },
+    {
+      "number": 37,
+      "scope": "Crew",
+      "id": "Crew_Locker_Enter",
+      "title": "Вход в укрытие",
+      "status": "fixed",
+      "seconds": 1.1,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7666667,
+        "Done": 1.1
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Locker_Enter.fbx",
+      "notes": null
+    },
+    {
+      "number": 38,
+      "scope": "Crew",
+      "id": "Crew_Locker_Wait",
+      "title": "Ожидание в укрытии",
+      "status": "fixed",
+      "seconds": 2.7333333,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Locker_Wait.fbx",
+      "notes": null
+    },
+    {
+      "number": 39,
+      "scope": "Crew",
+      "id": "Crew_Locker_Exit",
+      "title": "Выход из укрытия",
+      "status": "fixed",
+      "seconds": 1.0333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Done": 1.0333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Locker_Exit.fbx",
+      "notes": null
+    },
+    {
+      "number": 40,
+      "scope": "Crew",
+      "id": "Crew_Gesture_Stop",
+      "title": "Жест «стой»",
+      "status": "fixed",
+      "seconds": 1.2666667,
+      "loop": false,
+      "markers_s": {
+        "Cue": 0.4666667,
+        "Done": 1.2666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Gesture_Stop.fbx",
+      "notes": null
+    },
+    {
+      "number": 41,
+      "scope": "Crew",
+      "id": "Crew_Gesture_Follow",
+      "title": "Жест «за мной»",
+      "status": "fixed",
+      "seconds": 1.4666667,
+      "loop": false,
+      "markers_s": {
+        "Cue": 0.5333333,
+        "Done": 1.4666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Gesture_Follow.fbx",
+      "notes": null
+    },
+    {
+      "number": 42,
+      "scope": "Crew",
+      "id": "Crew_Gesture_Quiet",
+      "title": "Жест «тише»",
+      "status": "fixed",
+      "seconds": 1.2666667,
+      "loop": false,
+      "markers_s": {
+        "Cue": 0.4666667,
+        "Done": 1.2666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Gesture_Quiet.fbx",
+      "notes": null
+    },
+    {
+      "number": 43,
+      "scope": "Crew",
+      "id": "Crew_Gesture_Point",
+      "title": "Указание направления",
+      "status": "fixed",
+      "seconds": 1.2666667,
+      "loop": false,
+      "markers_s": {
+        "Cue": 0.4666667,
+        "Done": 1.2666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Gesture_Point.fbx",
+      "notes": null
+    },
+    {
+      "number": 44,
+      "scope": "Crew",
+      "id": "Crew_EVA_Equip",
+      "title": "Подготовить комплект EVA",
+      "status": "fixed",
+      "seconds": 1.4666667,
+      "loop": false,
+      "markers_s": {
+        "Equip": 0.8333333,
+        "Done": 1.4666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Equip.fbx",
+      "notes": null
+    },
+    {
+      "number": 45,
+      "scope": "Crew",
+      "id": "Crew_EVA_ClipTether",
+      "title": "Пристегнуть страховочный трос",
+      "status": "fixed",
+      "seconds": 1.1333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6333333,
+        "Done": 1.1333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_ClipTether.fbx",
+      "notes": null
+    },
+    {
+      "number": 46,
+      "scope": "Crew",
+      "id": "Crew_EVA_GrabRail",
+      "title": "Взяться за поручень",
+      "status": "fixed",
+      "seconds": 1.2,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.6666667,
+        "Done": 1.2
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_GrabRail.fbx",
+      "notes": null
+    },
+    {
+      "number": 47,
+      "scope": "Crew",
+      "id": "Crew_EVA_PushOff",
+      "title": "Оттолкнуться от поручня",
+      "status": "fixed",
+      "seconds": 0.9666667,
+      "loop": false,
+      "markers_s": {
+        "Release": 0.5333333,
+        "Done": 0.9666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_PushOff.fbx",
+      "notes": null
+    },
+    {
+      "number": 48,
+      "scope": "Crew",
+      "id": "Crew_EVA_Drift",
+      "title": "Дрейф в невесомости",
+      "status": "verified",
+      "seconds": 3.3666667,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Drift.fbx",
+      "notes": null
+    },
+    {
+      "number": 49,
+      "scope": "Crew",
+      "id": "Crew_EVA_Turn",
+      "title": "Разворот в невесомости",
+      "status": "verified",
+      "seconds": 1.5333333,
+      "loop": false,
+      "markers_s": {
+        "Yaw": 0.8666667,
+        "Done": 1.5333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Turn.fbx",
+      "notes": null
+    },
+    {
+      "number": 50,
+      "scope": "Crew",
+      "id": "Crew_EVA_Brake",
+      "title": "Торможение в невесомости",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.7,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Brake.fbx",
+      "notes": null
+    },
+    {
+      "number": 51,
+      "scope": "Crew",
+      "id": "Crew_EVA_Anchor",
+      "title": "Зафиксироваться у панели",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Anchor.fbx",
+      "notes": null
+    },
+    {
+      "number": 52,
+      "scope": "Crew",
+      "id": "Crew_EVA_Tension",
+      "title": "Натяжение страховки",
+      "status": "fixed",
+      "seconds": 1.4333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.8,
+        "Done": 1.4333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Tension.fbx",
+      "notes": null
+    },
+    {
+      "number": 53,
+      "scope": "Crew",
+      "id": "Crew_EVA_Airlock",
+      "title": "Возвращение в шлюз",
+      "status": "fixed",
+      "seconds": 1.5,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.8333333,
+        "Done": 1.5
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Airlock.fbx",
+      "notes": null
+    },
+    {
+      "number": 54,
+      "scope": "Crew",
+      "id": "Crew_EVA_RestoreGravity",
+      "title": "Восстановление опоры",
+      "status": "fixed",
+      "seconds": 1.1333333,
+      "loop": false,
+      "markers_s": {
+        "Land": 0.6333333,
+        "Done": 1.1333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_RestoreGravity.fbx",
+      "notes": null
+    },
+    {
+      "number": 55,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Floor_R_TP",
+      "title": "Pickup Floor R / правая",
+      "status": "fixed",
+      "seconds": 1.6666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Grab": 0.7666667,
+        "Done": 1.6666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Floor_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Floor_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Grab": 0.7666667,
+        "Done": 1.6666667
+      }
+    },
+    {
+      "number": 56,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Table_R_TP",
+      "title": "Pickup Table R / правая",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Table_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Table_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      }
+    },
+    {
+      "number": 57,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Shelf_R_TP",
+      "title": "Pickup Shelf R / правая",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Shelf_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Shelf_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      }
+    },
+    {
+      "number": 58,
+      "scope": "Crew",
+      "id": "Crew_Inspect_R_TP",
+      "title": "Осмотр предмета / правая",
+      "status": "fixed",
+      "seconds": 1.5,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.5666667,
+        "Done": 1.5
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Inspect_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Inspect_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.5666667,
+        "Done": 1.5
+      }
+    },
+    {
+      "number": 59,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Floor_L_TP",
+      "title": "Pickup Floor L / левая",
+      "status": "fixed",
+      "seconds": 1.6666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Grab": 0.7666667,
+        "Done": 1.6666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Floor_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Floor_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Grab": 0.7666667,
+        "Done": 1.6666667
+      }
+    },
+    {
+      "number": 60,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Table_L_TP",
+      "title": "Pickup Table L / левая",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Table_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Table_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      }
+    },
+    {
+      "number": 61,
+      "scope": "Crew",
+      "id": "Crew_Pickup_Shelf_L_TP",
+      "title": "Pickup Shelf L / левая",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pickup_Shelf_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pickup_Shelf_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.6333333,
+        "Grab": 0.6666667,
+        "Done": 1.3666667
+      }
+    },
+    {
+      "number": 62,
+      "scope": "Crew",
+      "id": "Crew_Inspect_L_TP",
+      "title": "Осмотр предмета / левая",
+      "status": "fixed",
+      "seconds": 1.5,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.5666667,
+        "Done": 1.5
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Inspect_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Inspect_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.5666667,
+        "Done": 1.5
+      }
+    },
+    {
+      "number": 63,
+      "scope": "Crew",
+      "id": "Crew_Stow_Belt_L_TP",
+      "title": "Убрать предмет Belt / левая",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Stow_Belt_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 64,
+      "scope": "Crew",
+      "id": "Crew_Unslot_Belt_L_TP",
+      "title": "Unslot Belt L / левая",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Unslot_Belt_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_L_TP.fbx",
+      "prop_events": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 65,
+      "scope": "Crew",
+      "id": "Crew_Stow_Belt_C_TP",
+      "title": "Убрать предмет Belt C",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Stow_Belt_C_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_C_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 66,
+      "scope": "Crew",
+      "id": "Crew_Unslot_Belt_C_TP",
+      "title": "Unslot Belt C",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Unslot_Belt_C_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_C_TP.fbx",
+      "prop_events": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 67,
+      "scope": "Crew",
+      "id": "Crew_Stow_Belt_R_TP",
+      "title": "Убрать предмет Belt / правая",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Stow_Belt_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Stow_Belt_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 68,
+      "scope": "Crew",
+      "id": "Crew_Unslot_Belt_R_TP",
+      "title": "Unslot Belt R / правая",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Unslot_Belt_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Unslot_Belt_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 69,
+      "scope": "Crew",
+      "id": "Crew_Stow_Back_TP",
+      "title": "Убрать предмет со спины",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Stow_Back_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Stow_Back_TP.fbx",
+      "prop_events": {
+        "Contact": 0.7333333,
+        "Release": 0.7666667,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 70,
+      "scope": "Crew",
+      "id": "Crew_Unslot_Back_TP",
+      "title": "Unslot Back",
+      "status": "fixed",
+      "seconds": 1.2333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Unslot_Back_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Unslot_Back_TP.fbx",
+      "prop_events": {
+        "Contact": 0.4333333,
+        "Grab": 0.5,
+        "Done": 1.2333333
+      }
+    },
+    {
+      "number": 71,
+      "scope": "Crew",
+      "id": "Crew_Pass_R_TP",
+      "title": "Передать / правая",
+      "status": "fixed",
+      "seconds": 1.2,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.0,
+        "Present": 0.3666667,
+        "Contact": 0.6,
+        "Release": 0.7333333,
+        "Done": 1.2
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Pass_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Pass_R_TP.fbx",
+      "prop_events": {
+        "Grab": 0.0,
+        "Present": 0.3666667,
+        "Contact": 0.6,
+        "Release": 0.7333333,
+        "Done": 1.2
+      }
+    },
+    {
+      "number": 72,
+      "scope": "Crew",
+      "id": "Crew_Receive_L_TP",
+      "title": "Принять / левая",
+      "status": "fixed",
+      "seconds": 1.2,
+      "loop": false,
+      "markers_s": {
+        "Present": 0.3666667,
+        "Contact": 0.6,
+        "Grab": 0.6,
+        "Release": 0.7333333,
+        "Done": 1.2
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Receive_L_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Receive_L_TP.fbx",
+      "prop_events": {
+        "Present": 0.3666667,
+        "Contact": 0.6,
+        "Grab": 0.6,
+        "Release": 0.7333333,
+        "Done": 1.2
+      }
+    },
+    {
+      "number": 73,
+      "scope": "Crew",
+      "id": "Crew_SetDown_Table_R_TP",
+      "title": "Положить предмет на стол",
+      "status": "fixed",
+      "seconds": 1.1666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.5666667,
+        "Release": 0.6333333,
+        "Done": 1.1666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_SetDown_Table_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_SetDown_Table_R_TP.fbx",
+      "prop_events": {
+        "Contact": 0.5666667,
+        "Release": 0.6333333,
+        "Done": 1.1666667
+      }
+    },
+    {
+      "number": 74,
+      "scope": "Crew",
+      "id": "Crew_Release_R_TP",
+      "title": "Уронить предмет / правая",
+      "status": "fixed",
+      "seconds": 0.4333333,
+      "loop": false,
+      "markers_s": {
+        "Release": 0.1666667,
+        "Done": 0.4333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Release_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Release_R_TP.fbx",
+      "prop_events": {
+        "Release": 0.1666667,
+        "Done": 0.4333333
+      }
+    },
+    {
+      "number": 75,
+      "scope": "Crew",
+      "id": "Crew_Toss_Underhand_R_TP",
+      "title": "Бросить предмет Underhand / правая",
+      "status": "fixed",
+      "seconds": 0.7666667,
+      "loop": false,
+      "markers_s": {
+        "Release": 0.3666667,
+        "Done": 0.7666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Toss_Underhand_R_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Toss_Underhand_R_TP.fbx",
+      "prop_events": {
+        "Release": 0.3666667,
+        "Done": 0.7666667
+      }
+    },
+    {
+      "number": 76,
+      "scope": "Crew",
+      "id": "Crew_Carry_Heavy_Loop_TP",
+      "title": "Нести груз Heavy Loop",
+      "status": "fixed",
+      "seconds": 0.8,
+      "loop": true,
+      "markers_s": {},
+      "fbx": "01_Crew/Import_Animations/Crew_Carry_Heavy_Loop_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Carry_Heavy_Loop_TP.fbx",
+      "prop_events": {}
+    },
+    {
+      "number": 77,
+      "scope": "Crew",
+      "id": "Crew_Radar_Tune_TP",
+      "title": "Навигатор / Radar Tune",
+      "status": "fixed",
+      "seconds": 1.6333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.6,
+        "DialLeft": 0.8,
+        "DialRight": 1.0333333,
+        "Release": 1.1666667,
+        "Done": 1.6333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Radar_Tune_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Radar_Tune_TP.fbx",
+      "prop_events": {
+        "Contact": 0.6,
+        "DialLeft": 0.8,
+        "DialRight": 1.0333333,
+        "Release": 1.1666667,
+        "Done": 1.6333333
+      }
+    },
+    {
+      "number": 78,
+      "scope": "Crew",
+      "id": "Crew_Wrench_Repair_TP",
+      "title": "Инженер / Wrench Repair",
+      "status": "fixed",
+      "seconds": 2.2666667,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.5666667,
+        "Contact": 1.0666667,
+        "SecondTurn": 1.4333333,
+        "Release": 1.9333333,
+        "Done": 2.2666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Wrench_Repair_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Wrench_Repair_TP.fbx",
+      "prop_events": {
+        "Grab": 0.5666667,
+        "Contact": 1.0666667,
+        "SecondTurn": 1.4333333,
+        "Release": 1.9333333,
+        "Done": 2.2666667
+      }
+    },
+    {
+      "number": 79,
+      "scope": "Crew",
+      "id": "Crew_Medic_Case_TP",
+      "title": "Медик / Medic Case",
+      "status": "fixed",
+      "seconds": 2.1666667,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.5666667,
+        "Contact": 1.1666667,
+        "InspectLid": 1.3333333,
+        "Release": 1.8666667,
+        "Done": 2.1666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Medic_Case_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Medic_Case_TP.fbx",
+      "prop_events": {
+        "Grab": 0.5666667,
+        "Contact": 1.1666667,
+        "InspectLid": 1.3333333,
+        "Release": 1.8666667,
+        "Done": 2.1666667
+      }
+    },
+    {
+      "number": 80,
+      "scope": "Crew",
+      "id": "Crew_Botanist_Seed_Gesture_TP",
+      "title": "Ботаник / Botanist Seed Gesture",
+      "status": "fixed",
+      "seconds": 1.8333333,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.5666667,
+        "SelectVial": 0.7333333,
+        "PlantGesture": 1.3666667,
+        "Done": 1.8333333
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Botanist_Seed_Gesture_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Botanist_Seed_Gesture_TP.fbx",
+      "prop_events": {
+        "Contact": 0.5666667,
+        "SelectVial": 0.7333333,
+        "PlantGesture": 1.3666667,
+        "Done": 1.8333333
+      }
+    },
+    {
+      "number": 81,
+      "scope": "Crew",
+      "id": "Crew_EVA_Clip_Check_TP",
+      "title": "EVA / EVA Clip Check",
+      "status": "fixed",
+      "seconds": 1.3666667,
+      "loop": false,
+      "markers_s": {
+        "Contact": 0.5666667,
+        "CheckGate": 0.7666667,
+        "Release": 0.8666667,
+        "Done": 1.3666667
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_EVA_Clip_Check_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_EVA_Clip_Check_TP.fbx",
+      "prop_events": {
+        "Contact": 0.5666667,
+        "CheckGate": 0.7666667,
+        "Release": 0.8666667,
+        "Done": 1.3666667
+      }
+    },
+    {
+      "number": 82,
+      "scope": "Crew",
+      "id": "Crew_Bio_Scan_TP",
+      "title": "Биолог / Bio Scan",
+      "status": "fixed",
+      "seconds": 2.5,
+      "loop": false,
+      "markers_s": {
+        "Grab": 0.6333333,
+        "Contact": 1.1666667,
+        "ScanEnd": 1.7333333,
+        "Release": 2.2,
+        "Done": 2.5
+      },
+      "fbx": "01_Crew/Import_Animations/Crew_Bio_Scan_TP.fbx",
+      "notes": null,
+      "prop_animation": "02_Equipment/Animated_Props_FBX/Crew_Bio_Scan_TP.fbx",
+      "prop_events": {
+        "Grab": 0.6333333,
+        "Contact": 1.1666667,
+        "ScanEnd": 1.7333333,
+        "Release": 2.2,
+        "Done": 2.5
+      }
+    },
+    {
+      "number": 83,
+      "scope": "Ship",
+      "id": "Ship_Systems_Demo",
+      "title": "Системы корабля",
+      "status": "rigid_trs_verified",
+      "seconds": 12,
+      "loop": true,
+      "markers_s": [
+        [
+          4.3,
+          "Folded"
+        ],
+        [
+          5.3,
+          "Cooling"
+        ],
+        [
+          10.02,
+          "Deployed"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1,
+      "frame_end": 361,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 84,
+      "scope": "Ship",
+      "id": "Ship_Dish_Track",
+      "title": "Антенна • поиск сигнала",
+      "status": "rigid_trs_verified",
+      "seconds": 8,
+      "loop": true,
+      "markers_s": [
+        [
+          2,
+          "BearingA"
+        ],
+        [
+          6,
+          "BearingB"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 365,
+      "frame_end": 605,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 85,
+      "scope": "Ship",
+      "id": "Ship_Solar_Deploy",
+      "title": "Панели • развернуть",
+      "status": "rigid_trs_verified",
+      "seconds": 4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.28,
+          "Release"
+        ],
+        [
+          3.85,
+          "Latch"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 609,
+      "frame_end": 729,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 86,
+      "scope": "Ship",
+      "id": "Ship_Solar_Retract",
+      "title": "Панели • сложить",
+      "status": "rigid_trs_verified",
+      "seconds": 4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.26,
+          "Release"
+        ],
+        [
+          3.87,
+          "Latch"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 733,
+      "frame_end": 853,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 87,
+      "scope": "Ship",
+      "id": "Ship_Radiator_Open",
+      "title": "Радиаторы • раскрыть",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.34,
+          "Servo"
+        ],
+        [
+          2.72,
+          "Settle"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 857,
+      "frame_end": 947,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 88,
+      "scope": "Ship",
+      "id": "Ship_Radiator_Cool",
+      "title": "Радиаторы • терморегуляция",
+      "status": "rigid_trs_verified",
+      "seconds": 4,
+      "loop": true,
+      "markers_s": [
+        [
+          0.34,
+          "Servo"
+        ],
+        [
+          2.72,
+          "Settle"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 951,
+      "frame_end": 1071,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 89,
+      "scope": "Ship",
+      "id": "Ship_Radiator_Close",
+      "title": "Радиаторы • закрыть",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.34,
+          "Servo"
+        ],
+        [
+          2.72,
+          "Settle"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1075,
+      "frame_end": 1165,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 90,
+      "scope": "Ship",
+      "id": "Ship_Airlock_Exit",
+      "title": "Шлюз • выход",
+      "status": "rigid_trs_verified",
+      "seconds": 8,
+      "loop": false,
+      "markers_s": [
+        [
+          0.92,
+          "InnerOpen"
+        ],
+        [
+          2.88,
+          "InnerClosed"
+        ],
+        [
+          3.11,
+          "Vent"
+        ],
+        [
+          4.64,
+          "PressureLow"
+        ],
+        [
+          5.83,
+          "OuterOpen"
+        ],
+        [
+          7.9,
+          "Seal"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1169,
+      "frame_end": 1409,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 91,
+      "scope": "Ship",
+      "id": "Ship_Airlock_Entry",
+      "title": "Шлюз • возвращение",
+      "status": "rigid_trs_verified",
+      "seconds": 8,
+      "loop": false,
+      "markers_s": [
+        [
+          0.92,
+          "OuterOpen"
+        ],
+        [
+          2.88,
+          "OuterClosed"
+        ],
+        [
+          3.11,
+          "Pressurize"
+        ],
+        [
+          4.64,
+          "PressureHigh"
+        ],
+        [
+          5.83,
+          "InnerOpen"
+        ],
+        [
+          7.9,
+          "Seal"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1413,
+      "frame_end": 1653,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 92,
+      "scope": "Ship",
+      "id": "Ship_Hatch_Inner",
+      "title": "Шлюз • внутренняя дверь",
+      "status": "rigid_trs_verified",
+      "seconds": 3.4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.96,
+          "Open"
+        ],
+        [
+          2.26,
+          "Closing"
+        ],
+        [
+          3.3,
+          "Seal"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1657,
+      "frame_end": 1759,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 93,
+      "scope": "Ship",
+      "id": "Ship_Hatch_Outer",
+      "title": "Шлюз • наружная дверь",
+      "status": "rigid_trs_verified",
+      "seconds": 3.4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.96,
+          "Open"
+        ],
+        [
+          2.26,
+          "Closing"
+        ],
+        [
+          3.3,
+          "Seal"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1763,
+      "frame_end": 1865,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 94,
+      "scope": "Ship",
+      "id": "Ship_Pressure_Equalize",
+      "title": "Шлюз • набор давления",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.18,
+          "Pump"
+        ],
+        [
+          2.82,
+          "Equal"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1869,
+      "frame_end": 1959,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 95,
+      "scope": "Ship",
+      "id": "Ship_Lockdown",
+      "title": "Шлюз • аварийная блокировка",
+      "status": "rigid_trs_verified",
+      "seconds": 2,
+      "loop": false,
+      "markers_s": [
+        [
+          0.15,
+          "Alarm"
+        ],
+        [
+          0.93,
+          "Lock"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 1963,
+      "frame_end": 2023,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 96,
+      "scope": "Ship",
+      "id": "Ship_Camera_Sweep",
+      "title": "Внешние камеры • обзор",
+      "status": "rigid_trs_verified",
+      "seconds": 7,
+      "loop": true,
+      "markers_s": [
+        [
+          3.5,
+          "Reverse"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2027,
+      "frame_end": 2237,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 97,
+      "scope": "Ship",
+      "id": "Ship_Beacons",
+      "title": "Мачты • маячки",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": true,
+      "markers_s": [
+        [
+          0.7,
+          "PhaseB"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2241,
+      "frame_end": 2331,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 98,
+      "scope": "Ship",
+      "id": "Ship_Drive_Charge",
+      "title": "Двигатели • заряд",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.38,
+          "Preheat"
+        ],
+        [
+          2.88,
+          "ChargeReady"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2335,
+      "frame_end": 2425,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 99,
+      "scope": "Ship",
+      "id": "Ship_Drive_Ignition",
+      "title": "Двигатели • запуск",
+      "status": "rigid_trs_verified",
+      "seconds": 2.4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.32,
+          "Port"
+        ],
+        [
+          0.59,
+          "Starboard"
+        ],
+        [
+          2.24,
+          "Idle"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2429,
+      "frame_end": 2501,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 100,
+      "scope": "Ship",
+      "id": "Ship_Drive_Idle",
+      "title": "Двигатели • тяга",
+      "status": "rigid_trs_verified",
+      "seconds": 4,
+      "loop": true,
+      "markers_s": [
+        [
+          2,
+          "Mid"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2505,
+      "frame_end": 2625,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 101,
+      "scope": "Ship",
+      "id": "Ship_Drive_Stop",
+      "title": "Двигатели • остановка",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          1.27,
+          "Extinguish"
+        ],
+        [
+          2.89,
+          "Cold"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2629,
+      "frame_end": 2719,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 102,
+      "scope": "Ship",
+      "id": "Ship_Drive_Fault",
+      "title": "Двигатели • отказ левого",
+      "status": "rigid_trs_verified",
+      "seconds": 2.6,
+      "loop": false,
+      "markers_s": [
+        [
+          0.36,
+          "Dip"
+        ],
+        [
+          1.37,
+          "Trip"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2723,
+      "frame_end": 2801,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 103,
+      "scope": "Ship",
+      "id": "Ship_Drive_Restart",
+      "title": "Двигатели • перезапуск",
+      "status": "rigid_trs_verified",
+      "seconds": 3.4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.3,
+          "Prime"
+        ],
+        [
+          1.98,
+          "Ignite"
+        ],
+        [
+          3.21,
+          "Stable"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2805,
+      "frame_end": 2907,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 104,
+      "scope": "Ship",
+      "id": "Ship_Power_Loss",
+      "title": "Питание • отказ",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.31,
+          "Switch"
+        ],
+        [
+          2.69,
+          "Feedback"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 2911,
+      "frame_end": 3001,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 105,
+      "scope": "Ship",
+      "id": "Ship_Power_Restore",
+      "title": "Питание • возврат",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.31,
+          "Switch"
+        ],
+        [
+          2.69,
+          "Feedback"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3005,
+      "frame_end": 3095,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 106,
+      "scope": "Ship",
+      "id": "Ship_Hull_Breach",
+      "title": "Обшивка • разгерметизация",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.43,
+          "Impact"
+        ],
+        [
+          0.86,
+          "Leak"
+        ],
+        [
+          1.2,
+          "Alarm"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3099,
+      "frame_end": 3189,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 107,
+      "scope": "Ship",
+      "id": "Ship_EVA_Repair",
+      "title": "Наружный ремонт • герметизация",
+      "status": "rigid_trs_verified",
+      "seconds": 4,
+      "loop": false,
+      "markers_s": [
+        [
+          0.5,
+          "Locate"
+        ],
+        [
+          2.1,
+          "Seal"
+        ],
+        [
+          3.62,
+          "Confirmed"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3193,
+      "frame_end": 3313,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 108,
+      "scope": "Ship",
+      "id": "Ship_Aux_Fault",
+      "title": "Оборудование • заклинивание",
+      "status": "rigid_trs_verified",
+      "seconds": 3.2,
+      "loop": false,
+      "markers_s": [
+        [
+          0.83,
+          "Jam"
+        ],
+        [
+          1.62,
+          "Warning"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3317,
+      "frame_end": 3413,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 109,
+      "scope": "Ship",
+      "id": "Ship_Aux_Restore",
+      "title": "Оборудование • восстановление",
+      "status": "rigid_trs_verified",
+      "seconds": 3.5,
+      "loop": false,
+      "markers_s": [
+        [
+          0.39,
+          "Reset"
+        ],
+        [
+          2.92,
+          "Checked"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3417,
+      "frame_end": 3522,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 110,
+      "scope": "Ship",
+      "id": "Ship_Maneuver",
+      "title": "Маневровые двигатели",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          0.31,
+          "Yaw"
+        ],
+        [
+          1.67,
+          "Counter"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3526,
+      "frame_end": 3616,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 111,
+      "scope": "Ship",
+      "id": "Ship_Jump_Start",
+      "title": "Прыжок • вход",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          1.9,
+          "JumpCue"
+        ],
+        [
+          2.83,
+          "Hold"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3620,
+      "frame_end": 3710,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 112,
+      "scope": "Ship",
+      "id": "Ship_Jump_End",
+      "title": "Прыжок • выход",
+      "status": "rigid_trs_verified",
+      "seconds": 3,
+      "loop": false,
+      "markers_s": [
+        [
+          1.9,
+          "JumpCue"
+        ],
+        [
+          2.83,
+          "Hold"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3714,
+      "frame_end": 3804,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 113,
+      "scope": "Ship",
+      "id": "Ship_Menu_Drift",
+      "title": "Меню • постановочный дрейф",
+      "status": "rigid_trs_verified",
+      "seconds": 12,
+      "loop": true,
+      "markers_s": [
+        [
+          6,
+          "Apex"
+        ]
+      ],
+      "fbx": "03_Ship/Import_R5/AURORA7_Motion.fbx",
+      "frame_start": 3808,
+      "frame_end": 4168,
+      "notes": "Rigid objects, shared Blender/FBX timeline; detailed local TRS curves in Ship_31_Local_Transform_Tracks.json. Not a character AnimationId."
+    },
+    {
+      "number": 114,
+      "scope": "Drifter",
+      "id": "Drifter_01_Drift_Loop",
+      "title": "Drifter_01_Drift_Loop",
+      "status": "fixed",
+      "seconds": 9.6,
+      "loop": true,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_01_Drift_Loop.fbx"
+    },
+    {
+      "number": 115,
+      "scope": "Drifter",
+      "id": "Drifter_02_Interest_Loop",
+      "title": "Drifter_02_Interest_Loop",
+      "status": "fixed",
+      "seconds": 7.2,
+      "loop": true,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_02_Interest_Loop.fbx"
+    },
+    {
+      "number": 116,
+      "scope": "Drifter",
+      "id": "Drifter_03_Turn",
+      "title": "Drifter_03_Turn",
+      "status": "fixed",
+      "seconds": 8.0,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_03_Turn.fbx"
+    },
+    {
+      "number": 117,
+      "scope": "Drifter",
+      "id": "Drifter_04_Approach",
+      "title": "Drifter_04_Approach",
+      "status": "fixed",
+      "seconds": 6.4,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_04_Approach.fbx"
+    },
+    {
+      "number": 118,
+      "scope": "Drifter",
+      "id": "Drifter_05_Eclipse",
+      "title": "Drifter_05_Eclipse",
+      "status": "fixed",
+      "seconds": 7.2,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_05_Eclipse.fbx"
+    },
+    {
+      "number": 119,
+      "scope": "Drifter",
+      "id": "Drifter_06_Window",
+      "title": "Drifter_06_Window",
+      "status": "fixed",
+      "seconds": 6.4,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_06_Window.fbx"
+    },
+    {
+      "number": 120,
+      "scope": "Drifter",
+      "id": "Drifter_07_Touch",
+      "title": "Drifter_07_Touch",
+      "status": "fixed",
+      "seconds": 4.8,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_07_Touch.fbx"
+    },
+    {
+      "number": 121,
+      "scope": "Drifter",
+      "id": "Drifter_08_DamageCue",
+      "title": "Drifter_08_DamageCue",
+      "status": "fixed",
+      "seconds": 4.0,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_08_DamageCue.fbx"
+    },
+    {
+      "number": 122,
+      "scope": "Drifter",
+      "id": "Drifter_09_Depart",
+      "title": "Drifter_09_Depart",
+      "status": "fixed",
+      "seconds": 9.6,
+      "loop": false,
+      "fbx": "05_Entities/Drifter/Import_Animations/Drifter_09_Depart.fbx"
+    },
+    {
+      "number": 123,
+      "scope": "Crawler",
+      "id": "Crawler_Ambush",
+      "title": "Crawler_Ambush",
+      "status": "fixed",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Ambush.fbx"
+    },
+    {
+      "number": 124,
+      "scope": "Crawler",
+      "id": "Crawler_Listen",
+      "title": "Crawler_Listen",
+      "status": "verified",
+      "seconds": 1.9,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Listen.fbx"
+    },
+    {
+      "number": 125,
+      "scope": "Crawler",
+      "id": "Crawler_Search",
+      "title": "Crawler_Search",
+      "status": "verified",
+      "seconds": 4.6,
+      "loop": true,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Search.fbx"
+    },
+    {
+      "number": 126,
+      "scope": "Crawler",
+      "id": "Crawler_Rise",
+      "title": "Crawler_Rise",
+      "status": "verified",
+      "seconds": 2.8,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Rise.fbx"
+    },
+    {
+      "number": 127,
+      "scope": "Crawler",
+      "id": "Crawler_Walk",
+      "title": "Crawler_Walk",
+      "status": "verified",
+      "seconds": 2.6,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Walk.fbx"
+    },
+    {
+      "number": 128,
+      "scope": "Crawler",
+      "id": "Crawler_Sprint",
+      "title": "Crawler_Sprint",
+      "status": "verified",
+      "seconds": 2.6,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Sprint.fbx"
+    },
+    {
+      "number": 129,
+      "scope": "Crawler",
+      "id": "Crawler_Brake",
+      "title": "Crawler_Brake",
+      "status": "verified",
+      "seconds": 1.1,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Brake.fbx"
+    },
+    {
+      "number": 130,
+      "scope": "Crawler",
+      "id": "Crawler_Turn",
+      "title": "Crawler_Turn",
+      "status": "verified",
+      "seconds": 4.4,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Turn.fbx"
+    },
+    {
+      "number": 131,
+      "scope": "Crawler",
+      "id": "Crawler_FloorToWall",
+      "title": "Crawler_FloorToWall",
+      "status": "verified",
+      "seconds": 4.2,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_FloorToWall.fbx"
+    },
+    {
+      "number": 132,
+      "scope": "Crawler",
+      "id": "Crawler_WallCling",
+      "title": "Crawler_WallCling",
+      "status": "verified",
+      "seconds": 2.6,
+      "loop": true,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_WallCling.fbx"
+    },
+    {
+      "number": 133,
+      "scope": "Crawler",
+      "id": "Crawler_WallToCeiling",
+      "title": "Crawler_WallToCeiling",
+      "status": "verified",
+      "seconds": 4.2,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_WallToCeiling.fbx"
+    },
+    {
+      "number": 134,
+      "scope": "Crawler",
+      "id": "Crawler_CeilingCling",
+      "title": "Crawler_CeilingCling",
+      "status": "verified",
+      "seconds": 3.0,
+      "loop": true,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_CeilingCling.fbx"
+    },
+    {
+      "number": 135,
+      "scope": "Crawler",
+      "id": "Crawler_GrilleGrip",
+      "title": "Crawler_GrilleGrip",
+      "status": "fixed",
+      "seconds": 2.766667,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_GrilleGrip.fbx"
+    },
+    {
+      "number": 136,
+      "scope": "Crawler",
+      "id": "Crawler_CeilingToWall",
+      "title": "Crawler_CeilingToWall",
+      "status": "fixed",
+      "seconds": 4.2,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_CeilingToWall.fbx"
+    },
+    {
+      "number": 137,
+      "scope": "Crawler",
+      "id": "Crawler_WallToFloor",
+      "title": "Crawler_WallToFloor",
+      "status": "fixed",
+      "seconds": 4.2,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_WallToFloor.fbx"
+    },
+    {
+      "number": 138,
+      "scope": "Crawler",
+      "id": "Crawler_ShaftEnter",
+      "title": "Crawler_ShaftEnter",
+      "status": "fixed",
+      "seconds": 6.0,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_ShaftEnter.fbx"
+    },
+    {
+      "number": 139,
+      "scope": "Crawler",
+      "id": "Crawler_ShaftExit",
+      "title": "Crawler_ShaftExit",
+      "status": "fixed",
+      "seconds": 6.0,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_ShaftExit.fbx"
+    },
+    {
+      "number": 140,
+      "scope": "Crawler",
+      "id": "Crawler_Descent",
+      "title": "Crawler_Descent",
+      "status": "fixed",
+      "seconds": 3.266667,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Descent.fbx"
+    },
+    {
+      "number": 141,
+      "scope": "Crawler",
+      "id": "Crawler_Windup",
+      "title": "Crawler_Windup",
+      "status": "verified",
+      "seconds": 1.433333,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Windup.fbx"
+    },
+    {
+      "number": 142,
+      "scope": "Crawler",
+      "id": "Crawler_Contact",
+      "title": "Crawler_Contact",
+      "status": "verified",
+      "seconds": 1.033333,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Contact.fbx"
+    },
+    {
+      "number": 143,
+      "scope": "Crawler",
+      "id": "Crawler_Miss",
+      "title": "Crawler_Miss",
+      "status": "verified",
+      "seconds": 1.2,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Miss.fbx"
+    },
+    {
+      "number": 144,
+      "scope": "Crawler",
+      "id": "Crawler_Recover",
+      "title": "Crawler_Recover",
+      "status": "verified",
+      "seconds": 1.466667,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Recover.fbx"
+    },
+    {
+      "number": 145,
+      "scope": "Crawler",
+      "id": "Crawler_Retreat",
+      "title": "Crawler_Retreat",
+      "status": "verified",
+      "seconds": 2.4,
+      "loop": false,
+      "fbx": "05_Entities/Crawler/Import_Animations/Crawler_Retreat.fbx"
+    },
+    {
+      "number": 146,
+      "scope": "Bloom",
+      "id": "Bloom_Overview",
+      "title": "Bloom_Overview",
+      "status": "fixed",
+      "seconds": 28.0,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Overview.fbx"
+    },
+    {
+      "number": 147,
+      "scope": "Bloom",
+      "id": "Bloom_Seed",
+      "title": "Bloom_Seed",
+      "status": "fixed",
+      "seconds": 1.8,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Seed.fbx"
+    },
+    {
+      "number": 148,
+      "scope": "Bloom",
+      "id": "Bloom_Stage_01",
+      "title": "Bloom_Stage_01",
+      "status": "fixed",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Stage_01.fbx"
+    },
+    {
+      "number": 149,
+      "scope": "Bloom",
+      "id": "Bloom_Grow_01_02",
+      "title": "Bloom_Grow_01_02",
+      "status": "fixed",
+      "seconds": 2.8,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Grow_01_02.fbx"
+    },
+    {
+      "number": 150,
+      "scope": "Bloom",
+      "id": "Bloom_Stage_02",
+      "title": "Bloom_Stage_02",
+      "status": "verified",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Stage_02.fbx"
+    },
+    {
+      "number": 151,
+      "scope": "Bloom",
+      "id": "Bloom_Grow_02_03",
+      "title": "Bloom_Grow_02_03",
+      "status": "fixed",
+      "seconds": 3.0,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Grow_02_03.fbx"
+    },
+    {
+      "number": 152,
+      "scope": "Bloom",
+      "id": "Bloom_Stage_03",
+      "title": "Bloom_Stage_03",
+      "status": "verified",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Stage_03.fbx"
+    },
+    {
+      "number": 153,
+      "scope": "Bloom",
+      "id": "Bloom_Grow_03_04",
+      "title": "Bloom_Grow_03_04",
+      "status": "fixed",
+      "seconds": 3.3,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Grow_03_04.fbx"
+    },
+    {
+      "number": 154,
+      "scope": "Bloom",
+      "id": "Bloom_Stage_04",
+      "title": "Bloom_Stage_04",
+      "status": "fixed",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Stage_04.fbx"
+    },
+    {
+      "number": 155,
+      "scope": "Bloom",
+      "id": "Bloom_Grow_04_05",
+      "title": "Bloom_Grow_04_05",
+      "status": "fixed",
+      "seconds": 4.75,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Grow_04_05.fbx"
+    },
+    {
+      "number": 156,
+      "scope": "Bloom",
+      "id": "Bloom_Stage_05",
+      "title": "Bloom_Stage_05",
+      "status": "fixed",
+      "seconds": 3.6,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Stage_05.fbx"
+    },
+    {
+      "number": 157,
+      "scope": "Bloom",
+      "id": "Bloom_Telegraph",
+      "title": "Bloom_Telegraph",
+      "status": "fixed",
+      "seconds": 1.2,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Telegraph.fbx"
+    },
+    {
+      "number": 158,
+      "scope": "Bloom",
+      "id": "Bloom_Reach",
+      "title": "Bloom_Reach",
+      "status": "fixed",
+      "seconds": 0.8,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Reach.fbx"
+    },
+    {
+      "number": 159,
+      "scope": "Bloom",
+      "id": "Bloom_Hold",
+      "title": "Bloom_Hold",
+      "status": "fixed",
+      "seconds": 2.4,
+      "loop": true,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Hold.fbx"
+    },
+    {
+      "number": 160,
+      "scope": "Bloom",
+      "id": "Bloom_Release",
+      "title": "Bloom_Release",
+      "status": "fixed",
+      "seconds": 1.35,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Release.fbx"
+    },
+    {
+      "number": 161,
+      "scope": "Bloom",
+      "id": "Bloom_Growth_Stop",
+      "title": "Bloom_Growth_Stop",
+      "status": "fixed",
+      "seconds": 2.4,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Growth_Stop.fbx"
+    },
+    {
+      "number": 162,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse",
+      "title": "Bloom_Cleanse",
+      "status": "fixed",
+      "seconds": 9.6,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse.fbx"
+    },
+    {
+      "number": 163,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse_05_04",
+      "title": "Bloom_Cleanse_05_04",
+      "status": "fixed",
+      "seconds": 2.65,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse_05_04.fbx"
+    },
+    {
+      "number": 164,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse_04_03",
+      "title": "Bloom_Cleanse_04_03",
+      "status": "fixed",
+      "seconds": 1.95,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse_04_03.fbx"
+    },
+    {
+      "number": 165,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse_03_02",
+      "title": "Bloom_Cleanse_03_02",
+      "status": "verified",
+      "seconds": 1.95,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse_03_02.fbx"
+    },
+    {
+      "number": 166,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse_02_01",
+      "title": "Bloom_Cleanse_02_01",
+      "status": "verified",
+      "seconds": 1.95,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse_02_01.fbx"
+    },
+    {
+      "number": 167,
+      "scope": "Bloom",
+      "id": "Bloom_Cleanse_01_00",
+      "title": "Bloom_Cleanse_01_00",
+      "status": "verified",
+      "seconds": 1.95,
+      "loop": false,
+      "fbx": "05_Entities/Bloom/Import_Animations/Bloom_Cleanse_01_00.fbx"
+    }
+  ],
+  "import_verification": "Blender/native and exported source verification. Roblox Studio not used. No Roblox asset IDs assigned."
+}

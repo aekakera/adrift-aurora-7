@@ -1,0 +1,1932 @@
+{
+  "asset": "Bloom.glb",
+  "unit": "metre",
+  "up": "+Y",
+  "front": "+Z",
+  "clips": [
+    {
+      "id": "Bloom_Overview",
+      "title": "Пять стадий · захват и очистка",
+      "duration_s": 28,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 1.2,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 4,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 4.5,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 7.5,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 8,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 11.3,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 11.55,
+          "label": "Предупреждение",
+          "code": "Telegraph"
+        },
+        {
+          "at": 12.4,
+          "label": "Выпад",
+          "code": "Reach"
+        },
+        {
+          "at": 13.1,
+          "label": "Захват",
+          "code": "Grab"
+        },
+        {
+          "at": 14.1,
+          "label": "Отпускание",
+          "code": "Release"
+        },
+        {
+          "at": 15.75,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 17.0,
+          "label": "Продолжение коридора",
+          "code": "Reveal"
+        },
+        {
+          "at": 20.5,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 21.57,
+          "label": "Начало очистки",
+          "code": "Cleanse"
+        },
+        {
+          "at": 21.64,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 23.55,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 24.65,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 25.7,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 27.5,
+          "label": "Пятна",
+          "code": "Spores"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          15.75,
+          0
+        ],
+        [
+          17.65,
+          1
+        ],
+        [
+          22.68,
+          1
+        ],
+        [
+          23.8,
+          0
+        ],
+        [
+          28,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Spores",
+      "exit": "Spores",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          1
+        ],
+        [
+          1.2,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4.5,
+          2
+        ],
+        [
+          7.5,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          11.3,
+          4
+        ],
+        [
+          15.75,
+          4
+        ],
+        [
+          20.5,
+          5
+        ],
+        [
+          21.64,
+          5
+        ],
+        [
+          23.55,
+          4
+        ],
+        [
+          24.65,
+          3
+        ],
+        [
+          25.7,
+          2
+        ],
+        [
+          27.5,
+          1
+        ],
+        [
+          28,
+          1
+        ]
+      ],
+      "warn": [
+        [
+          0,
+          0
+        ],
+        [
+          11.47,
+          0
+        ],
+        [
+          12.32,
+          1
+        ],
+        [
+          13.14,
+          0
+        ]
+      ],
+      "catch": [
+        [
+          0,
+          0
+        ],
+        [
+          12.4,
+          0
+        ],
+        [
+          13.1,
+          1
+        ],
+        [
+          14.1,
+          1
+        ],
+        [
+          15.17,
+          0
+        ]
+      ],
+      "amp": [],
+      "rate": 9,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": true
+    },
+    {
+      "id": "Bloom_Seed",
+      "title": "Первые пятна",
+      "duration_s": 1.8,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Чисто",
+          "code": "Clean"
+        },
+        {
+          "at": 0.61,
+          "label": "Появление пятен",
+          "code": "Fleck"
+        },
+        {
+          "at": 1.8,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.8,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Clean",
+      "exit": "Spores",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          0
+        ],
+        [
+          1.8,
+          1
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        1.43,
+        1.99,
+        0.16
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Stage_01",
+      "title": "I · Пятна у решётки",
+      "duration_s": 3.6,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 0.9,
+          "label": "Пульс",
+          "code": "Pulse"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.6,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Spores",
+      "exit": "Spores",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Монитор и слабый пульс",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          1
+        ],
+        [
+          3.6,
+          1
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        1.43,
+        1.99,
+        0.16
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Grow_01_02",
+      "title": "Ветвление нитей",
+      "duration_s": 2.8,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 1.32,
+          "label": "Распространение",
+          "code": "Spread"
+        },
+        {
+          "at": 2.1,
+          "label": "Соединение",
+          "code": "Engage"
+        },
+        {
+          "at": 2.8,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          2.8,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Spores",
+      "exit": "Filaments",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          1
+        ],
+        [
+          2.8,
+          2
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        1.43,
+        1.99,
+        0.16
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Stage_02",
+      "title": "II · Ветвление нитей",
+      "duration_s": 3.6,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 0.9,
+          "label": "Пульс",
+          "code": "Pulse"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.6,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Filaments",
+      "exit": "Filaments",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Монитор и слабый пульс",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          2
+        ],
+        [
+          3.6,
+          2
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Grow_02_03",
+      "title": "Рост блоков",
+      "duration_s": 3.0,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 1.41,
+          "label": "Распространение",
+          "code": "Spread"
+        },
+        {
+          "at": 2.25,
+          "label": "Соединение",
+          "code": "Engage"
+        },
+        {
+          "at": 3.0,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.0,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Filaments",
+      "exit": "Collar",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          2
+        ],
+        [
+          3.0,
+          3
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Stage_03",
+      "title": "III · Минеральный воротник",
+      "duration_s": 3.6,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 0.9,
+          "label": "Пульс",
+          "code": "Pulse"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.6,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Collar",
+      "exit": "Collar",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Монитор и слабый пульс",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          3
+        ],
+        [
+          3.6,
+          3
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Grow_03_04",
+      "title": "Захват оборудования",
+      "duration_s": 3.3,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 1.55,
+          "label": "Распространение",
+          "code": "Spread"
+        },
+        {
+          "at": 2.47,
+          "label": "Соединение",
+          "code": "Engage"
+        },
+        {
+          "at": 3.3,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.3,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Collar",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          3
+        ],
+        [
+          3.3,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Stage_04",
+      "title": "IV · Терминал захвачен",
+      "duration_s": 3.6,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.9,
+          "label": "Пульс",
+          "code": "Pulse"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          3.6,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Монитор и слабый пульс",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          3.6,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Grow_04_05",
+      "title": "Перекрытие прохода",
+      "duration_s": 4.75,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 2.23,
+          "label": "Распространение",
+          "code": "Spread"
+        },
+        {
+          "at": 3.56,
+          "label": "Соединение",
+          "code": "Engage"
+        },
+        {
+          "at": 4.75,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.9,
+          1
+        ],
+        [
+          4.75,
+          1
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Blocked",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Ступенчатый рост по поверхности",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          4.75,
+          5
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Stage_05",
+      "title": "V · Заражённый коридор",
+      "duration_s": 3.6,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 0.9,
+          "label": "Пульс",
+          "code": "Pulse"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          1
+        ],
+        [
+          3.6,
+          1
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Blocked",
+      "exit": "Blocked",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Монитор и слабый пульс",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          5
+        ],
+        [
+          3.6,
+          5
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Telegraph",
+      "title": "Предупреждение",
+      "duration_s": 1.2,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.2,
+          "label": "Импульс",
+          "code": "Telegraph"
+        },
+        {
+          "at": 1.2,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.2,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Два коротких щелчка",
+      "vfx_cue": "Втягивание, ответ экрана",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          1.2,
+          4
+        ]
+      ],
+      "warn": [
+        [
+          0,
+          0
+        ],
+        [
+          0.93,
+          1
+        ]
+      ],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        4.46,
+        1.36,
+        1.0
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": true
+    },
+    {
+      "id": "Bloom_Reach",
+      "title": "Захват игрока",
+      "duration_s": 0.8,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.73,
+          "label": "У рукава",
+          "code": "Reach"
+        },
+        {
+          "at": 0.8,
+          "label": "Контакт и захват",
+          "code": "Grab"
+        },
+        {
+          "at": 0.8,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Выброс отростка",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          0.8,
+          4
+        ]
+      ],
+      "warn": [
+        [
+          0,
+          1
+        ],
+        [
+          0.8,
+          0
+        ]
+      ],
+      "catch": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          1
+        ]
+      ],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        4.46,
+        1.36,
+        1.0
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": true
+    },
+    {
+      "id": "Bloom_Hold",
+      "title": "Удержание",
+      "duration_s": 2.4,
+      "loop": true,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.95,
+          "label": "Точка захвата",
+          "code": "Grip"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          2.4,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Idle",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Постоянный контакт",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          2.4,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [
+        [
+          0,
+          1
+        ]
+      ],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        4.46,
+        1.36,
+        1.0
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": true
+    },
+    {
+      "id": "Bloom_Release",
+      "title": "Освобождение",
+      "duration_s": 1.35,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.13,
+          "label": "Отпускание",
+          "code": "Release"
+        },
+        {
+          "at": 1.35,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.35,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Шелест",
+      "vfx_cue": "Возврат к терминалу",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          1.35,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [
+        [
+          0,
+          1
+        ],
+        [
+          0.13,
+          1
+        ],
+        [
+          1.2,
+          0
+        ]
+      ],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": [
+        4.46,
+        1.36,
+        1.0
+      ],
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": true
+    },
+    {
+      "id": "Bloom_Growth_Stop",
+      "title": "Остановка роста",
+      "duration_s": 2.4,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.72,
+          "label": "Рост остановлен",
+          "code": "Stop"
+        },
+        {
+          "at": 2.4,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          2.4,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Затухание пульса, фиксация",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          2.4,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [
+        [
+          0,
+          1
+        ],
+        [
+          0.92,
+          0
+        ]
+      ],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse",
+      "title": "Поэтапная очистка",
+      "duration_s": 9.6,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 0.48,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 1.67,
+          "label": "Открытие прохода",
+          "code": "Unblock"
+        },
+        {
+          "at": 2.39,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 4.26,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 6.13,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 8.03,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 9.56,
+          "label": "Очаг снят",
+          "code": "Clean"
+        },
+        {
+          "at": 9.6,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          1
+        ],
+        [
+          1.44,
+          1
+        ],
+        [
+          2.67,
+          0
+        ],
+        [
+          9.6,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Blocked",
+      "exit": "Clean",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Ослабление частоты",
+      "vfx_cue": "Обратное сжатие по стадиям",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          5
+        ],
+        [
+          0.48,
+          5
+        ],
+        [
+          2.39,
+          4
+        ],
+        [
+          4.26,
+          3
+        ],
+        [
+          6.13,
+          2
+        ],
+        [
+          8.03,
+          1
+        ],
+        [
+          9.6,
+          0
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 3,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse_05_04",
+      "title": "Очистка · 5 → 4",
+      "duration_s": 2.65,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 0.42,
+          "label": "Проход закрыт",
+          "code": "Blocked"
+        },
+        {
+          "at": 1.139,
+          "label": "Сжатие",
+          "code": "Dissolve"
+        },
+        {
+          "at": 2.65,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          1
+        ],
+        [
+          1.71,
+          1
+        ],
+        [
+          2.65,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Blocked",
+      "exit": "Terminal",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Возврат к предыдущему слою",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          5
+        ],
+        [
+          0.42,
+          5
+        ],
+        [
+          2.65,
+          4
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse_04_03",
+      "title": "Очистка · 4 → 3",
+      "duration_s": 1.95,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Захват узла",
+          "code": "Terminal"
+        },
+        {
+          "at": 0.839,
+          "label": "Сжатие",
+          "code": "Dissolve"
+        },
+        {
+          "at": 1.95,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.95,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Terminal",
+      "exit": "Collar",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Возврат к предыдущему слою",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          4
+        ],
+        [
+          1.95,
+          3
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse_03_02",
+      "title": "Очистка · 3 → 2",
+      "duration_s": 1.95,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нарост",
+          "code": "Collar"
+        },
+        {
+          "at": 0.839,
+          "label": "Сжатие",
+          "code": "Dissolve"
+        },
+        {
+          "at": 1.95,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.95,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Collar",
+      "exit": "Filaments",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Возврат к предыдущему слою",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          3
+        ],
+        [
+          1.95,
+          2
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse_02_01",
+      "title": "Очистка · 2 → 1",
+      "duration_s": 1.95,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Нити",
+          "code": "Filaments"
+        },
+        {
+          "at": 0.839,
+          "label": "Сжатие",
+          "code": "Dissolve"
+        },
+        {
+          "at": 1.95,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.95,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Filaments",
+      "exit": "Spores",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Возврат к предыдущему слою",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          2
+        ],
+        [
+          1.95,
+          1
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    },
+    {
+      "id": "Bloom_Cleanse_01_00",
+      "title": "Очистка · 1 → 0",
+      "duration_s": 1.95,
+      "loop": false,
+      "markers_s": [
+        {
+          "at": 0,
+          "label": "Пятна",
+          "code": "Spores"
+        },
+        {
+          "at": 0.839,
+          "label": "Сжатие",
+          "code": "Dissolve"
+        },
+        {
+          "at": 1.95,
+          "label": "Готово",
+          "code": "Done"
+        }
+      ],
+      "wide_s": [
+        [
+          0,
+          0
+        ],
+        [
+          1.95,
+          0
+        ]
+      ],
+      "owner": "03 / The Bloom",
+      "rig": "Bloom_Root_Anchored",
+      "view": "TP / corridor",
+      "enter": "Spores",
+      "exit": "Clean",
+      "priority": "Action",
+      "mask": "Local TRS · fixed wall",
+      "cancel": "Restore authoritative stage; cancel grip & cues",
+      "sound_cue": "Глухой резонанс",
+      "vfx_cue": "Возврат к предыдущему слою",
+      "network": "Server: BloomStage / GripConfirmed / Release",
+      "status": "Animated visual; sound & gameplay are event cues",
+      "stages": [
+        [
+          0,
+          1
+        ],
+        [
+          1.95,
+          0
+        ]
+      ],
+      "warn": [],
+      "catch": [],
+      "amp": [],
+      "rate": 1,
+      "stage": "bloom",
+      "camera_target_m": null,
+      "hide_nodes": [
+        "Bay_Wall",
+        "Corridor_FourBays"
+      ],
+      "review_nodes": [
+        "Review_TorsoSuit",
+        "Review_Boots",
+        "Review_ArmSleeve"
+      ],
+      "review_show": false
+    }
+  ],
+  "cutaway": {
+    "hide_nodes": [
+      "Bay_Wall",
+      "Corridor_FourBays"
+    ],
+    "note": "DISPLAY ONLY, no geometry animation"
+  },
+  "witness": {
+    "nodes": [
+      "Review_TorsoSuit",
+      "Review_ArmSleeve",
+      "Review_Boots"
+    ],
+    "witness_bind_contact": "Grip_Contact",
+    "scope": "visible contact mannequin; exclude from Roblox exports"
+  },
+  "stop": {
+    "authority": "freeze current infection progression before blending the cosmetic idle. Growth_Stop is stage IV model proof only."
+  }
+}

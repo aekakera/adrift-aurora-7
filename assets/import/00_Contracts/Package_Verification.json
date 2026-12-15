@@ -1,0 +1,29 @@
+{
+  "clip_count": 167,
+  "canonical_scopes": {
+    "Crew": 82,
+    "Ship": 31,
+    "Drifter": 9,
+    "Crawler": 23,
+    "Bloom": 22
+  },
+  "directory_fbx_counts": {
+    "01_Crew/Import_Models": 6,
+    "01_Crew/Import_Animations": 82,
+    "02_Equipment/Animated_Props_FBX": 28,
+    "05_Entities/Crawler/Import_Animations": 23,
+    "05_Entities/Bloom/Import_Animations": 22,
+    "05_Entities/Drifter/Import_Animations": 9,
+    "06_Interaction_Fixtures/Import_FBX": 8,
+    "07_Item_Gallery/Models": 98
+  },
+  "gear_roles_count": 6,
+  "full_closed_interior": "06 source + D01/D02/D03 + A/B/L + 31–40, optional exterior work platform separate",
+  "ship_motion": "31 exact original rigid TRS ranges, plus portable clips with canonical transforms",
+  "crew_crawl": "canonical RC3; separately verified FBX at 60 fps, shared Blender/FBX/GLB updated",
+  "gallery_count": 98,
+  "gallery_format": "individual FBX with embedded texture, deduplicated image data in texture catalogue",
+  "studs": "authoring units preserved; no automatic size assignment in Roblox",
+  "roblox_studio_runtime_tested": false,
+  "public_changes": false
+}

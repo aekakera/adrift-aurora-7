@@ -1,0 +1,175 @@
+{
+  "rooms": {
+    "01": {
+      "name": "COMMAND",
+      "mode": "authored module",
+      "objects": 12
+    },
+    "02": {
+      "name": "NAVIGATION",
+      "mode": "authored module",
+      "objects": 23
+    },
+    "04": {
+      "name": "GALLEY",
+      "mode": "authored module",
+      "objects": 22
+    },
+    "06": {
+      "name": "CABIN A",
+      "mode": "authored module",
+      "objects": 15
+    },
+    "09": {
+      "name": "HYGIENE",
+      "mode": "authored module",
+      "objects": 17
+    },
+    "10": {
+      "name": "OBSERVATORY",
+      "mode": "authored module",
+      "objects": 13
+    },
+    "03": {
+      "name": "COMMS",
+      "mode": "authored module",
+      "objects": 11
+    },
+    "05": {
+      "name": "MESS",
+      "mode": "authored module",
+      "objects": 10
+    },
+    "07": {
+      "name": "CABIN B",
+      "mode": "authored module",
+      "objects": 16
+    },
+    "08": {
+      "name": "REC",
+      "mode": "authored module",
+      "objects": 14
+    },
+    "11": {
+      "name": "CRYO",
+      "mode": "authored module",
+      "objects": 26
+    },
+    "12": {
+      "name": "MEDICAL",
+      "mode": "authored module",
+      "objects": 9
+    },
+    "14": {
+      "name": "BIO LAB",
+      "mode": "authored module",
+      "objects": 10
+    },
+    "16": {
+      "name": "HYDROPONICS",
+      "mode": "authored module",
+      "objects": 20
+    },
+    "18": {
+      "name": "SERVER",
+      "mode": "authored module",
+      "objects": 11
+    },
+    "20": {
+      "name": "QUARANTINE",
+      "mode": "authored module",
+      "objects": 10
+    },
+    "13": {
+      "name": "REGEN",
+      "mode": "authored module",
+      "objects": 10
+    },
+    "15": {
+      "name": "CONTAINMENT",
+      "mode": "authored module",
+      "objects": 15
+    },
+    "17": {
+      "name": "FOOD STORE",
+      "mode": "authored module",
+      "objects": 9
+    },
+    "19": {
+      "name": "ARCHIVE",
+      "mode": "authored module",
+      "objects": 8
+    },
+    "24": {
+      "name": "LIFE SUPPORT",
+      "mode": "authored module",
+      "objects": 6
+    },
+    "25": {
+      "name": "WATER",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "26": {
+      "name": "WORKSHOP",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "23": {
+      "name": "SWITCHGEAR",
+      "mode": "authored module",
+      "objects": 9
+    },
+    "21": {
+      "name": "REACTOR",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "29": {
+      "name": "EVA DRESS",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "30": {
+      "name": "AIRLOCK",
+      "mode": "authored module",
+      "objects": 16
+    },
+    "28": {
+      "name": "SPARES",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "27": {
+      "name": "CARGO",
+      "mode": "authored module",
+      "objects": 4
+    },
+    "22": {
+      "name": "HYPERDRIVE",
+      "mode": "authored module",
+      "objects": 4
+    }
+  },
+  "arch": "authored 31–40",
+  "metrics": {
+    "1": {
+      "meshes": 185,
+      "triangles": 220210,
+      "draw_material_slots": 185
+    },
+    "2": {
+      "meshes": 191,
+      "triangles": 236316,
+      "draw_material_slots": 261
+    },
+    "3": {
+      "meshes": 175,
+      "triangles": 185406,
+      "draw_material_slots": 276
+    }
+  },
+  "lighting": "Scene lights for render only; independent game runtime states.",
+  "blender": "4.3.2",
+  "private": true
+}

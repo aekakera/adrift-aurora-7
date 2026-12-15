@@ -1,0 +1,153 @@
+{
+  "asset": "Crawler_Fixtures.glb",
+  "units": "m",
+  "up": "Y",
+  "fixture_by_stage": {
+    "floor": [
+      "FLOOR_Deck"
+    ],
+    "turn": [
+      "FLOOR_Deck",
+      "TURN_Width"
+    ],
+    "corner": [
+      "FLOOR_Deck",
+      "CORNER_Wall",
+      "CORNER_Ceiling"
+    ],
+    "ceiling": [
+      "CORNER_Ceiling"
+    ],
+    "descent": [
+      "FLOOR_Deck",
+      "DESCENT_TallWall"
+    ],
+    "shaft": [
+      "FLOOR_Deck",
+      "SHAFT_Roof",
+      "SHAFT_Portal",
+      "SHAFT_Wall_NegativeZ",
+      "SHAFT_Wall_PositiveZ"
+    ],
+    "grille": [
+      "GRILLE_Frame",
+      "GRILLE_Recesses",
+      "GRILLE_RearCeiling"
+    ]
+  },
+  "shaft": {
+    "entry_x_m": -1.145,
+    "inner_lower_y_m": 0.0,
+    "inner_upper_y_m": 1.81,
+    "inner_width_z_m": 1.68,
+    "end_x_m": -3.935,
+    "closed_volume": false,
+    "side_and_roof_real": true
+  },
+  "grille": {
+    "recesses": [
+      {
+        "id": "FL1",
+        "tip_socket_center_m": [
+          0.8660005,
+          2.880001,
+          0.688999
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      },
+      {
+        "id": "FL2",
+        "tip_socket_center_m": [
+          1.0000007,
+          2.88,
+          0.472999
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      },
+      {
+        "id": "FL3",
+        "tip_socket_center_m": [
+          0.8660005,
+          2.880001,
+          0.256999
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      },
+      {
+        "id": "FR1",
+        "tip_socket_center_m": [
+          0.8659998,
+          2.88,
+          -0.2569998
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      },
+      {
+        "id": "FR2",
+        "tip_socket_center_m": [
+          1.0,
+          2.88,
+          -0.473
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      },
+      {
+        "id": "FR3",
+        "tip_socket_center_m": [
+          0.8660005,
+          2.88,
+          -0.6889997
+        ],
+        "entry_y_m": 2.854,
+        "back_y_m": 2.88,
+        "clear_m": [
+          0.059,
+          0.024,
+          0.081
+        ]
+      }
+    ],
+    "slat_y_m": 2.88,
+    "note": "The rigid forward claw cap enters a small pocket with measurable side walls; hind feet can press the separate larger ceiling plane in standalone motion."
+  },
+  "cutaway": {
+    "shaft": [
+      "SHAFT_Wall_PositiveZ",
+      "SHAFT_Roof"
+    ],
+    "corner": [
+      "CORNER_Wall"
+    ],
+    "note": "Visual only. Collision verification uses the complete geometry."
+  }
+}

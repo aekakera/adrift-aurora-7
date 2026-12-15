@@ -14,3 +14,9 @@ Thumbs.db
 node_modules/
 Build/
 private/
+
+# Editable models and exports belong in the asset library only.
+!/assets/import/**/*.blend
+!/assets/import/**/*.fbx
+!/assets/import/**/*.glb
+!/assets/preview-v11/**/*.glb
